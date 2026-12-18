@@ -1,0 +1,176 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🚀 SpaceX
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
+DTSTART:20261219T085300Z
+DTEND:20261219T111800Z
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+DESCRIPTION:🛰️ Mission: Amazon Leo (LF-04) · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Sat 19 Dec\, 08:53\n🪟 Window: 08:53–11:18 UK\n
+ 🕘 Local time: Sat 19 Dec\, 03:53 (Cape Canaveral SFS)\n✅ Go for launc
+ h\n🔁 Booster B1080 · landing: A Shortfall of Gravitas\n📺 Webcast: h
+ ttps://www.youtube.com/watch?v=XjiPXy16CPo\nℹ️ Amazon Leo\, formerly k
+ nown as Project Kuiper\, is a mega constellation of satellites in Low Eart
+ h Orbit designed to offer broadband internet access managed by Kuiper Syst
+ ems LLC\, a subsidiary of Ama…\n🏟️ Space Launch Complex 40\, Cape C
+ anaveral SFS\, FL\, USA\n🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
+DTSTART:20261220T204500Z
+DTEND:20261221T004500Z
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Sun 20 Dec\, 20:45\n🪟 Window: 20:45–00:45 UK\n
+ 🕘 Local time: Sun 20 Dec\, 12:45 (Vandenberg SFB)\n✅ Go for launch\n
+ 🔁 Booster B1081 · landing: Of Course I Still Love You\n📺 Webcast: h
+ ttps://www.youtube.com/watch?v=z9uME3O2xHk\nℹ️ A batch of 27 satellite
+ s for the Starlink mega-constellation - SpaceX's project for space-based I
+ nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
+ g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
+DTSTART:20261220T210000Z
+DTEND:20261220T221500Z
+LOCATION:Orbital Launch Pad 2\nSpaceX Starbase\, TX\, USA
+DESCRIPTION:🛰️ Mission: Starlink Group 31-3 (Starship Flight 16) · Lo
+ w Earth Orbit\n🇬🇧 UK launch time: Sun 20 Dec\, 21:00\n🪟 Window: 2
+ 1:00–22:15 UK\n🕘 Local time: Sun 20 Dec\, 15:00 (SpaceX Starbase)\n
+ ✅ Go for launch\n🔁 Booster 23 · landing: Orbital Launch Mount B\n
+ 📺 Webcast: https://www.youtube.com/watch?v=xf5Wf5uXIdI\nℹ️ 16th tes
+ t flight of the two-stage Starship launch vehicle and 5th flight of Starsh
+ ip V3.\n🏟️ Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA\n🔗 So
+ urce: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
+DTSTART:20261223T200200Z
+DTEND:20261224T000200Z
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Wed 23 Dec\, 20:02\n🪟 Window: 20:02–00:02 UK\n
+ 🕘 Local time: Wed 23 Dec\, 12:02 (Vandenberg SFB)\n✅ Go for launch\n
+ 🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: h
+ ttps://www.youtube.com/watch?v=sS0NXLyR0k4\nℹ️ A batch of 27 satellite
+ s for the Starlink mega-constellation - SpaceX's project for space-based I
+ nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
+ g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · USSF-xxx ("R-9")
+DTSTART:20261228T014800Z
+DTEND:20261228T054800Z
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+DESCRIPTION:🛰️ Mission: USSF-xxx ("R-9") · Low Earth Orbit\n🇬🇧 
+ UK launch time: Mon 28 Dec\, 01:48 (TBC)\n🪟 Window: 01:48–05:48 UK\n
+ 🕘 Local time: Sun 27 Dec\, 17:48 (Vandenberg SFB)\n⏳ Date/time to be 
+ confirmed\n🔁 Booster Unknown F9 · landing: Of Course I Still Love You\
+ n📺 Webcast: usually live on X (@SpaceX) and spacex.com · TBC\nℹ️ A
+  classified mission for the United States Space Force\, with a batch of St
+ arshield satellites for the SDN Backbone program.\n🏟️ Space Launch Co
+ mplex 4E\, Vandenberg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch L
+ ibrary
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · NROL-195
+DTSTART:20270103T085000Z
+DTEND:20270103T125000Z
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+DESCRIPTION:🛰️ Mission: NROL-195 · Low Earth Orbit\n🇬🇧 UK launc
+ h time: Sun 03 Jan\, 08:50 (TBC)\n🪟 Window: 08:50–12:50 UK\n🕘 Loca
+ l time: Sun 03 Jan\, 00:50 (Vandenberg SFB)\n⏳ Date/time to be confirmed
+ \n🔁 Booster Unknown F9 · landing: Landing Zone 4\n📺 Webcast: usuall
+ y live on X (@SpaceX) and spacex.com · TBC\nℹ️ Seventeenth batch of s
+ atellites for a reconnaissance satellite constellation built by SpaceX and
+  Northrop Grumman for the National Reconnaissance Office to provide imagin
+ g and other reconnaissance …\n🏟️ Space Launch Complex 4E\, Vandenbe
+ rg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f3a1a032-5cca-4733-9ca8-04a5a1dba222@claude-sports
+DTSTAMP:20261218T193108Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · Vast-PAM-1 (Vast ISS Mission 1)
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+DESCRIPTION:🛰️ Mission: Vast-PAM-1 (Vast ISS Mission 1) · Low Earth O
+ rbit\n🇬🇧 Date: Tue 13 Jul · launch time TBC\n⏳ To be determined\n
+ 🔁 Booster Unknown F9 · landing: Landing Zone 40\n📺 Webcast: usually
+  live on X (@SpaceX) and spacex.com · TBC\nℹ️ Vast’s first private 
+ crew rotation to the International Space Station aboard a SpaceX Crew Drag
+ on spacecraft\, and NASA's 6th Private Astronaut Mission to the ISS.\n🏟
+ ️ Space Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: 
+ The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+END:VEVENT
+END:VCALENDAR
