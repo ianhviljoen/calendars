@@ -348,8 +348,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b373771-7b65-454b-ae77-7c15a2d924f2@claude-sports
-DTSTAMP:20261217T005840Z
-SEQUENCE:0
+DTSTAMP:20261218T192401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261220
 SUMMARY:🎾 ✨ 🇮🇳 World Tennis League · Exhibition
@@ -357,18 +357,17 @@ LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
  nataka\, India
 DESCRIPTION:🏆 Exhibition · mixed team league (4 teams) · group stage\,
   days 1-3\n🇬🇧 UK start: Thu 17 – Sat 19 Dec\, 09:30 (3pm Bengaluru
- )\, two ties a day\n👥 Eagles: Nick Kyrgios\, Paula Badosa · Falcons: E
- lina Svitolina · Kites: Alexander Bublik\, Karolína Plíšková · Hawks
- : Belinda Bencic\, Zizou Bergs\n🔥 Kyrgios vs Bublik: Fri 18 Dec (second
-  tie)\n🏁 Final: Sun 20 Dec\, 12:30 UK\n📺 UK: TBC\n🏟️ S.M. Krish
- na Tennis Stadium\, Bengaluru
+ )\, two ties a day\n👥 Eagles: Nick Kyrgios · Kites: Alexander Bublik 
+ · Hawks: Zizou Bergs\n🔥 Kyrgios vs Bublik: Fri 18 Dec (second tie)\n
+ 🏁 Final: Sun 20 Dec\, 12:30 UK\n📺 UK: TBC\n🏟️ S.M. Krishna Tenn
+ is Stadium\, Bengaluru
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13111c24-8966-4de2-b35c-3d21dd42230b@claude-sports
-DTSTAMP:20261217T005840Z
-SEQUENCE:0
+DTSTAMP:20261218T192401Z
+SEQUENCE:1
 DTSTART:20261220T123000Z
 DTEND:20261220T153000Z
 SUMMARY:🎾 ✨ 🇮🇳 World Tennis League – Final 🏆
@@ -376,10 +375,9 @@ LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
  nataka\, India
 DESCRIPTION:🏆 Exhibition · World Tennis League championship final\n🇬
  🇧 UK start: Sun 20 Dec\, 12:30 (6pm Bengaluru) · finish time TBC\n👥
-  Finalists: top two teams from the group stage\n👥 Eagles: Nick Kyrgios\
- , Paula Badosa · Falcons: Elina Svitolina · Kites: Alexander Bublik\, Ka
- rolína Plíšková · Hawks: Belinda Bencic\, Zizou Bergs\n📺 UK: TBC\n
- 🏟️ S.M. Krishna Tennis Stadium\, Bengaluru
+  Finalists: top two teams from the group stage\n👥 Eagles: Nick Kyrgios 
+ · Kites: Alexander Bublik · Hawks: Zizou Bergs\n📺 UK: TBC\n🏟️ S.
+ M. Krishna Tennis Stadium\, Bengaluru
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -390,42 +388,38 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58699e19-32c6-4643-a6a7-685fa4bc72ba@claude-sports
-DTSTAMP:20261217T044609Z
-SEQUENCE:1
+DTSTAMP:20261218T192401Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270117
-SUMMARY:🎾 ✨ 🇦🇺 AO Opening Week exhibitions · Alcaraz, Zverev, R
- ybakina
+SUMMARY:🎾 ✨ 🇦🇺 AO Opening Week exhibitions · Alcaraz\, Zverev
 LOCATION:Melbourne Park\nOlympic Blvd\, Melbourne VIC 3000\, Australia
 DESCRIPTION:🏆 Exhibition / charity matches before the Australian Open\n
  📅 Tue 12 Jan: Carlos Alcaraz vs Casper Ruud · Alexander Zverev vs Ben 
- Shelton · Elina Svitolina vs TBC\n📅 Wed 13 Jan: Elena Rybakina vs Alex
- andra Eala · AO 1 Point Slam (Alcaraz\, Gauff\, Osaka)\n📅 Thu 14 Jan: 
- Carlos Alcaraz vs Alex de Minaur · Stefanos Tsitsipas vs Flavio Cobolli\n
- 📅 Fri 15 Jan: Frances Tiafoe vs Arthur Fils · Future Stars Showdown (R
- afael Jodar\, Alexandra Eala)\n📅 Sat 16 Jan: Mixed doubles showdown · 
- Grand Slam legends showdown\n🇬🇧 UK times: TBC (Melbourne is 11 hours
-  ahead)\n📺 UK: TBC\n🏟️ Melbourne Park
+ Shelton\n📅 Wed 13 Jan: AO 1 Point Slam (Alcaraz)\n📅 Thu 14 Jan: Carl
+ os Alcaraz vs Alex de Minaur · Stefanos Tsitsipas vs Flavio Cobolli\n📅
+  Fri 15 Jan: Frances Tiafoe vs Arthur Fils · Future Stars Showdown (Rafae
+ l Jodar)\n📅 Sat 16 Jan: Grand Slam legends showdown\n🇬🇧 UK times:
+  TBC (Melbourne is 11 hours ahead)\n📺 UK: TBC\n🏟️ Melbourne Park
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:279f35a1-198d-4bb7-83f3-4a279a5c0646@claude-sports
-DTSTAMP:20261217T044609Z
-SEQUENCE:0
+DTSTAMP:20261218T192401Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270115
 SUMMARY:🎾 ✨ 🇦🇺 Kooyong Classic · Exhibition
 LOCATION:Kooyong Lawn Tennis Club\n489 Glenferrie Rd\, Kooyong VIC 3144\, A
  ustralia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · warm-up for the Australia
- n Open\n🗓️ Tue 12 Jan – Thu 14 Jan\n👥 Men: Andrey Rublev · Arth
- ur Fils · Denis Shapovalov · Flavio Cobolli · Holger Rune · Learner Ti
- en · Lorenzo Musetti · Matteo Berrettini · Nick Kyrgios\n👥 Women: Em
- ma Raducanu 🇬🇧 · Paula Badosa · Ajla Tomljanović\n🇬🇧 UK tim
- es: TBC (order of play released the day before\; Melbourne is 11 hours ahe
- ad)\n📺 UK: TBC (SBS in Australia)\n🏟️ Kooyong Lawn Tennis Club\, M
- elbourne
+ n Open\n🗓️ Tue 12 Jan – Thu 14 Jan\n👥 Players: Andrey Rublev · 
+ Arthur Fils · Denis Shapovalov · Flavio Cobolli · Holger Rune · Learne
+ r Tien · Lorenzo Musetti · Matteo Berrettini · Nick Kyrgios\n🇬🇧 U
+ K times: TBC (order of play released the day before\; Melbourne is 11 hour
+ s ahead)\n📺 UK: TBC (SBS in Australia)\n🏟️ Kooyong Lawn Tennis Clu
+ b\, Melbourne
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -449,26 +443,6 @@ ACTION:DISPLAY
 DESCRIPTION:Starts in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:178ed269-c22e-44ea-b695-55452670365f@claude-sports
-DTSTAMP:20261217T044609Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261228
-SUMMARY:🎾 ✨ 🇰🇷 THE SIX (women's Six Kings Slam)
-LOCATION:NAVER Arena\, INSPIRE Entertainment Resort\nYeongjong Island\, Jun
- g-gu\, Incheon\, South Korea
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · NAVER x Hyundai Card THE 
- SIX\n🗓️ Fri 25 Dec – Sun 27 Dec\n📅 Fri 25 Dec: quarter-finals ·
-  05:00 UK Naomi Osaka vs Mirra Andreeva · 09:30 UK Iga Świątek vs Jasmi
- ne Paolini\n📅 Sat 26 Dec: semi-finals · 05:00 & 09:30 UK (Rybakina and
-  Sabalenka start here)\n📅 Sun 27 Dec: final · 05:00 UK\n🕘 UK times 
- from TV listings (Polsat) · Korea is 9 hours ahead\n👑 Rybakina\, Sabal
- enka\, Świątek\, Osaka\, Andreeva\, Paolini · 💰 $1.1m prize money\n
- 📺 UK: TBC\n🏟️ NAVER Arena\, INSPIRE\, Incheon
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbae9aff-1910-4e6d-b77b-f5eff0f83b2f@claude-sports

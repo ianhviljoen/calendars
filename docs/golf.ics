@@ -1370,8 +1370,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:381c0dc2-7411-42e3-8171-0eff4323ade5@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+DTSTAMP:20261218T192401Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:⛳ ✨ 🇺🇸 PNC Championship · Exhibition
@@ -1383,10 +1383,9 @@ DESCRIPTION:🏌️ Exhibition · family team event (pro + family member)
  S TV: Sat 18:00–23:00 UK (Peacock\, NBC from 19:30) · Sun 16:30–21:30
   UK (Peacock\, NBC from 18:30)\n👨‍👦 Matt & Carson Kuchar (defendin
  g) · Bernhard & Christina Langer · Brooks & Bob Koepka · Cameron & Davi
- d Young · Nelly & Petr Korda · Annika Sorenstam & Will McGee · Gary Pla
- yer (91) & Alexander Hall · Henrik & Karl Stenson\n❌ Out: Tiger & Charl
- ie Woods · Justin Thomas (back) · Gary Woodland (knee surgery)\n⛳ Ritz
- -Carlton Golf Club Orlando\, Grande Lakes
+ d Young · Gary Player (91) & Alexander Hall · Henrik & Karl Stenson\n❌
+  Out: Tiger & Charlie Woods · Justin Thomas (back) · Gary Woodland (knee
+  surgery)\n⛳ Ritz-Carlton Golf Club Orlando\, Grande Lakes
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1511,113 +1510,6 @@ DESCRIPTION:🏌️ TGL presented by SoFi · Postseason semi-final\n🇬
  🇧 UK start: Wed 17 Mar\, 01:00\n🕘 US: Tue 16 Mar\, 9pm ET\n👥 Team
  s TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US T
  V: TBC\n⛳ SoFi Center\, Palm Beach Gardens\, FL
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starts in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7975d175-4a6b-4c7a-89f5-5061fd4e9e81@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261220T130000
-DTEND;TZID=America/New_York:20261220T150000
-SUMMARY:⛳ 🖥️ WTGL: 🍑 Atlanta Drive GC vs New York GC 🗽 · Semi
- -final
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ WTGL (women's TGL\, LPGA stars) · Playoffs · Semi-fin
- al 1\n🇬🇧 UK start: Sun 20 Dec\, 18:00\n🕘 US: 1pm ET\n📺 US TV: 
- ESPN · UK: TBC (not in Sky's listings yet)\n⛳ SoFi Center\, Palm Beach 
- Gardens\, FL\n🍑 Atlanta Drive GC vs 🗽 New York GC
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starts in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c0734db5-2f5e-4de8-a32f-43937d729292@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261221T200000
-DTEND;TZID=America/New_York:20261221T220000
-SUMMARY:⛳ 🖥️ WTGL: 🌴 Los Angeles GC vs Motor City GC 🚗 · Semi
- -final
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ WTGL (women's TGL\, LPGA stars) · Playoffs · Semi-fin
- al 2\n🇬🇧 UK start: Tue 22 Dec\, 01:00\n🕘 US: Mon 21 Dec\, 8pm ET\
- n📺 US TV: ION · UK: Sky Sports Golf\n⛳ SoFi Center\, Palm Beach Gard
- ens\, FL\n🌴 Los Angeles GC vs 🚗 Motor City GC
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starts in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:230e4fe1-f949-46cf-a64e-3fba0646a1c8@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261222T200000
-DTEND;TZID=America/New_York:20261222T220000
-SUMMARY:⛳ 🖥️ 🏆 WTGL Finals · Match 1
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ WTGL (women's TGL\, LPGA stars) · Finals (best of thre
- e) · Match 1\n🇬🇧 UK start: Wed 23 Dec\, 01:00\n🕘 US: Tue 22 Dec\
- , 8pm ET\n👥 Semi-final winners\n📺 US TV: ESPN2 · UK: Sky Sports Gol
- f\n⛳ SoFi Center\, Palm Beach Gardens\, FL
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starts in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:d8ce7d65-34c0-4f6b-8cf5-130aaf7599a9@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261223T190000
-DTEND;TZID=America/New_York:20261223T210000
-SUMMARY:⛳ 🖥️ 🏆 WTGL Finals · Match 2
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ WTGL (women's TGL\, LPGA stars) · Finals (best of thre
- e) · Match 2\n🇬🇧 UK start: Thu 24 Dec\, 00:00\n🕘 US: Wed 23 Dec\
- , 7pm ET\n👥 Semi-final winners\n📺 US TV: ESPN2 · UK: Sky Sports Gol
- f\n⛳ SoFi Center\, Palm Beach Gardens\, FL
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Starts in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dce547cc-1084-4ca0-b2e0-41c3ce16c86b@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20261223T210000
-DTEND;TZID=America/New_York:20261223T230000
-SUMMARY:⛳ 🖥️ 🏆 WTGL Finals · Match 3 (if needed)
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ WTGL (women's TGL\, LPGA stars) · Finals (best of thre
- e) · Match 3\, only if the series is 1-1\n🇬🇧 UK start: Thu 24 Dec\,
-  02:00\n🕘 US: Wed 23 Dec\, 9pm ET\n📺 US TV: ESPN2 · UK: Sky Sports 
- Golf (TBC)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
