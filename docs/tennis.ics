@@ -1,0 +1,747 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🎾 Tennis
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9e34c9f9-2728-41a0-9df7-13bb51b79b94@claude-sports
+DTSTAMP:20261217T044609Z
+SEQUENCE:1
+DTSTART:20261227T163000Z
+DTEND:20261227T213000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Night 1 (Quarter-finals)
+LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 of 3 (quarter-fin
+ als)\n🇬🇧 UK start: 16:30 (7:30pm Riyadh)\n🎾 16:30 UK: Alexander Z
+ verev vs Taylor Fritz\n🎾 Not before 18:00 UK: Daniil Medvedev vs Alex d
+ e Minaur\n⏭️ Alcaraz and Djokovic have byes to the semi-finals\n👑 C
+ arlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩
+ 🇪 · Daniil Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 🇦
+ 🇺\n🔄 Medvedev replaces Jannik Sinner (out after knee surgery)\n🆕 
+ New champion guaranteed – none of the six has won it before\n📺 UK: Ne
+ tflix\n🏟️ ANB Arena\, Riyadh
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94BFCF6F-8B47-4ECD-930F-812B9BA1CB8E
+DTSTAMP:20261217T044609Z
+SEQUENCE:1
+DTSTART:20261228T163000Z
+DTEND:20261228T213000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Night 2 (Semi-finals)
+LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 of 3 (semi-finals
+ )\n🇬🇧 UK start: 16:30 (7:30pm Riyadh)\n🎾 16:30 UK: Carlos Alcaraz
+  vs Zverev/Fritz winner\n🎾 Not before 18:00 UK: Novak Djokovic vs Medve
+ dev/de Minaur winner\n👑 Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷
+ 🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Taylor Fritz 🇺
+ 🇸 · Alex de Minaur 🇦🇺\n🗓️ Tue 29 Dec: rest day\n📺 UK: Ne
+ tflix\n🏟️ ANB Arena\, Riyadh
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:14BC18A2-E6D6-487C-BFC1-3B90A5521401
+DTSTAMP:20261217T044609Z
+SEQUENCE:1
+DTSTART:20261230T163000Z
+DTEND:20261230T213000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Night 3 (Final) 🏆
+LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\n🇬🇧 UK 
+ start: 16:30 (7:30pm Riyadh)\n🥉 16:30 UK: third-place match\n🏆 Not b
+ efore 18:00 UK: Final\n💰 $6 million to the winner\n👑 Carlos Alcaraz 
+ 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil
+  Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Ne
+ tflix\n🏟️ ANB Arena\, Riyadh
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ec055d4a-183a-4d4c-b5f7-dbacea5031f1@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270201
+SUMMARY:🎾 🏆 🇦🇺 Australian Open
+LOCATION:Melbourne Park\nOlympic Blvd\, Melbourne VIC 3000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Olympic Blvd, Melbourne VI
+ C 3000, Australia";X-APPLE-RADIUS=300;X-TITLE="Melbourne Park":geo:-37.821
+ 6,144.9785
+DESCRIPTION:🏆 Grand Slam · 🟦 Hard court\n🗓️ Sun 17 Jan – Sun 
+ 31 Jan\n🏆 Men's final: Sun 31 Jan\n📺 UK: TNT Sports / discovery+\n
+ 🏟️ Melbourne Park
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6525e65c-b54f-4ba6-a752-12db2e3ff978@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270315
+SUMMARY:🎾 🇺🇸 Indian Wells – BNP Paribas Open · 1000
+LOCATION:Indian Wells Tennis Garden\n78200 Miles Ave\, Indian Wells\, CA 92
+ 210\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="78200 Miles Ave, Indian We
+ lls, CA 92210, United States";X-APPLE-RADIUS=300;X-TITLE="Indian Wells Ten
+ nis Garden":geo:33.7238,-116.3053
+DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Wed 03 Mar 
+ – Sun 14 Mar\n🏆 Final: Sun 14 Mar\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Indian Wells Tennis Garden
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13caee75-1c49-4423-b49c-684527d15964@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270329
+SUMMARY:🎾 🇺🇸 Miami Open · 1000
+LOCATION:Hard Rock Stadium\n347 Don Shula Dr\, Miami Gardens\, FL 33056\, U
+ nited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="347 Don Shula Dr, Miami Ga
+ rdens, FL 33056, United States";X-APPLE-RADIUS=300;X-TITLE="Hard Rock Stad
+ ium":geo:25.958,-80.2389
+DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Wed 17 Mar 
+ – Sun 28 Mar\n🏆 Final: Sun 28 Mar\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Hard Rock Stadium
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73313047-fa25-4844-b788-0af21c68492b@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270412
+SUMMARY:🎾 🇲🇨 Monte-Carlo Masters · 1000
+LOCATION:Monte-Carlo Country Club\n155 Av. Princesse Grace\, 06190 Roquebru
+ ne-Cap-Martin\, France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="155 Av. Princesse Grace, 0
+ 6190 Roquebrune-Cap-Martin, France";X-APPLE-RADIUS=300;X-TITLE="Monte-Carl
+ o Country Club":geo:43.7517,7.441
+DESCRIPTION:🏆 ATP Masters 1000 · 🟧 Clay court\n🗓️ Sun 04 Apr 
+ – Sun 11 Apr\n🏆 Final: Sun 11 Apr\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Monte-Carlo Country Club
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ac391d0-b859-464c-aaa4-8b0b6e11207e@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270503
+SUMMARY:🎾 🇪🇸 Mutua Madrid Open · 1000
+LOCATION:Caja Mágica\nCamino de Perales 23\, 28041 Madrid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Camino de Perales 23, 2804
+ 1 Madrid, Spain";X-APPLE-RADIUS=300;X-TITLE="Caja Mágica":geo:40.3699,-3.
+ 688
+DESCRIPTION:🏆 ATP Masters 1000 · 🟧 Clay court\n🗓️ Wed 21 Apr 
+ – Sun 02 May\n🏆 Final: Sun 2 May\n📺 UK: Sky Sports Tennis\n🏟️
+  Caja Mágica
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92d68330-d0ef-40f2-b31b-10de31ea306d@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270517
+SUMMARY:🎾 🇮🇹 Internazionali BNL d'Italia (Rome) · 1000
+LOCATION:Foro Italico\nViale del Foro Italico\, 00135 Rome\, Italy
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Viale del Foro Italico, 00
+ 135 Rome, Italy";X-APPLE-RADIUS=300;X-TITLE="Foro Italico":geo:41.931,12.4
+ 56
+DESCRIPTION:🏆 ATP Masters 1000 · 🟧 Clay court\n🗓️ Wed 05 May 
+ – Sun 16 May\n🏆 Final: Sun 16 May\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Foro Italico
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bca6afe7-a66c-4f1c-9287-ad87e1b68eb0@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270607
+SUMMARY:🎾 🏆 🇫🇷 Roland-Garros (French Open)
+LOCATION:Stade Roland-Garros\n2 Av. Gordon Bennett\, 75016 Paris\, France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2 Av. Gordon Bennett, 7501
+ 6 Paris, France";X-APPLE-RADIUS=300;X-TITLE="Stade Roland-Garros":geo:48.8
+ 47,2.249
+DESCRIPTION:🏆 Grand Slam · 🟧 Clay court\n🗓️ Sun 23 May – Sun 
+ 06 Jun\n🏆 Men's final: Sun 6 Jun\n📺 UK: TNT Sports / discovery+\n
+ 🏟️ Stade Roland-Garros
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c8f0322-d7e9-4bbd-8885-904beeb56dbf@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270712
+SUMMARY:🎾 🏆 🇬🇧 Wimbledon
+LOCATION:All England Lawn Tennis Club\nChurch Rd\, London SW19 5AE\, United
+  Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Church Rd, London SW19 5AE
+ , United Kingdom";X-APPLE-RADIUS=300;X-TITLE="All England Lawn Tennis Club
+ ":geo:51.434,-0.214
+DESCRIPTION:🏆 Grand Slam · 🟩 Grass court\n🗓️ Mon 28 Jun – Sun
+  11 Jul\n🏆 Men's final: Sun 11 Jul\n📺 UK: BBC\n🏟️ All England L
+ awn Tennis Club
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43482503-cc68-42a0-bf09-5b97ec2ff0c7@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270813
+SUMMARY:🎾 🇨🇦 Canadian Open – National Bank Open (Toronto) · 100
+ 0
+LOCATION:Sobeys Stadium\n1 Shoreham Dr\, Toronto\, ON M3N 3A6\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Shoreham Dr, Toronto, ON
+  M3N 3A6, Canada";X-APPLE-RADIUS=300;X-TITLE="Sobeys Stadium":geo:43.7713,
+ -79.5118
+DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Sun 01 Aug 
+ – Thu 12 Aug\n🏆 Final: Thu 12 Aug\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Sobeys Stadium
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ea4f49-db0c-4c9c-b137-594950f1197c@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270823
+SUMMARY:🎾 🇺🇸 Cincinnati Open · 1000
+LOCATION:Lindner Family Tennis Center\n5460 Courseview Dr\, Mason\, OH 4504
+ 0\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5460 Courseview Dr, Mason,
+  OH 45040, United States";X-APPLE-RADIUS=300;X-TITLE="Lindner Family Tenni
+ s Center":geo:39.347,-84.277
+DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Thu 12 Aug 
+ – Sun 22 Aug\n🏆 Final: Sun 22 Aug\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Lindner Family Tennis Center
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ca6848-b867-4c96-abd6-79f5404e3f72@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270913
+SUMMARY:🎾 🏆 🇺🇸 US Open
+LOCATION:USTA Billie Jean King National Tennis Center\nFlushing Meadows Cor
+ ona Park\, Queens\, NY 11368\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Flushing Meadows Corona Pa
+ rk, Queens, NY 11368, United States";X-APPLE-RADIUS=300;X-TITLE="USTA Bill
+ ie Jean King National Tennis Center":geo:40.75,-73.8458
+DESCRIPTION:🏆 Grand Slam · 🟦 Hard court\n🗓️ Sun 29 Aug – Sun 
+ 12 Sep\n🏆 Men's final: Sun 12 Sep\n📺 UK: Sky Sports Tennis\n🏟️ 
+ USTA Billie Jean King National Tennis Center
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a8877651-f164-4e4d-8279-b2c404a0d33e@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271018
+SUMMARY:🎾 🇨🇳 Rolex Shanghai Masters · 1000
+LOCATION:Qizhong Forest Sports City Arena\nMinhang District\, Shanghai\, Ch
+ ina
+DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Wed 06 Oct 
+ – Sun 17 Oct\n🏆 Final: Sun 17 Oct\n📺 UK: Sky Sports Tennis\n🏟
+ ️ Qizhong Forest Sports City Arena
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:99b323ad-3096-4822-b35b-6afcd875bcc4@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+SUMMARY:🎾 🇫🇷 Rolex Paris Masters · 1000
+LOCATION:Paris La Défense Arena\n99 Jardins de l'Arche\, 92000 Nanterre\, 
+ France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="99 Jardins de l'Arche, 920
+ 00 Nanterre, France";X-APPLE-RADIUS=300;X-TITLE="Paris La Défense Arena":
+ geo:48.896,2.229
+DESCRIPTION:🏆 ATP Masters 1000 · 🟪 Indoor hard court\n🗓️ Mon 01
+  Nov – Sun 07 Nov\n🏆 Final: Sun 7 Nov\n📺 UK: Sky Sports Tennis\n
+ 🏟️ Paris La Défense Arena
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:574c1989-12be-42b1-9ed6-35dc081f1f8f@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271122
+SUMMARY:🎾 👑 🇮🇹 Nitto ATP Finals
+LOCATION:Inalpi Arena\nCorso Sebastopoli 123\, 10134 Turin\, Italy
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Corso Sebastopoli 123, 101
+ 34 Turin, Italy";X-APPLE-RADIUS=300;X-TITLE="Inalpi Arena":geo:45.042,7.65
+DESCRIPTION:🏆 Season finale · Top 8 · 🟪 Indoor hard court\n🗓️ 
+ Sun 14 Nov – Sun 21 Nov\n🏆 Final: Sun 21 Nov\n📺 UK: Sky Sports Ten
+ nis\n🏟️ Inalpi Arena
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7243d159-c07a-4349-89ee-b060605dc892@claude-sports
+DTSTAMP:20261215T055047Z
+DTSTART;TZID=America/Los_Angeles:20270228T110000
+DTEND;TZID=America/Los_Angeles:20270228T150000
+SUMMARY:🎾 ✨ 🇺🇸 The MGM Slam ft. Rafael Nadal · Exhibition
+LOCATION:T-Mobile Arena\n3780 S Las Vegas Blvd\, Las Vegas\, NV 89109\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3780 S Las Vegas Blvd, Las
+  Vegas, NV 89109, United States";X-APPLE-RADIUS=300;X-TITLE="T-Mobile Aren
+ a":geo:36.1029,-115.1783
+DESCRIPTION:🏆 Exhibition · 🟪 Indoor hard court\n🌟 Rafael Nadal's 
+ first match since retiring\nSuccessor to the Netflix Slam\n🇬🇧 UK sta
+ rt: Sun 28 Feb\, 19:00 (start time TBC)\n📺 US: The CW · UK: TBC\n🏟
+ ️ T-Mobile Arena\, Las Vegas
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b373771-7b65-454b-ae77-7c15a2d924f2@claude-sports
+DTSTAMP:20261217T005840Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261220
+SUMMARY:🎾 ✨ 🇮🇳 World Tennis League · Exhibition
+LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
+ nataka\, India
+DESCRIPTION:🏆 Exhibition · mixed team league (4 teams) · group stage\,
+  days 1-3\n🇬🇧 UK start: Thu 17 – Sat 19 Dec\, 09:30 (3pm Bengaluru
+ )\, two ties a day\n👥 Eagles: Nick Kyrgios\, Paula Badosa · Falcons: E
+ lina Svitolina · Kites: Alexander Bublik\, Karolína Plíšková · Hawks
+ : Belinda Bencic\, Zizou Bergs\n🔥 Kyrgios vs Bublik: Fri 18 Dec (second
+  tie)\n🏁 Final: Sun 20 Dec\, 12:30 UK\n📺 UK: TBC\n🏟️ S.M. Krish
+ na Tennis Stadium\, Bengaluru
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:13111c24-8966-4de2-b35c-3d21dd42230b@claude-sports
+DTSTAMP:20261217T005840Z
+SEQUENCE:0
+DTSTART:20261220T123000Z
+DTEND:20261220T153000Z
+SUMMARY:🎾 ✨ 🇮🇳 World Tennis League – Final 🏆
+LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
+ nataka\, India
+DESCRIPTION:🏆 Exhibition · World Tennis League championship final\n🇬
+ 🇧 UK start: Sun 20 Dec\, 12:30 (6pm Bengaluru) · finish time TBC\n👥
+  Finalists: top two teams from the group stage\n👥 Eagles: Nick Kyrgios\
+ , Paula Badosa · Falcons: Elina Svitolina · Kites: Alexander Bublik\, Ka
+ rolína Plíšková · Hawks: Belinda Bencic\, Zizou Bergs\n📺 UK: TBC\n
+ 🏟️ S.M. Krishna Tennis Stadium\, Bengaluru
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:58699e19-32c6-4643-a6a7-685fa4bc72ba@claude-sports
+DTSTAMP:20261217T044609Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270117
+SUMMARY:🎾 ✨ 🇦🇺 AO Opening Week exhibitions · Alcaraz, Zverev, R
+ ybakina
+LOCATION:Melbourne Park\nOlympic Blvd\, Melbourne VIC 3000\, Australia
+DESCRIPTION:🏆 Exhibition / charity matches before the Australian Open\n
+ 📅 Tue 12 Jan: Carlos Alcaraz vs Casper Ruud · Alexander Zverev vs Ben 
+ Shelton · Elina Svitolina vs TBC\n📅 Wed 13 Jan: Elena Rybakina vs Alex
+ andra Eala · AO 1 Point Slam (Alcaraz\, Gauff\, Osaka)\n📅 Thu 14 Jan: 
+ Carlos Alcaraz vs Alex de Minaur · Stefanos Tsitsipas vs Flavio Cobolli\n
+ 📅 Fri 15 Jan: Frances Tiafoe vs Arthur Fils · Future Stars Showdown (R
+ afael Jodar\, Alexandra Eala)\n📅 Sat 16 Jan: Mixed doubles showdown · 
+ Grand Slam legends showdown\n🇬🇧 UK times: TBC (Melbourne is 11 hours
+  ahead)\n📺 UK: TBC\n🏟️ Melbourne Park
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:279f35a1-198d-4bb7-83f3-4a279a5c0646@claude-sports
+DTSTAMP:20261217T044609Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:🎾 ✨ 🇦🇺 Kooyong Classic · Exhibition
+LOCATION:Kooyong Lawn Tennis Club\n489 Glenferrie Rd\, Kooyong VIC 3144\, A
+ ustralia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · warm-up for the Australia
+ n Open\n🗓️ Tue 12 Jan – Thu 14 Jan\n👥 Men: Andrey Rublev · Arth
+ ur Fils · Denis Shapovalov · Flavio Cobolli · Holger Rune · Learner Ti
+ en · Lorenzo Musetti · Matteo Berrettini · Nick Kyrgios\n👥 Women: Em
+ ma Raducanu 🇬🇧 · Paula Badosa · Ajla Tomljanović\n🇬🇧 UK tim
+ es: TBC (order of play released the day before\; Melbourne is 11 hours ahe
+ ad)\n📺 UK: TBC (SBS in Australia)\n🏟️ Kooyong Lawn Tennis Club\, M
+ elbourne
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b908bd6-5486-4cba-9dbc-e3377013b158@claude-sports
+DTSTAMP:20261217T044609Z
+SEQUENCE:0
+DTSTART:20270303T030000Z
+DTEND:20270303T060000Z
+SUMMARY:🎾 ✨ 🇺🇸 Eisenhower Cup · Exhibition
+LOCATION:Indian Wells Tennis Garden (Stadium 2)\n78200 Miles Ave\, Indian W
+ ells\, CA 92210\, United States
+DESCRIPTION:🏆 Exhibition · mixed doubles tiebreak tournament on the eve
+  of Indian Wells\n🇬🇧 UK start: Wed 3 Mar\, 03:00\n🕖 Local: Tue 2 
+ Mar\, 7pm Indian Wells\n👥 Players: TBC\n📺 UK: TBC\n🏟️ Indian We
+ lls Tennis Garden\, Stadium 2
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:178ed269-c22e-44ea-b695-55452670365f@claude-sports
+DTSTAMP:20261217T044609Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+SUMMARY:🎾 ✨ 🇰🇷 THE SIX (women's Six Kings Slam)
+LOCATION:NAVER Arena\, INSPIRE Entertainment Resort\nYeongjong Island\, Jun
+ g-gu\, Incheon\, South Korea
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · NAVER x Hyundai Card THE 
+ SIX\n🗓️ Fri 25 Dec – Sun 27 Dec\n📅 Fri 25 Dec: quarter-finals ·
+  05:00 UK Naomi Osaka vs Mirra Andreeva · 09:30 UK Iga Świątek vs Jasmi
+ ne Paolini\n📅 Sat 26 Dec: semi-finals · 05:00 & 09:30 UK (Rybakina and
+  Sabalenka start here)\n📅 Sun 27 Dec: final · 05:00 UK\n🕘 UK times 
+ from TV listings (Polsat) · Korea is 9 hours ahead\n👑 Rybakina\, Sabal
+ enka\, Świątek\, Osaka\, Andreeva\, Paolini · 💰 $1.1m prize money\n
+ 📺 UK: TBC\n🏟️ NAVER Arena\, INSPIRE\, Incheon
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbae9aff-1910-4e6d-b77b-f5eff0f83b2f@claude-sports
+DTSTAMP:20261217T044609Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270111
+SUMMARY:🎾 🌍 🇦🇺 United Cup
+LOCATION:RAC Arena\, Perth & Ken Rosewall Arena\, Sydney\nPerth & Sydney\, 
+ Australia
+DESCRIPTION:🏆 Team event · 🟦 Hard court\n🗓️ Fri 01 Jan – Sun 
+ 10 Jan\n🌍 Mixed teams\, 18 nations · groups in Perth and Sydney\n🏁 
+ Quarter-finals 6-8 Jan · semi-finals Sat 9 Jan · final Sun 10 Jan (Sydne
+ y)\n📺 UK: TBC\n🏟️ RAC Arena\, Perth & Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d32aeaf6-cc53-4d69-8aa7-c42ebad7c70f@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270208
+SUMMARY:🎾 🌍 🌍 Davis Cup Qualifiers – Round 1
+LOCATION:Various venues\nMultiple cities
+DESCRIPTION:🏆 Team event\n🗓️ Mon 01 Feb – Sun 07 Feb\n🗓️ Tie
+ s played over a weekend this week – dates vary by tie\n📺 UK: TBC\n
+ 🏟️ Various venues
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc60e6d7-8719-4190-853f-bb596f99c4e3@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+SUMMARY:🎾 🇳🇱 ABN AMRO Open (Rotterdam) · 500
+LOCATION:Rotterdam Ahoy\nAhoyweg 10\, 3084 BA Rotterdam\, Netherlands
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Ahoyweg 10, 3084 BA Rotter
+ dam, Netherlands";X-APPLE-RADIUS=300;X-TITLE="Rotterdam Ahoy":geo:51.8835,
+ 4.4886
+DESCRIPTION:🏆 ATP 500 · 🟪 Indoor hard court\n🗓️ Mon 08 Feb – 
+ Sun 14 Feb\n📺 UK: Sky Sports Tennis\n🏟️ Rotterdam Ahoy
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:609b6bc3-9cd0-4f90-8bf3-2975f5cdc258@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+SUMMARY:🎾 🇺🇸 Dallas Open · 500
+LOCATION:Dallas\nDallas\, TX\, United States
+DESCRIPTION:🏆 ATP 500 · 🟪 Indoor hard court\n🗓️ Mon 08 Feb – 
+ Sun 14 Feb\n📺 UK: Sky Sports Tennis\n🏟️ Dallas
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41849a4c-1736-4521-8b82-01a21068c2f6@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+SUMMARY:🎾 🇶🇦 Qatar ExxonMobil Open (Doha) · 500
+LOCATION:Khalifa International Tennis Complex\nDoha\, Qatar
+DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 15 Feb – Sun 21 
+ Feb\n📺 UK: Sky Sports Tennis\n🏟️ Khalifa International Tennis Comp
+ lex
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4fe9f762-c8af-4480-bab8-e49387db407e@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+SUMMARY:🎾 🇲🇽 Abierto Mexicano (Acapulco) · 500
+LOCATION:Acapulco\nAcapulco\, Guerrero\, Mexico
+DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 22 Feb – Sun 28 
+ Feb\n📺 UK: Sky Sports Tennis\n🏟️ Acapulco
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4b6e71f3-43c9-4410-bc0e-eaf2de82e74f@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+SUMMARY:🎾 🇦🇪 Dubai Duty Free Tennis Championships · 500
+LOCATION:Dubai Duty Free Tennis Stadium\nDubai\, United Arab Emirates
+DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 22 Feb – Sun 28 
+ Feb\n📺 UK: Sky Sports Tennis\n🏟️ Dubai Duty Free Tennis Stadium
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd34f0ba-1ee6-499f-9da0-f25c1ab4253e@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+SUMMARY:🎾 🇪🇸 Barcelona Open (Conde de Godó) · 500
+LOCATION:Real Club de Tenis Barcelona\nCarrer de Bosch i Gimpera 5\, 08034 
+ Barcelona\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Carrer de Bosch i Gimpera 
+ 5, 08034 Barcelona, Spain";X-APPLE-RADIUS=300;X-TITLE="Real Club de Tenis 
+ Barcelona":geo:41.3912,2.1157
+DESCRIPTION:🏆 ATP 500 · 🟧 Clay court\n🗓️ Mon 12 Apr – Sun 18 
+ Apr\n📺 UK: Sky Sports Tennis\n🏟️ Real Club de Tenis Barcelona
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ba78182-64d5-4204-8694-120c531a9e60@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+SUMMARY:🎾 🇩🇪 BMW Open (Munich) · 500
+LOCATION:MTTC Iphitos\nMunich\, Germany
+DESCRIPTION:🏆 ATP 500 · 🟧 Clay court\n🗓️ Mon 12 Apr – Sun 18 
+ Apr\n📺 UK: Sky Sports Tennis\n🏟️ MTTC Iphitos
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bc9b7d9-4ece-41c4-8b94-7ff7e07c7bb2@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270523
+SUMMARY:🎾 🇩🇪 Hamburg Open · 500
+LOCATION:Am Rothenbaum\nHallerstraße 89\, 20149 Hamburg\, Germany
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Hallerstraße 89, 20149 Ha
+ mburg, Germany";X-APPLE-RADIUS=300;X-TITLE="Am Rothenbaum":geo:53.5706,9.9
+ 963
+DESCRIPTION:🏆 ATP 500 · 🟧 Clay court\n🗓️ Sun 16 May – Sat 22 
+ May\n📺 UK: Sky Sports Tennis\n🏟️ Am Rothenbaum
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d314e222-85b7-4f81-ac8d-d38328a756c1@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:🎾 🇬🇧 Queen's Club Championships · 500
+LOCATION:The Queen's Club\nPalliser Rd\, London W14 9EQ\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Palliser Rd, London W14 9E
+ Q, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="The Queen's Club":geo:51.48
+ 76,-0.215
+DESCRIPTION:🏆 ATP 500 · 🟩 Grass court\n🗓️ Mon 14 Jun – Sun 20
+  Jun\n🌱 Wimbledon warm-up · HSBC Championships\n📺 UK: Sky Sports Te
+ nnis\n🏟️ The Queen's Club
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ede0269d-81da-4410-8f7f-48c9c3839c86@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:🎾 🇩🇪 Terra Wortmann Open (Halle) · 500
+LOCATION:OWL Arena\nRoger-Federer-Allee 1\, 33790 Halle (Westf.)\, Germany
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roger-Federer-Allee 1, 337
+ 90 Halle (Westf.), Germany";X-APPLE-RADIUS=300;X-TITLE="OWL Arena":geo:52.
+ 0606,8.3533
+DESCRIPTION:🏆 ATP 500 · 🟩 Grass court\n🗓️ Mon 14 Jun – Sun 20
+  Jun\n🌱 Wimbledon warm-up\n📺 UK: Sky Sports Tennis\n🏟️ OWL Aren
+ a
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84bf5c1d-9e68-4e62-a975-3492b74a01ec@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270802
+SUMMARY:🎾 🇺🇸 Citi DC Open (Washington) · 500
+LOCATION:Rock Creek Park Tennis Center\nWashington\, DC\, United States
+DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 26 Jul – Sun 01 
+ Aug\n📺 UK: Sky Sports Tennis\n🏟️ Rock Creek Park Tennis Center
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b0d4f2a-f58e-4e59-8ab0-42fad2b3e701@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270920
+SUMMARY:🎾 🌍 🌍 Davis Cup Qualifiers – Round 2
+LOCATION:Various venues\nMultiple cities
+DESCRIPTION:🏆 Team event\n🗓️ Mon 13 Sep – Sun 19 Sep\n🗓️ Exa
+ ct dates TBC – ties played over a weekend\n📺 UK: TBC\n🏟️ Various
+  venues
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c4e92d0-4e0f-4e7a-9139-813653d5042a@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:🎾 🌍 🇪🇺 Laver Cup – Team Europe 🇪🇺 vs Team World
+  🌎
+LOCATION:Venue TBC\nTBC
+DESCRIPTION:🏆 Team event · 🟪 Indoor hard court\n🗓️ Fri 24 Sep 
+ – Sun 26 Sep\n🗓️ Venue not yet announced\n📺 UK: TBC\n🏟️ Ven
+ ue TBC
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5dbd1af4-4cf7-493f-a816-3d9831c9f4bc@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271006
+SUMMARY:🎾 🇯🇵 Japan Open (Tokyo) · 500
+LOCATION:Ariake Coliseum\nAriake\, Koto City\, Tokyo\, Japan
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Ariake, Koto City, Tokyo, 
+ Japan";X-APPLE-RADIUS=300;X-TITLE="Ariake Coliseum":geo:35.638,139.79
+DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Wed 29 Sep – Tue 05 
+ Oct\n📺 UK: Sky Sports Tennis\n🏟️ Ariake Coliseum
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ba5ea60-9b54-4095-97ce-76692daf8ac7@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20271006
+SUMMARY:🎾 🇨🇳 China Open (Beijing) · 500
+LOCATION:National Tennis Center\nBeijing\, China
+DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Wed 29 Sep – Tue 05 
+ Oct\n📺 UK: Sky Sports Tennis\n🏟️ National Tennis Center
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d49113e7-89f6-4407-a4c9-d16ccc543033@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+SUMMARY:🎾 🇨🇭 Swiss Indoors Basel · 500
+LOCATION:St. Jakobshalle\nBrüglingerstrasse 19\, 4142 Münchenstein\, Swit
+ zerland
+DESCRIPTION:🏆 ATP 500 · 🟪 Indoor hard court\n🗓️ Mon 25 Oct – 
+ Sun 31 Oct\n📺 UK: Sky Sports Tennis\n🏟️ St. Jakobshalle
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f908a511-a4be-48a5-9e72-d5672c657f2c@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+SUMMARY:🎾 🇦🇹 Erste Bank Open (Vienna) · 500
+LOCATION:Wiener Stadthalle\nRoland-Rainer-Platz 1\, 1150 Vienna\, Austria
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roland-Rainer-Platz 1, 115
+ 0 Vienna, Austria";X-APPLE-RADIUS=300;X-TITLE="Wiener Stadthalle":geo:48.2
+ 02,16.333
+DESCRIPTION:🏆 ATP 500 · 🟪 Indoor hard court\n🗓️ Mon 25 Oct – 
+ Sun 31 Oct\n📺 UK: Sky Sports Tennis\n🏟️ Wiener Stadthalle
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bc6d2bc-ce45-4f8a-acf8-64429ec4d5ab@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271129
+SUMMARY:🎾 🌍 🇮🇹 Davis Cup Finals
+LOCATION:Venue TBC\nItaly
+DESCRIPTION:🏆 Team event · 🟪 Indoor hard court\n🗓️ Mon 22 Nov 
+ – Sun 28 Nov\n🏆 Final 8 · exact dates TBC\n📺 UK: TBC\n🏟️ Ven
+ ue TBC
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

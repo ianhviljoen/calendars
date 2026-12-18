@@ -1,0 +1,1633 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🏉 Rugby
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:d2b17eaa-2d17-4d18-9fef-bc578fc6c2ee@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270205T201000Z
+DTEND:20270205T221000Z
+SUMMARY:🏉 🇮🇪 Ireland vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿
+LOCATION:Aviva Stadium\nLansdowne Rd\, Dublin 4\, Ireland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lansdowne Rd, Dublin 4, Ir
+ eland";X-APPLE-RADIUS=300;X-TITLE="Aviva Stadium":geo:53.3352,-6.2285
+DESCRIPTION:🏆 Guinness Six Nations · Round 1\n🇬🇧 UK kick-off: Fri
+  05 Feb\, 20:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Aviva Stadium\
+ , Dublin\n🇮🇪 Ireland (home) · 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England 
+ (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6dce1fc4-658c-4a70-9f2d-235de45b61e7@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270206T141000Z
+DTEND:20270206T161000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Italy 🇮🇹
+LOCATION:Scottish Gas Murrayfield\nRoseburn St\, Edinburgh EH12 5PJ\, Unite
+ d Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roseburn St, Edinburgh EH1
+ 2 5PJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Scottish Gas Murrayfiel
+ d":geo:55.9422,-3.2409
+DESCRIPTION:🏆 Guinness Six Nations · Round 1\n🇬🇧 UK kick-off: Sat
+  06 Feb\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Scottish Gas M
+ urrayfield\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 
+ 🇮🇹 Italy (Azzurri) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c9def3fd-bd52-44f4-82f6-ca7ea4e9ef26@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270206T164000Z
+DTEND:20270206T184000Z
+SUMMARY:🏉 🇫🇷 France vs Wales 🏴󠁧󠁢󠁷󠁬󠁳󠁿
+LOCATION:Stade de France\n93200 Saint-Denis\, France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="93200 Saint-Denis, France"
+ ;X-APPLE-RADIUS=300;X-TITLE="Stade de France":geo:48.9245,2.3602
+DESCRIPTION:🏆 Guinness Six Nations · Round 1\n🇬🇧 UK kick-off: Sat
+  06 Feb\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Stade de Franc
+ e\, Paris\n🇫🇷 France (Les Bleus) (home) · 🏴󠁧󠁢󠁷󠁬󠁳
+ 󠁿 Wales (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afadb670-a37d-402b-8799-5f4404f27d02@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270213T141000Z
+DTEND:20270213T161000Z
+SUMMARY:🏉 🇮🇹 Italy vs Ireland 🇮🇪
+LOCATION:Stadio Olimpico\nViale dei Gladiatori\, 00135 Rome\, Italy
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Viale dei Gladiatori, 0013
+ 5 Rome, Italy";X-APPLE-RADIUS=300;X-TITLE="Stadio Olimpico":geo:41.9339,12
+ .4547
+DESCRIPTION:🏆 Guinness Six Nations · Round 2\n🇬🇧 UK kick-off: Sat
+  13 Feb\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Stadio Olimpic
+ o\, Rome\n🇮🇹 Italy (Azzurri) (home) · 🇮🇪 Ireland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d90f5409-1a91-48e1-90f7-4483ab4a59a0@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270213T164000Z
+DTEND:20270213T184000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Wales 🏴󠁧󠁢
+ 󠁷󠁬󠁳󠁿
+LOCATION:Scottish Gas Murrayfield\nRoseburn St\, Edinburgh EH12 5PJ\, Unite
+ d Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roseburn St, Edinburgh EH1
+ 2 5PJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Scottish Gas Murrayfiel
+ d":geo:55.9422,-3.2409
+DESCRIPTION:🏆 Guinness Six Nations · Round 2\n🇬🇧 UK kick-off: Sat
+  13 Feb\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Scottish Gas M
+ urrayfield\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 
+ 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:923c923a-6442-4f55-b2ea-c26c22010be4@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270214T151000Z
+DTEND:20270214T171000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs France 🇫🇷
+LOCATION:Allianz Stadium\, Twickenham\n200 Whitton Rd\, Twickenham TW2 7BA\
+ , United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="200 Whitton Rd, Twickenham
+  TW2 7BA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Allianz Stadium, Twi
+ ckenham":geo:51.4559,-0.3415
+DESCRIPTION:🏆 Guinness Six Nations · Round 2\n🇬🇧 UK kick-off: Sun
+  14 Feb\, 15:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Allianz Stadiu
+ m\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 
+ 🇫🇷 France (Les Bleus) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:41274fec-2d66-417d-8012-b64368e800c7@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270220T141000Z
+DTEND:20270220T161000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales vs Ireland 🇮🇪
+LOCATION:Principality Stadium\nWestgate St\, Cardiff CF10 1NS\, United King
+ dom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Westgate St, Cardiff CF10 
+ 1NS, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Principality Stadium":geo
+ :51.4782,-3.1826
+DESCRIPTION:🏆 Guinness Six Nations · Round 3\n🇬🇧 UK kick-off: Sat
+  20 Feb\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Principality S
+ tadium\, Cardiff\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 🇮🇪 Ir
+ eland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe7fd8a2-0e58-41ed-8e31-9869e2ec2e41@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270220T164000Z
+DTEND:20270220T184000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Italy 🇮🇹
+LOCATION:Allianz Stadium\, Twickenham\n200 Whitton Rd\, Twickenham TW2 7BA\
+ , United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="200 Whitton Rd, Twickenham
+  TW2 7BA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Allianz Stadium, Twi
+ ckenham":geo:51.4559,-0.3415
+DESCRIPTION:🏆 Guinness Six Nations · Round 3\n🇬🇧 UK kick-off: Sat
+  20 Feb\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Allianz Stadiu
+ m\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 
+ 🇮🇹 Italy (Azzurri) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ed4ec9d6-72f8-47f8-822c-cdf662c4d80b@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270221T151000Z
+DTEND:20270221T171000Z
+SUMMARY:🏉 🇫🇷 France vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+LOCATION:Stade de France\n93200 Saint-Denis\, France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="93200 Saint-Denis, France"
+ ;X-APPLE-RADIUS=300;X-TITLE="Stade de France":geo:48.9245,2.3602
+DESCRIPTION:🏆 Guinness Six Nations · Round 3\n🇬🇧 UK kick-off: Sun
+  21 Feb\, 15:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Stade de Franc
+ e\, Paris\n🇫🇷 France (Les Bleus) (home) · 🏴󠁧󠁢󠁳󠁣󠁴
+ 󠁿 Scotland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3e2be9-232e-4755-bacb-0d99c7fcb501@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270305T201000Z
+DTEND:20270305T221000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Ireland 🇮🇪
+LOCATION:Scottish Gas Murrayfield\nRoseburn St\, Edinburgh EH12 5PJ\, Unite
+ d Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roseburn St, Edinburgh EH1
+ 2 5PJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Scottish Gas Murrayfiel
+ d":geo:55.9422,-3.2409
+DESCRIPTION:🏆 Guinness Six Nations · Round 4\n🇬🇧 UK kick-off: Fri
+  05 Mar\, 20:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Scottish Gas M
+ urrayfield\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 
+ 🇮🇪 Ireland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:80d692c4-f212-433c-927f-5e41f54c9dc8@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270306T141000Z
+DTEND:20270306T161000Z
+SUMMARY:🏉 🇮🇹 Italy vs France 🇫🇷
+LOCATION:Stadio Olimpico\nViale dei Gladiatori\, 00135 Rome\, Italy
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Viale dei Gladiatori, 0013
+ 5 Rome, Italy";X-APPLE-RADIUS=300;X-TITLE="Stadio Olimpico":geo:41.9339,12
+ .4547
+DESCRIPTION:🏆 Guinness Six Nations · Round 4\n🇬🇧 UK kick-off: Sat
+  06 Mar\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Stadio Olimpic
+ o\, Rome\n🇮🇹 Italy (Azzurri) (home) · 🇫🇷 France (Les Bleus) (
+ away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6225d2e-d9b8-436b-8956-829a58539024@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270306T164000Z
+DTEND:20270306T184000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales vs England 🏴󠁧󠁢󠁥
+ 󠁮󠁧󠁿
+LOCATION:Principality Stadium\nWestgate St\, Cardiff CF10 1NS\, United King
+ dom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Westgate St, Cardiff CF10 
+ 1NS, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Principality Stadium":geo
+ :51.4782,-3.1826
+DESCRIPTION:🏆 Guinness Six Nations · Round 4\n🇬🇧 UK kick-off: Sat
+  06 Mar\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Principality S
+ tadium\, Cardiff\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 🏴󠁧
+ 󠁢󠁥󠁮󠁧󠁿 England (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5775d7e5-eccc-4ccd-ab3e-4e8d5f10e7f1@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270313T141000Z
+DTEND:20270313T161000Z
+SUMMARY:🏉 🇮🇹 Italy vs Wales 🏴󠁧󠁢󠁷󠁬󠁳󠁿
+LOCATION:Stadio Olimpico\nViale dei Gladiatori\, 00135 Rome\, Italy
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Viale dei Gladiatori, 0013
+ 5 Rome, Italy";X-APPLE-RADIUS=300;X-TITLE="Stadio Olimpico":geo:41.9339,12
+ .4547
+DESCRIPTION:🏆 Guinness Six Nations · Round 5 · Super Saturday\n🇬
+ 🇧 UK kick-off: Sat 13 Mar\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n
+ 🏟️ Stadio Olimpico\, Rome\n🇮🇹 Italy (Azzurri) (home) · 🏴
+ 󠁧󠁢󠁷󠁬󠁳󠁿 Wales (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c1aaf8-0f24-403d-9c57-17745929d281@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270313T164000Z
+DTEND:20270313T184000Z
+SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Scotland 🏴󠁧󠁢
+ 󠁳󠁣󠁴󠁿
+LOCATION:Allianz Stadium\, Twickenham\n200 Whitton Rd\, Twickenham TW2 7BA\
+ , United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="200 Whitton Rd, Twickenham
+  TW2 7BA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Allianz Stadium, Twi
+ ckenham":geo:51.4559,-0.3415
+DESCRIPTION:🏆 Guinness Six Nations · Round 5 · Super Saturday\n🇬
+ 🇧 UK kick-off: Sat 13 Mar\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n
+ 🏟️ Allianz Stadium\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧
+ 󠁿 England (home) · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fc3c6d9f-6771-4823-99ff-2d509207302d@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270313T201000Z
+DTEND:20270313T221000Z
+SUMMARY:🏉 🇮🇪 Ireland vs France 🇫🇷
+LOCATION:Aviva Stadium\nLansdowne Rd\, Dublin 4\, Ireland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lansdowne Rd, Dublin 4, Ir
+ eland";X-APPLE-RADIUS=300;X-TITLE="Aviva Stadium":geo:53.3352,-6.2285
+DESCRIPTION:🏆 Guinness Six Nations · Round 5 · Super Saturday\n🇬
+ 🇧 UK kick-off: Sat 13 Mar\, 20:10\n📺 UK: BBC or ITV (free-to-air)\n
+ 🏟️ Aviva Stadium\, Dublin\n🇮🇪 Ireland (home) · 🇫🇷 France
+  (Les Bleus) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:da7c9a4b-832d-4973-82d6-f1c10085b791@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:🏉 🇦🇺 Australia vs New Zealand 🇳🇿
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Bledisloe Cup · Anzac Day Test\n⏰ Kick-off time TBC\n
+ 📺 UK: Sky Sports (TBC)\n🏟️ Brisbane Stadium\, Brisbane\n🇦🇺 A
+ ustralia (Wallabies) (home) · 🇳🇿 New Zealand (All Blacks) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4cf9bde9-b23f-40a8-af8d-44a9e7cd9191@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270710T071000Z
+DTEND:20270710T091000Z
+SUMMARY:🏉 🇳🇿 New Zealand vs South Africa 🇿🇦
+LOCATION:Eden Park\nReimers Ave\, Kingsland\, Auckland 1024\, New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Reimers Ave, Kingsland, Au
+ ckland 1024, New Zealand";X-APPLE-RADIUS=300;X-TITLE="Eden Park":geo:-36.8
+ 749,174.7449
+DESCRIPTION:🏆 Rugby Championship\n🇬🇧 UK kick-off: Sat 10 Jul\, 08:
+ 10\n🕐 Local kick-off: 19:10 Auckland\n📺 UK: Sky Sports (TBC)\n🏟
+ ️ Eden Park\, Auckland\n🇳🇿 New Zealand (All Blacks) (home) · 🇿
+ 🇦 South Africa (Springboks) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e8ad731b-82d6-4261-a993-3c3e78ceab09@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:🏉 🇦🇺 Australia vs Argentina 🇦🇷
+LOCATION:Sydney Football Stadium\nMoore Park Rd\, Moore Park NSW 2021\, Aus
+ tralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Park Rd, Moore Park 
+ NSW 2021, Australia";X-APPLE-RADIUS=300;X-TITLE="Sydney Football Stadium":
+ geo:-33.8889,151.2247
+DESCRIPTION:🏆 Rugby Championship\n⏰ Kick-off time TBC\n📺 UK: Sky Sp
+ orts (TBC)\n🏟️ Sydney Football Stadium\, Sydney\n🇦🇺 Australia (
+ Wallabies) (home) · 🇦🇷 Argentina (Los Pumas) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4999909e-4d7f-4df3-86c0-9761069a768a@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270717T071000Z
+DTEND:20270717T091000Z
+SUMMARY:🏉 🇳🇿 New Zealand vs South Africa 🇿🇦
+LOCATION:One New Zealand Stadium\nChristchurch\, New Zealand
+DESCRIPTION:🏆 Rugby Championship\n🇬🇧 UK kick-off: Sat 17 Jul\, 08:
+ 10\n🕐 Local kick-off: 19:10 Christchurch\n📺 UK: Sky Sports (TBC)\n
+ 🏟️ One New Zealand Stadium\, Christchurch\n🇳🇿 New Zealand (All 
+ Blacks) (home) · 🇿🇦 South Africa (Springboks) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52ddd9e2-7837-4cf3-8fd3-28b1403b86a4@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:🏉 🇦🇺 Australia vs Argentina 🇦🇷
+LOCATION:North Queensland Stadium\nTownsville City QLD 4810\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Townsville City QLD 4810, 
+ Australia";X-APPLE-RADIUS=300;X-TITLE="North Queensland Stadium":geo:-19.2
+ 58,146.817
+DESCRIPTION:🏆 Rugby Championship\n⏰ Kick-off time TBC\n📺 UK: Sky Sp
+ orts (TBC)\n🏟️ North Queensland Stadium\, Townsville\n🇦🇺 Austra
+ lia (Wallabies) (home) · 🇦🇷 Argentina (Los Pumas) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd14c6a5-f004-4826-b78f-b4a243972e1d@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:1
+DTSTART:20270731T054500Z
+DTEND:20270731T074500Z
+SUMMARY:🏉 🇦🇺 Australia vs New Zealand 🇳🇿
+LOCATION:Melbourne Cricket Ground\nBrunton Ave\, Richmond VIC 3002\, Austra
+ lia
+DESCRIPTION:🏆 Rugby Championship · Bledisloe Cup\n🇬🇧 UK kick-off:
+  Sat 31 Jul\, 06:45\n🕐 Local kick-off: 15:45 Melbourne\n📺 UK: Sky Sp
+ orts (TBC)\n🏟️ Melbourne Cricket Ground (MCG)\, Melbourne\n🇦🇺 A
+ ustralia (Wallabies) (home) · 🇳🇿 New Zealand (All Blacks) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:750ff25d-e641-4733-8661-a3b67380871b@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270807T071000Z
+DTEND:20270807T091000Z
+SUMMARY:🏉 🇳🇿 New Zealand vs Australia 🇦🇺
+LOCATION:Eden Park\nReimers Ave\, Kingsland\, Auckland 1024\, New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Reimers Ave, Kingsland, Au
+ ckland 1024, New Zealand";X-APPLE-RADIUS=300;X-TITLE="Eden Park":geo:-36.8
+ 749,174.7449
+DESCRIPTION:🏆 Rugby Championship · Bledisloe Cup\n🇬🇧 UK kick-off:
+  Sat 07 Aug\, 08:10\n🕐 Local kick-off: 19:10 Auckland\n📺 UK: Sky Spo
+ rts (TBC)\n🏟️ Eden Park\, Auckland\n🇳🇿 New Zealand (All Blacks)
+  (home) · 🇦🇺 Australia (Wallabies) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba47f0f4-c0f3-4574-b85a-83e6b0746573@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20270917T071000Z
+DTEND:20270917T091000Z
+SUMMARY:🏉 🇳🇿 New Zealand vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+LOCATION:Forsyth Barr Stadium\n130 Anzac Ave\, Dunedin 9016\, New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="130 Anzac Ave, Dunedin 901
+ 6, New Zealand";X-APPLE-RADIUS=300;X-TITLE="Forsyth Barr Stadium":geo:-45.
+ 8696,170.5246
+DESCRIPTION:🏉 Rugby World Cup warm-up\n🇬🇧 UK kick-off: Fri 17 Sep\
+ , 08:10\n🕐 Local kick-off: 19:10 Dunedin\n📺 UK: Sky Sports (TBC)\n
+ 🏟️ Forsyth Barr Stadium\, Dunedin\n🇳🇿 New Zealand (All Blacks) 
+ (home) · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abf82ef0-b53d-453b-95c9-3095fbe9244f@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:🏉 🇦🇺 Australia vs Ireland 🇮🇪
+LOCATION:GIO Stadium Canberra\nBattye St\, Bruce ACT 2617\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Battye St, Bruce ACT 2617,
+  Australia";X-APPLE-RADIUS=300;X-TITLE="GIO Stadium Canberra":geo:-35.2502
+ ,149.1027
+DESCRIPTION:🏉 Rugby World Cup warm-up\n⏰ Kick-off time TBC\n📺 UK: S
+ ky Sports (TBC)\n🏟️ GIO Stadium Canberra\, Canberra\n🇦🇺 Austral
+ ia (Wallabies) (home) · 🇮🇪 Ireland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:54e24b93-f6f3-4613-9b96-36eebe9b55a5@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:1
+DTSTART:20270918T080000Z
+DTEND:20270918T100000Z
+SUMMARY:🏉 🇿🇦 South Africa vs Fiji 🇫🇯
+LOCATION:polytec Stadium (Central Coast Stadium)\nDane Dr\, Gosford NSW 225
+ 0\, Australia
+DESCRIPTION:🏉 Rugby World Cup warm-up · Springboks' final warm-up\n🇬
+ 🇧 UK kick-off: Sat 18 Sep\, 09:00\n🕐 Local kick-off: 18:00 Gosford\n
+ 📺 UK: Sky Sports (TBC)\n🏟️ polytec Stadium\, Gosford\n🇿🇦 Sou
+ th Africa (Springboks) (home) · 🇫🇯 Fiji (Flying Fijians) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ff4de093-f335-4165-9ce1-e66fe8ab2a2e@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271001T104500Z
+DTEND:20271001T124500Z
+SUMMARY:🏉 🇦🇺 Australia vs Hong Kong China 🇭🇰
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool A\n🇬🇧 UK kick-off: Fri 
+ 01 Oct\, 11:45\n🕐 Local kick-off: 18:45 Perth\n📺 UK: ITV\n🏟️ Pe
+ rth Stadium\, Perth\n🇦🇺 Australia (Wallabies) (home) · 🇭🇰 Hon
+ g Kong China (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:344be981-b154-40e0-b352-96619fbc5d83@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271002T051500Z
+DTEND:20271002T071500Z
+SUMMARY:🏉 🇳🇿 New Zealand vs Chile 🇨🇱
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool A\n🇬🇧 UK kick-off: Sat 
+ 02 Oct\, 06:15\n🕐 Local kick-off: 13:15 Perth\n📺 UK: ITV\n🏟️ Pe
+ rth Stadium\, Perth\n🇳🇿 New Zealand (All Blacks) (home) · 🇨🇱 
+ Chile (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9bd29c81-f8ac-446a-baad-2958e14dd09a@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271009T061000Z
+DTEND:20271009T081000Z
+SUMMARY:🏉 🇳🇿 New Zealand vs Australia 🇦🇺
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool A\n🇬🇧 UK kick-off: Sat 
+ 09 Oct\, 07:10\n🕐 Local kick-off: 17:10 Sydney\n📺 UK: ITV\n🏟️ S
+ tadium Australia\, Sydney\n🇳🇿 New Zealand (All Blacks) (home) · 
+ 🇦🇺 Australia (Wallabies) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1aed0aad-b361-433f-9866-043040864b2c@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271015T061500Z
+DTEND:20271015T081500Z
+SUMMARY:🏉 🇳🇿 New Zealand vs Hong Kong China 🇭🇰
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool A\n🇬🇧 UK kick-off: Fri 
+ 15 Oct\, 07:15\n🕐 Local kick-off: 17:15 Melbourne\n📺 UK: ITV\n🏟
+ ️ Docklands Stadium\, Melbourne\n🇳🇿 New Zealand (All Blacks) (home
+ ) · 🇭🇰 Hong Kong China (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f97d426a-8917-403a-b44d-ca6e5b4e621b@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271016T051000Z
+DTEND:20271016T071000Z
+SUMMARY:🏉 🇦🇺 Australia vs Chile 🇨🇱
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool A\n🇬🇧 UK kick-off: Sat 
+ 16 Oct\, 06:10\n🕐 Local kick-off: 15:10 Brisbane\n📺 UK: ITV\n🏟️
+  Brisbane Stadium\, Brisbane\n🇦🇺 Australia (Wallabies) (home) · 
+ 🇨🇱 Chile (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:452c75a2-1110-480c-871a-97bbe6b29e72@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271003T034500Z
+DTEND:20271003T054500Z
+SUMMARY:🏉 🇿🇦 South Africa vs Italy 🇮🇹
+LOCATION:Adelaide Oval\nWar Memorial Dr\, North Adelaide SA 5006\, Australi
+ a
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="War Memorial Dr, North Ade
+ laide SA 5006, Australia";X-APPLE-RADIUS=300;X-TITLE="Adelaide Oval":geo:-
+ 34.9156,138.5961
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Sun 
+ 03 Oct\, 04:45\n🕐 Local kick-off: 14:15 Adelaide\n📺 UK: ITV\n🏟️
+  Adelaide Oval\, Adelaide\n🇿🇦 South Africa (Springboks) (home) · 
+ 🇮🇹 Italy (Azzurri) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fb195ac8-b5fb-4d2f-ae12-68719592acaa@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271003T101500Z
+DTEND:20271003T121500Z
+SUMMARY:🏉 🇬🇪 Georgia vs Romania 🇷🇴
+LOCATION:North Queensland Stadium\nTownsville City QLD 4810\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Townsville City QLD 4810, 
+ Australia";X-APPLE-RADIUS=300;X-TITLE="North Queensland Stadium":geo:-19.2
+ 58,146.817
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Sun 
+ 03 Oct\, 11:15\n🕐 Local kick-off: 20:15 Townsville\n📺 UK: ITV\n🏟
+ ️ North Queensland Stadium\, Townsville\n🇬🇪 Georgia (Lelos) (home)
+  · 🇷🇴 Romania (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8fae1cce-ae8d-476b-9872-b540c0ee7016@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271010T064500Z
+DTEND:20271010T084500Z
+SUMMARY:🏉 🇿🇦 South Africa vs Georgia 🇬🇪
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Sun 
+ 10 Oct\, 07:45\n🕐 Local kick-off: 16:45 Brisbane\n📺 UK: ITV\n🏟️
+  Brisbane Stadium\, Brisbane\n🇿🇦 South Africa (Springboks) (home) ·
+  🇬🇪 Georgia (Lelos) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eaa29e25-a80b-4703-bfd5-b89be7be944d@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271011T084500Z
+DTEND:20271011T104500Z
+SUMMARY:🏉 🇮🇹 Italy vs Romania 🇷🇴
+LOCATION:Sydney Football Stadium\nMoore Park Rd\, Moore Park NSW 2021\, Aus
+ tralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Park Rd, Moore Park 
+ NSW 2021, Australia";X-APPLE-RADIUS=300;X-TITLE="Sydney Football Stadium":
+ geo:-33.8889,151.2247
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Mon 
+ 11 Oct\, 09:45\n🕐 Local kick-off: 19:45 Sydney\n📺 UK: ITV\n🏟️ S
+ ydney Football Stadium\, Sydney\n🇮🇹 Italy (Azzurri) (home) · 🇷
+ 🇴 Romania (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3023ec6-a3fa-4bed-8f62-da8ae09bfbb1@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271017T011500Z
+DTEND:20271017T031500Z
+SUMMARY:🏉 🇮🇹 Italy vs Georgia 🇬🇪
+LOCATION:Newcastle Stadium\nTurton Rd\, New Lambton NSW 2305\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Turton Rd, New Lambton NSW
+  2305, Australia";X-APPLE-RADIUS=300;X-TITLE="Newcastle Stadium":geo:-32.9
+ 184,151.7266
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Sun 
+ 17 Oct\, 02:15\n🕐 Local kick-off: 12:15 Newcastle\n📺 UK: ITV\n🏟
+ ️ Newcastle Stadium\, Newcastle\n🇮🇹 Italy (Azzurri) (home) · 🇬
+ 🇪 Georgia (Lelos) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba65ddb2-f649-40b7-a70c-4eff6501c3ec@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271017T111500Z
+DTEND:20271017T131500Z
+SUMMARY:🏉 🇿🇦 South Africa vs Romania 🇷🇴
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Sun 
+ 17 Oct\, 12:15\n🕐 Local kick-off: 19:15 Perth\n📺 UK: ITV\n🏟️ Pe
+ rth Stadium\, Perth\n🇿🇦 South Africa (Springboks) (home) · 🇷🇴
+  Romania (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7adbd343-d6d1-47f1-b6ee-9feb86a4312f@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271004T031500Z
+DTEND:20271004T051500Z
+SUMMARY:🏉 🇫🇯 Fiji vs Spain 🇪🇸
+LOCATION:Newcastle Stadium\nTurton Rd\, New Lambton NSW 2305\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Turton Rd, New Lambton NSW
+  2305, Australia";X-APPLE-RADIUS=300;X-TITLE="Newcastle Stadium":geo:-32.9
+ 184,151.7266
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool C\n🇬🇧 UK kick-off: Mon 
+ 04 Oct\, 04:15\n🕐 Local kick-off: 14:15 Newcastle\n📺 UK: ITV\n🏟
+ ️ Newcastle Stadium\, Newcastle\n🇫🇯 Fiji (Flying Fijians) (home) 
+ · 🇪🇸 Spain (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb52829-85de-465f-8ec5-449ef83bffe5@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271004T084500Z
+DTEND:20271004T104500Z
+SUMMARY:🏉 🇦🇷 Argentina vs Canada 🇨🇦
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool C\n🇬🇧 UK kick-off: Mon 
+ 04 Oct\, 09:45\n🕐 Local kick-off: 18:45 Brisbane\n📺 UK: ITV\n🏟️
+  Brisbane Stadium\, Brisbane\n🇦🇷 Argentina (Los Pumas) (home) · 
+ 🇨🇦 Canada (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ee3c6da-b7fa-49bb-b941-39624f87f1fb@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271010T014500Z
+DTEND:20271010T034500Z
+SUMMARY:🏉 🇫🇯 Fiji vs Canada 🇨🇦
+LOCATION:Adelaide Oval\nWar Memorial Dr\, North Adelaide SA 5006\, Australi
+ a
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="War Memorial Dr, North Ade
+ laide SA 5006, Australia";X-APPLE-RADIUS=300;X-TITLE="Adelaide Oval":geo:-
+ 34.9156,138.5961
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool C\n🇬🇧 UK kick-off: Sun 
+ 10 Oct\, 02:45\n🕐 Local kick-off: 12:15 Adelaide\n📺 UK: ITV\n🏟️
+  Adelaide Oval\, Adelaide\n🇫🇯 Fiji (Flying Fijians) (home) · 🇨
+ 🇦 Canada (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d6e1df8d-5349-45ca-b39b-03b896cf3791@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271010T041500Z
+DTEND:20271010T061500Z
+SUMMARY:🏉 🇦🇷 Argentina vs Spain 🇪🇸
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool C\n🇬🇧 UK kick-off: Sun 
+ 10 Oct\, 05:15\n🕐 Local kick-off: 15:15 Melbourne\n📺 UK: ITV\n🏟
+ ️ Docklands Stadium\, Melbourne\n🇦🇷 Argentina (Los Pumas) (home) 
+ · 🇪🇸 Spain (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd9415a-e2cf-4ace-ad4e-5ca353a4bd59@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271016T024500Z
+DTEND:20271016T044500Z
+SUMMARY:🏉 🇦🇷 Argentina vs Fiji 🇫🇯
+LOCATION:Adelaide Oval\nWar Memorial Dr\, North Adelaide SA 5006\, Australi
+ a
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="War Memorial Dr, North Ade
+ laide SA 5006, Australia";X-APPLE-RADIUS=300;X-TITLE="Adelaide Oval":geo:-
+ 34.9156,138.5961
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool C\n🇬🇧 UK kick-off: Sat 
+ 16 Oct\, 03:45\n🕐 Local kick-off: 13:15 Adelaide\n📺 UK: ITV\n🏟️
+  Adelaide Oval\, Adelaide\n🇦🇷 Argentina (Los Pumas) (home) · 🇫
+ 🇯 Fiji (Flying Fijians) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fce8b1ef-bcfd-4e43-846a-df0d691c4eec@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271003T061500Z
+DTEND:20271003T081500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Uruguay 🇺🇾
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool D\n🇬🇧 UK kick-off: Sun 
+ 03 Oct\, 07:15\n🕐 Local kick-off: 17:15 Melbourne\n📺 UK: ITV\n🏟
+ ️ Docklands Stadium\, Melbourne\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (
+ home) · 🇺🇾 Uruguay (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe84bd44-8b76-4f82-be58-2725331fdffe@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271004T061500Z
+DTEND:20271004T081500Z
+SUMMARY:🏉 🇮🇪 Ireland vs Portugal 🇵🇹
+LOCATION:Sydney Football Stadium\nMoore Park Rd\, Moore Park NSW 2021\, Aus
+ tralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Park Rd, Moore Park 
+ NSW 2021, Australia";X-APPLE-RADIUS=300;X-TITLE="Sydney Football Stadium":
+ geo:-33.8889,151.2247
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool D\n🇬🇧 UK kick-off: Mon 
+ 04 Oct\, 07:15\n🕐 Local kick-off: 17:15 Sydney\n📺 UK: ITV\n🏟️ S
+ ydney Football Stadium\, Sydney\n🇮🇪 Ireland (home) · 🇵🇹 Portu
+ gal (Os Lobos) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2bc8e0b2-fc20-4e93-abaf-84a65ba1a53e@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271010T094500Z
+DTEND:20271010T114500Z
+SUMMARY:🏉 🇮🇪 Ireland vs Scotland 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool D\n🇬🇧 UK kick-off: Sun 
+ 10 Oct\, 10:45\n🕐 Local kick-off: 17:45 Perth\n📺 UK: ITV\n🏟️ Pe
+ rth Stadium\, Perth\n🇮🇪 Ireland (home) · 🏴󠁧󠁢󠁳󠁣󠁴
+ 󠁿 Scotland (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0353f7-988c-468a-ad5f-fc252e2beb0c@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271011T061500Z
+DTEND:20271011T081500Z
+SUMMARY:🏉 🇺🇾 Uruguay vs Portugal 🇵🇹
+LOCATION:Newcastle Stadium\nTurton Rd\, New Lambton NSW 2305\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Turton Rd, New Lambton NSW
+  2305, Australia";X-APPLE-RADIUS=300;X-TITLE="Newcastle Stadium":geo:-32.9
+ 184,151.7266
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool D\n🇬🇧 UK kick-off: Mon 
+ 11 Oct\, 07:15\n🕐 Local kick-off: 17:15 Newcastle\n📺 UK: ITV\n🏟
+ ️ Newcastle Stadium\, Newcastle\n🇺🇾 Uruguay (home) · 🇵🇹 Por
+ tugal (Os Lobos) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9aca8141-ef37-4161-b174-ee51a4ab2ab4@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271017T034500Z
+DTEND:20271017T054500Z
+SUMMARY:🏉 🇮🇪 Ireland vs Uruguay 🇺🇾
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool D\n🇬🇧 UK kick-off: Sun 
+ 17 Oct\, 04:45\n🕐 Local kick-off: 14:45 Melbourne\n📺 UK: ITV\n🏟
+ ️ Docklands Stadium\, Melbourne\n🇮🇪 Ireland (home) · 🇺🇾 Uru
+ guay (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f80b68f8-d979-432f-927f-f72850e191e6@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271017T061500Z
+DTEND:20271017T081500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Portugal 🇵🇹
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool D\n🇬🇧 UK kick-off: Sun 
+ 17 Oct\, 07:15\n🕐 Local kick-off: 16:15 Brisbane\n📺 UK: ITV\n🏟️
+  Brisbane Stadium\, Brisbane\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home)
+  · 🇵🇹 Portugal (Os Lobos) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:afc9ad44-7b39-4538-9eb5-d164c629d340@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271002T074500Z
+DTEND:20271002T094500Z
+SUMMARY:🏉 🇫🇷 France vs USA 🇺🇸
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool E\n🇬🇧 UK kick-off: Sat 
+ 02 Oct\, 08:45\n🕐 Local kick-off: 17:45 Melbourne\n📺 UK: ITV\n🏟
+ ️ Docklands Stadium\, Melbourne\n🇫🇷 France (Les Bleus) (home) · 
+ 🇺🇸 USA (Eagles) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1973a0-d117-40ec-8391-3f1d8df85b79@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271003T011500Z
+DTEND:20271003T031500Z
+SUMMARY:🏉 🇯🇵 Japan vs Samoa 🇼🇸
+LOCATION:Newcastle Stadium\nTurton Rd\, New Lambton NSW 2305\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Turton Rd, New Lambton NSW
+  2305, Australia";X-APPLE-RADIUS=300;X-TITLE="Newcastle Stadium":geo:-32.9
+ 184,151.7266
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool E\n🇬🇧 UK kick-off: Sun 
+ 03 Oct\, 02:15\n🕐 Local kick-off: 12:15 Newcastle\n📺 UK: ITV\n🏟
+ ️ Newcastle Stadium\, Newcastle\n🇯🇵 Japan (Brave Blossoms) (home) 
+ · 🇼🇸 Samoa (Manu Samoa) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:947cb711-a35d-424c-86dd-a12eca5538b6@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271009T041500Z
+DTEND:20271009T061500Z
+SUMMARY:🏉 🇺🇸 USA vs Samoa 🇼🇸
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool E\n🇬🇧 UK kick-off: Sat 
+ 09 Oct\, 05:15\n🕐 Local kick-off: 12:15 Perth\n📺 UK: ITV\n🏟️ Pe
+ rth Stadium\, Perth\n🇺🇸 USA (Eagles) (home) · 🇼🇸 Samoa (Manu 
+ Samoa) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3cd7a1f3-30ff-43bb-9f02-c43b65f1081c@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271009T084500Z
+DTEND:20271009T104500Z
+SUMMARY:🏉 🇫🇷 France vs Japan 🇯🇵
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool E\n🇬🇧 UK kick-off: Sat 
+ 09 Oct\, 09:45\n🕐 Local kick-off: 18:45 Brisbane\n📺 UK: ITV\n🏟️
+  Brisbane Stadium\, Brisbane\n🇫🇷 France (Les Bleus) (home) · 🇯
+ 🇵 Japan (Brave Blossoms) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3da8a92d-9af0-4676-b997-e1663351f58f@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271015T093000Z
+DTEND:20271015T113000Z
+SUMMARY:🏉 🇯🇵 Japan vs USA 🇺🇸
+LOCATION:Adelaide Oval\nWar Memorial Dr\, North Adelaide SA 5006\, Australi
+ a
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="War Memorial Dr, North Ade
+ laide SA 5006, Australia";X-APPLE-RADIUS=300;X-TITLE="Adelaide Oval":geo:-
+ 34.9156,138.5961
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool E\n🇬🇧 UK kick-off: Fri 
+ 15 Oct\, 10:30\n🕐 Local kick-off: 20:00 Adelaide\n📺 UK: ITV\n🏟️
+  Adelaide Oval\, Adelaide\n🇯🇵 Japan (Brave Blossoms) (home) · 🇺
+ 🇸 USA (Eagles) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:483cb041-25d2-4002-994b-19afe6785bc1@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271017T084500Z
+DTEND:20271017T104500Z
+SUMMARY:🏉 🇫🇷 France vs Samoa 🇼🇸
+LOCATION:Sydney Football Stadium\nMoore Park Rd\, Moore Park NSW 2021\, Aus
+ tralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Park Rd, Moore Park 
+ NSW 2021, Australia";X-APPLE-RADIUS=300;X-TITLE="Sydney Football Stadium":
+ geo:-33.8889,151.2247
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool E\n🇬🇧 UK kick-off: Sun 
+ 17 Oct\, 09:45\n🕐 Local kick-off: 19:45 Sydney\n📺 UK: ITV\n🏟️ S
+ ydney Football Stadium\, Sydney\n🇫🇷 France (Les Bleus) (home) · 
+ 🇼🇸 Samoa (Manu Samoa) (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ef7e06f2-d8ab-49be-984a-f2dc086afe2b@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271002T024500Z
+DTEND:20271002T044500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales vs Zimbabwe 🇿🇼
+LOCATION:Adelaide Oval\nWar Memorial Dr\, North Adelaide SA 5006\, Australi
+ a
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="War Memorial Dr, North Ade
+ laide SA 5006, Australia";X-APPLE-RADIUS=300;X-TITLE="Adelaide Oval":geo:-
+ 34.9156,138.5961
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool F\n🇬🇧 UK kick-off: Sat 
+ 02 Oct\, 03:45\n🕐 Local kick-off: 12:15 Adelaide\n📺 UK: ITV\n🏟️
+  Adelaide Oval\, Adelaide\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 
+ 🇿🇼 Zimbabwe (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:212fd222-89ca-4029-8890-f8be69c483e1@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271002T101500Z
+DTEND:20271002T121500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Tonga 🇹🇴
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool F\n🇬🇧 UK kick-off: Sat 
+ 02 Oct\, 11:15\n🕐 Local kick-off: 20:15 Brisbane\n📺 UK: ITV\n🏟️
+  Brisbane Stadium\, Brisbane\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) 
+ · 🇹🇴 Tonga (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cb8e4cc0-e063-4301-9345-246e3a144d25@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271008T071500Z
+DTEND:20271008T091500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales vs Tonga 🇹🇴
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool F\n🇬🇧 UK kick-off: Fri 
+ 08 Oct\, 08:15\n🕐 Local kick-off: 18:15 Melbourne\n📺 UK: ITV\n🏟
+ ️ Docklands Stadium\, Melbourne\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (hom
+ e) · 🇹🇴 Tonga (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3a4876d1-baa8-4ecb-93ab-1c7415b357de@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271008T094500Z
+DTEND:20271008T114500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Zimbabwe 🇿🇼
+LOCATION:Adelaide Oval\nWar Memorial Dr\, North Adelaide SA 5006\, Australi
+ a
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="War Memorial Dr, North Ade
+ laide SA 5006, Australia";X-APPLE-RADIUS=300;X-TITLE="Adelaide Oval":geo:-
+ 34.9156,138.5961
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool F\n🇬🇧 UK kick-off: Fri 
+ 08 Oct\, 10:45\n🕐 Local kick-off: 20:15 Adelaide\n📺 UK: ITV\n🏟️
+  Adelaide Oval\, Adelaide\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 
+ 🇿🇼 Zimbabwe (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a0dc2d4-4051-49e9-9748-86501fc92fb1@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271016T084500Z
+DTEND:20271016T104500Z
+SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Wales 🏴󠁧󠁢󠁷
+ 󠁬󠁳󠁿
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Pool F\n🇬🇧 UK kick-off: Sat 
+ 16 Oct\, 09:45\n🕐 Local kick-off: 19:45 Sydney\n📺 UK: ITV\n🏟️ S
+ tadium Australia\, Sydney\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 
+ 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8014e6cf-1524-40fb-bbe3-197d497afa1c@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271023T031500Z
+DTEND:20271023T051500Z
+SUMMARY:🏉 RWC Round Of 16: 2nd Pool C vs 2nd Pool F
+LOCATION:Sydney Football Stadium\nMoore Park Rd\, Moore Park NSW 2021\, Aus
+ tralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Park Rd, Moore Park 
+ NSW 2021, Australia";X-APPLE-RADIUS=300;X-TITLE="Sydney Football Stadium":
+ geo:-33.8889,151.2247
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sat 23 Oct\, 04:15\n🕐 Local kick-off: 14:15 Sydney\n📺 UK: ITV\n🏟
+ ️ Sydney Football Stadium\, Sydney\nTeams confirmed when the previous ro
+ und ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:816fa0dd-224a-4dcf-9903-8a325d5bc6b4@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271023T054500Z
+DTEND:20271023T074500Z
+SUMMARY:🏉 RWC Round Of 16: 1st Pool A vs 3rd Pool C/E/F
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sat 23 Oct\, 06:45\n🕐 Local kick-off: 15:45 Brisbane\n📺 UK: ITV\n
+ 🏟️ Brisbane Stadium\, Brisbane\nTeams confirmed when the previous rou
+ nd ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5de23708-5936-4b40-9a9b-2d2d0c7d2179@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271023T104500Z
+DTEND:20271023T124500Z
+SUMMARY:🏉 RWC Round Of 16: 1st Pool B vs 3rd Pool D/E/F
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sat 23 Oct\, 11:45\n🕐 Local kick-off: 18:45 Perth\n📺 UK: ITV\n🏟
+ ️ Perth Stadium\, Perth\nTeams confirmed when the previous round ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:065f31d8-4071-472a-b0f3-c3c0bbb15007@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271023T081500Z
+DTEND:20271023T101500Z
+SUMMARY:🏉 RWC Round Of 16: 1st Pool E vs 2nd Pool D
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sat 23 Oct\, 09:15\n🕐 Local kick-off: 19:15 Melbourne\n📺 UK: ITV\n
+ 🏟️ Docklands Stadium\, Melbourne\nTeams confirmed when the previous r
+ ound ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:838ab30f-f7bb-4719-81f9-97b560d42b8b@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271024T031500Z
+DTEND:20271024T051500Z
+SUMMARY:🏉 RWC Round Of 16: 1st Pool C vs 3rd Pool A/E/F
+LOCATION:Sydney Football Stadium\nMoore Park Rd\, Moore Park NSW 2021\, Aus
+ tralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Moore Park Rd, Moore Park 
+ NSW 2021, Australia";X-APPLE-RADIUS=300;X-TITLE="Sydney Football Stadium":
+ geo:-33.8889,151.2247
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sun 24 Oct\, 04:15\n🕐 Local kick-off: 14:15 Sydney\n📺 UK: ITV\n🏟
+ ️ Sydney Football Stadium\, Sydney\nTeams confirmed when the previous ro
+ und ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:81c1f502-d375-4d95-ab75-457e0a4f70c7@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271024T054500Z
+DTEND:20271024T074500Z
+SUMMARY:🏉 RWC Round Of 16: 1st Pool D vs 3rd Pool B/E/F
+LOCATION:Docklands Stadium\n740 Bourke St\, Docklands VIC 3008\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="740 Bourke St, Docklands V
+ IC 3008, Australia";X-APPLE-RADIUS=300;X-TITLE="Docklands Stadium":geo:-37
+ .8165,144.9475
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sun 24 Oct\, 06:45\n🕐 Local kick-off: 16:45 Melbourne\n📺 UK: ITV\n
+ 🏟️ Docklands Stadium\, Melbourne\nTeams confirmed when the previous r
+ ound ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:30bad526-6887-43ef-ba7a-57ea989a6a27@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271024T081500Z
+DTEND:20271024T101500Z
+SUMMARY:🏉 RWC Round Of 16: 2nd Pool A vs 2nd Pool E
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sun 24 Oct\, 09:15\n🕐 Local kick-off: 18:15 Brisbane\n📺 UK: ITV\n
+ 🏟️ Brisbane Stadium\, Brisbane\nTeams confirmed when the previous rou
+ nd ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c231adfe-77b0-4f19-a90d-5f940028436b@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271024T104500Z
+DTEND:20271024T124500Z
+SUMMARY:🏉 RWC Round Of 16: 1st Pool F vs 2nd Pool B
+LOCATION:Perth Stadium\n333 Victoria Park Dr\, Burswood WA 6100\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="333 Victoria Park Dr, Burs
+ wood WA 6100, Australia";X-APPLE-RADIUS=300;X-TITLE="Perth Stadium":geo:-3
+ 1.9512,115.889
+DESCRIPTION:🏆 Rugby World Cup 2027 · Round Of 16\n🇬🇧 UK kick-off:
+  Sun 24 Oct\, 11:45\n🕐 Local kick-off: 18:45 Perth\n📺 UK: ITV\n🏟
+ ️ Perth Stadium\, Perth\nTeams confirmed when the previous round ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:80e2d6b9-bb67-45d7-a258-bb8b8e9f0b90@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271030T054500Z
+DTEND:20271030T074500Z
+SUMMARY:🏉 RWC Quarter-Final 1: Winner R16-2 vs Winner R16-4
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Quarter-Final 1\n🇬🇧 UK kick-
+ off: Sat 30 Oct\, 06:45\n🕐 Local kick-off: 16:45 Sydney\n📺 UK: ITV\n
+ 🏟️ Stadium Australia\, Sydney\nTeams confirmed when the previous roun
+ d ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:354d414a-56a7-46c6-a516-27d040a45f06@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271030T084500Z
+DTEND:20271030T104500Z
+SUMMARY:🏉 RWC Quarter-Final 2: Winner R16-1 vs Winner R16-3
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Quarter-Final 2\n🇬🇧 UK kick-
+ off: Sat 30 Oct\, 09:45\n🕐 Local kick-off: 18:45 Brisbane\n📺 UK: ITV
+ \n🏟️ Brisbane Stadium\, Brisbane\nTeams confirmed when the previous r
+ ound ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1da3551d-e06d-4da7-82a1-b17513ffabd5@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271031T060000Z
+DTEND:20271031T080000Z
+SUMMARY:🏉 RWC Quarter-Final 3: Winner R16-5 vs Winner R16-6
+LOCATION:Brisbane Stadium\n40 Castlemaine St\, Milton QLD 4064\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Castlemaine St, Milton 
+ QLD 4064, Australia";X-APPLE-RADIUS=300;X-TITLE="Brisbane Stadium":geo:-27
+ .4648,153.0095
+DESCRIPTION:🏆 Rugby World Cup 2027 · Quarter-Final 3\n🇬🇧 UK kick-
+ off: Sun 31 Oct\, 06:00\n🕐 Local kick-off: 16:00 Brisbane\n📺 UK: ITV
+ \n🏟️ Brisbane Stadium\, Brisbane\nTeams confirmed when the previous r
+ ound ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:201920f0-4edb-4e00-a250-7f2bc9dad4c4@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271031T090000Z
+DTEND:20271031T110000Z
+SUMMARY:🏉 RWC Quarter-Final 4: Winner R16-7 vs Winner R16-8
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Quarter-Final 4\n🇬🇧 UK kick-
+ off: Sun 31 Oct\, 09:00\n🕐 Local kick-off: 20:00 Sydney\n📺 UK: ITV\n
+ 🏟️ Stadium Australia\, Sydney\nTeams confirmed when the previous roun
+ d ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2f1bd7be-100a-40c6-b3ec-4989fbf59d94@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271105T090000Z
+DTEND:20271105T110000Z
+SUMMARY:🏉 🏆 RWC Semi-Final 1: Winner QF1 vs Winner QF2
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Semi-Final 1\n🇬🇧 UK kick-off
+ : Fri 05 Nov\, 09:00\n🕐 Local kick-off: 20:00 Sydney\n📺 UK: ITV\n
+ 🏟️ Stadium Australia\, Sydney\nTeams confirmed when the previous roun
+ d ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:efd67055-6387-4858-acb1-b73621247f4f@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271106T090000Z
+DTEND:20271106T110000Z
+SUMMARY:🏉 🏆 RWC Semi-Final 2: Winner QF3 vs Winner QF4
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Semi-Final 2\n🇬🇧 UK kick-off
+ : Sat 06 Nov\, 09:00\n🕐 Local kick-off: 20:00 Sydney\n📺 UK: ITV\n
+ 🏟️ Stadium Australia\, Sydney\nTeams confirmed when the previous roun
+ d ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8d6a8d7d-825a-4104-a136-06dac9993955@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271112T084500Z
+DTEND:20271112T104500Z
+SUMMARY:🏉 🏆 RWC Bronze Final: Loser SF1 vs Loser SF2
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Bronze Final\n🇬🇧 UK kick-off
+ : Fri 12 Nov\, 08:45\n🕐 Local kick-off: 19:45 Sydney\n📺 UK: ITV\n
+ 🏟️ Stadium Australia\, Sydney\nTeams confirmed when the previous roun
+ d ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ac3f926d-7ccd-4c0c-9301-e50711c45cea@claude-sports
+DTSTAMP:20261215T055546Z
+DTSTART:20271113T090000Z
+DTEND:20271113T110000Z
+SUMMARY:🏉 🏆 RWC FINAL: Winner SF1 vs Winner SF2
+LOCATION:Stadium Australia\nEdwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Edwin Flack Ave, Sydney Ol
+ ympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Stadium Austra
+ lia":geo:-33.847,151.0634
+DESCRIPTION:🏆 Rugby World Cup 2027 · Final\n🇬🇧 UK kick-off: Sat 1
+ 3 Nov\, 09:00\n🕐 Local kick-off: 20:00 Sydney\n📺 UK: ITV\n🏟️ St
+ adium Australia\, Sydney\nTeams confirmed when the previous round ends
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

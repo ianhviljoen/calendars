@@ -1,0 +1,233 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🥊 UFC
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:f94f2302-d8ce-409f-9902-ccc8ab94f37f@claude-sports
+DTSTAMP:20261215T060043Z
+DTSTART:20270117T010000Z
+DTEND:20270117T040000Z
+SUMMARY:🥊 UFC Fight Night: 🇲🇽 Yair Rodríguez vs Steve Garcia 🇺
+ 🇸
+LOCATION:American Airlines Center\n2500 Victory Ave\, Dallas\, TX 75219\, U
+ nited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2500 Victory Ave, Dallas, 
+ TX 75219, United States";X-APPLE-RADIUS=200;X-TITLE="American Airlines Cen
+ ter":geo:32.7905,-96.8103
+DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇲🇽 Yair Rodríguez
+  vs 🇺🇸 Steve Garcia · Featherweight\n🇬🇧 UK main card: Sun 17 
+ Jan\, 01:00\n🇺🇸 US main card: 8pm ET\n📺 UK: TNT Sports (TBC) · U
+ S: Paramount+\n🏟️ American Airlines Center\, Dallas\, TX
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Main card in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:783671e3-ad32-4871-98f6-eec8dbbdd720@claude-sports
+DTSTAMP:20261215T060043Z
+DTSTART:20270124T010000Z
+DTEND:20270124T040000Z
+SUMMARY:🥊 UFC Fight Night: 🇺🇸 Sean Brady vs Gabriel Bonfim 🇧
+ 🇷
+LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
+ s
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6650 El Camino Rd, Las Veg
+ as, NV 89118, United States";X-APPLE-RADIUS=200;X-TITLE="Meta APEX":geo:36
+ .0727,-115.1913
+DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇺🇸 Sean Brady vs 
+ 🇧🇷 Gabriel Bonfim · Welterweight\n🇬🇧 UK main card: Sun 24 Jan
+ \, 01:00\n🇺🇸 US main card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: 
+ Paramount+\n🏟️ Meta APEX\, Las Vegas\, NV
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Main card in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1dff327c-5308-41a0-bf32-4d87c13657e5@claude-sports
+DTSTAMP:20261215T060043Z
+DTSTART:20270131T020000Z
+DTEND:20270131T050000Z
+SUMMARY:🥊 🏆 UFC 336: 🇲🇲 Joshua Van vs Manel Kape 🇦🇴
+LOCATION:Scotiabank Arena\n40 Bay St\, Toronto\, ON M5J 2X2\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Bay St, Toronto, ON M5J
+  2X2, Canada";X-APPLE-RADIUS=200;X-TITLE="Scotiabank Arena":geo:43.6435,-7
+ 9.3791
+DESCRIPTION:🥊 UFC 336 · numbered event\n👊 Main event: 🇲🇲 Joshu
+ a Van vs 🇦🇴 Manel Kape · 🏆 Flyweight title\n🥈 Co-main: Carlos
+  Prates 🇧🇷 vs Michael Morales 🇪🇨 · interim welterweight title
+ \n🇬🇧 UK main card: Sun 31 Jan\, 02:00\n🇺🇸 US main card: 9pm ET
+ \n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Scotiabank Arena\, 
+ Toronto\, Canada
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Main card in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9c6a985e-ca39-4079-9d20-2ad0096d98e1@claude-sports
+DTSTAMP:20261215T060043Z
+DTSTART:20270207T010000Z
+DTEND:20270207T040000Z
+SUMMARY:🥊 UFC Fight Night Sydney: 🇦🇺 Quillan Salkilld vs Benoît S
+ aint Denis 🇫🇷
+LOCATION:Afterpay Arena\n19 Edwin Flack Ave\, Sydney Olympic Park NSW 2127\
+ , Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="19 Edwin Flack Ave, Sydney
+  Olympic Park NSW 2127, Australia";X-APPLE-RADIUS=200;X-TITLE="Afterpay Ar
+ ena":geo:-33.8524,151.0627
+DESCRIPTION:🥊 UFC Fight Night Sydney\n👊 Main event: 🇦🇺 Quillan 
+ Salkilld vs 🇫🇷 Benoît Saint Denis · Lightweight\n🇬🇧 UK main 
+ card: Sun 07 Feb\, 01:00\n🇺🇸 US main card: 8pm ET\n🇦🇺 Local ti
+ me in Sydney: Sun 7 Feb\, midday\n📺 UK: TNT Sports (TBC) · US: Paramou
+ nt+\n🏟️ Afterpay Arena\, Sydney\, Australia
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Main card in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:630a8e71-7c83-404f-893d-b8dc96402e50@claude-sports
+DTSTAMP:20261215T060043Z
+DTSTART:20270214T010000Z
+DTEND:20270214T040000Z
+SUMMARY:🥊 UFC Fight Night: 🇺🇸 Joe Pyfer vs Bo Nickal 🇺🇸
+LOCATION:Rocket Arena\n1 Center Ct\, Cleveland\, OH 44115\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Center Ct, Cleveland, OH
+  44115, United States";X-APPLE-RADIUS=200;X-TITLE="Rocket Arena":geo:41.49
+ 65,-81.6882
+DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇺🇸 Joe Pyfer vs 
+ 🇺🇸 Bo Nickal · Middleweight\n🇬🇧 UK main card: Sun 14 Feb\, 01
+ :00\n🇺🇸 US main card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: Param
+ ount+\n🏟️ Rocket Arena\, Cleveland\, OH
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Main card in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7eaaef11-a24d-4c70-a6af-088453b618f3@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:1
+DTSTART:20270221T010000Z
+DTEND:20270221T040000Z
+SUMMARY:🥊 🏆 UFC 337: 🇺🇸 Sean Strickland vs Nassourdine Imavov 
+ 🇫🇷
+LOCATION:Kia Center\n400 W Church St\, Orlando\, FL 32801\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="400 W Church St, Orlando, 
+ FL 32801, United States";X-APPLE-RADIUS=200;X-TITLE="Kia Center":geo:28.53
+ 92,-81.3839
+DESCRIPTION:🥊 UFC 337 · numbered event\n👊 Main event: 🇺🇸 Sean 
+ Strickland vs 🇫🇷 Nassourdine Imavov (rematch) · 🏆 Middleweight t
+ itle\n🇬🇧 UK main card: Sun 21 Feb\, 01:00 (TBC – could be 02:00)\n
+ 🇺🇸 US main card: 8pm ET per ufc.com (TBC) · prelims 5pm ET\n📺 UK
+ : TNT Sports (TBC) · US: Paramount+\n🏟️ Kia Center\, Orlando\, FL
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef9e236-154a-4a39-9936-a797da7b91a3@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:1
+DTSTART:20270228T010000Z
+DTEND:20270228T040000Z
+SUMMARY:🥊 UFC Fight Night – main event TBA
+LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
+ s
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6650 El Camino Rd, Las Veg
+ as, NV 89118, United States";X-APPLE-RADIUS=200;X-TITLE="Meta APEX":geo:36
+ .0727,-115.1913
+DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: to be announced\n🇬
+ 🇧 UK main card: Sun 28 Feb\, 01:00 · prelims 22:00 Sat\n🇺🇸 US ma
+ in card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Meta
+  APEX\, Las Vegas\, NV
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5a4cf872-93dc-4783-bb36-26a7e94cdcc7@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:0
+DTSTART:20270307T010000Z
+DTEND:20270307T040000Z
+SUMMARY:🥊 UFC Fight Night – main event TBA
+LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
+ s
+DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: to be announced\n🇬
+ 🇧 UK main card: Sun 7 Mar\, 01:00\n🇺🇸 US main card: 8pm ET\n📺 
+ UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Meta APEX\, Las Vegas\, NV
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:523582d6-5072-41b1-aeb4-34c9e2589c57@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:🥊 🇬🇧 UFC Fight Night London – card TBA
+LOCATION:The O2 Arena\nPeninsula Square\, London SE10 0DX\, United Kingdom
+DESCRIPTION:🥊 UFC Fight Night · London\n📅 Sat 20 Mar 2027\n👊 Main
+  event: to be announced\n⏰ Start times TBC\n🎟️ Tickets: general sal
+ e from 29 Jan\n📺 UK: TNT Sports (TBC)\n🏟️ The O2 Arena\, London
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd3b2b8d-40c6-4e04-87b5-dc97eb38fa4e@claude-sports
+DTSTAMP:20261217T044635Z
+SEQUENCE:0
+DTSTART:20270328T020000Z
+DTEND:20270328T050000Z
+SUMMARY:🥊 🇯🇵 UFC Fight Night Japan – main event TBA
+LOCATION:IG Arena\nNagoya\, Aichi\, Japan
+DESCRIPTION:🥊 UFC Fight Night · Nagoya\, Japan\n👊 Main event: to be 
+ announced\n🇬🇧 UK main card: Sun 28 Mar\, 03:00 BST (UK clocks go for
+ ward that night) · prelims 23:00 Sat 27 Mar\n🇯🇵 Local main card: Su
+ n 28 Mar\, 11:00 · 🇺🇸 US: Sat 27 Mar\, 10pm ET\n📺 UK: TNT Sports
+  (TBC) · US: Paramount+\n🏟️ IG Arena\, Nagoya
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

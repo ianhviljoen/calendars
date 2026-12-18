@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🥊 Boxing
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:ff6c2050-216a-412a-b3d9-5945e1d867d1@claude-sports
+DTSTAMP:20261215T060642Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🥊 🏆 🇬🇧 Daniel Dubois vs Joseph Parker 🇳🇿
+LOCATION:Co-op Live\nEtihad Campus\, Manchester M11 3DU\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Etihad Campus, Manchester 
+ M11 3DU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Co-op Live":geo:53.48
+ 4,-2.197
+DESCRIPTION:🏆 WBO World Heavyweight Title · 12 rounds\n🗓️ Sat 30 J
+ an 2027\n⏰ Ring walks usually ~10–11pm UK – time TBC\n🕰️ Origin
+ ally set for Feb 2025 – called off when Dubois fell ill\n📺 UK: DAZN\n
+ 🏟️ Co-op Live\, Manchester
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac387676-e087-4eb9-9dea-acaa646a6fe6@claude-sports
+DTSTAMP:20261217T010405Z
+SEQUENCE:0
+DTSTART:20261224T190000Z
+DTEND:20261224T230000Z
+SUMMARY:🥊 🇺🇸 Jake Paul vs Cédric Doumbé 🇫🇷
+LOCATION:Coca-Cola Arena\nCity Walk\, Dubai\, United Arab Emirates
+DESCRIPTION:🥊 Celebrity mega-fight · 8 rounds · cruiserweight\n🇬
+ 🇧 UK: Thu 24 Dec (Christmas Eve) · main card from 19:00 (11pm Dubai) 
+ · Paul ring walk time TBC\n📺 UK: DAZN PPV & Prime Video PPV\n🔙 Paul
+ 's first fight since his KO loss to Anthony Joshua\n🃏 Undercard: Chante
+ lle Cameron vs Mikaela Mayer II (super welterweight titles) · Alistair Ov
+ ereem vs Jimi Manuwa\n🏟️ Coca-Cola Arena\, Dubai
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
