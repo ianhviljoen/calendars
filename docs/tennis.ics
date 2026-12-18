@@ -26,21 +26,21 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9e34c9f9-2728-41a0-9df7-13bb51b79b94@claude-sports
-DTSTAMP:20261217T044609Z
-SEQUENCE:1
+DTSTAMP:20261218T202642Z
+SEQUENCE:2
 DTSTART:20261227T163000Z
-DTEND:20261227T213000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Night 1 (Quarter-finals)
+DTEND:20261227T180000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: 🇩🇪 Zverev vs Fritz 🇺
+ 🇸
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 of 3 (quarter-fin
- als)\n🇬🇧 UK start: 16:30 (7:30pm Riyadh)\n🎾 16:30 UK: Alexander Z
- verev vs Taylor Fritz\n🎾 Not before 18:00 UK: Daniil Medvedev vs Alex d
- e Minaur\n⏭️ Alcaraz and Djokovic have byes to the semi-finals\n👑 C
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 · quarter-final\
+ , first match\n🇬🇧 UK start: Sun 27 Dec\, 16:30 (7:30pm Riyadh)\n🎾
+  Alexander Zverev 🇩🇪 vs Taylor Fritz 🇺🇸 · winner plays Alcara
+ z\n⏭️ Next: Medvedev vs de Minaur\, not before 18:00 UK\n👑 Field: C
  arlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩
  🇪 · Daniil Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 🇦
- 🇺\n🔄 Medvedev replaces Jannik Sinner (out after knee surgery)\n🆕 
- New champion guaranteed – none of the six has won it before\n📺 UK: Ne
- tflix\n🏟️ ANB Arena\, Riyadh
+ 🇺\n🔄 Medvedev replaces Jannik Sinner (out after knee surgery)\n📺 
+ UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -51,19 +51,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94BFCF6F-8B47-4ECD-930F-812B9BA1CB8E
-DTSTAMP:20261217T044609Z
-SEQUENCE:1
+DTSTAMP:20261218T202642Z
+SEQUENCE:2
 DTSTART:20261228T163000Z
-DTEND:20261228T213000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Night 2 (Semi-finals)
+DTEND:20261228T180000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇪🇸 Alcaraz vs Zverev/Fri
+ tz
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 of 3 (semi-finals
- )\n🇬🇧 UK start: 16:30 (7:30pm Riyadh)\n🎾 16:30 UK: Carlos Alcaraz
-  vs Zverev/Fritz winner\n🎾 Not before 18:00 UK: Novak Djokovic vs Medve
- dev/de Minaur winner\n👑 Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷
- 🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Taylor Fritz 🇺
- 🇸 · Alex de Minaur 🇦🇺\n🗓️ Tue 29 Dec: rest day\n📺 UK: Ne
- tflix\n🏟️ ANB Arena\, Riyadh
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, f
+ irst match\n🇬🇧 UK start: Mon 28 Dec\, 16:30 (7:30pm Riyadh)\n🎾 Ca
+ rlos Alcaraz 🇪🇸 vs winner of Zverev/Fritz\n⏭️ Next: Djokovic sem
+ i-final\, not before 18:00 UK\n👑 Field: Carlos Alcaraz 🇪🇸 · Nova
+ k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Tay
+ lor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n🗓️ Tue 29 Dec: rest da
+ y\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -74,18 +75,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14BC18A2-E6D6-487C-BFC1-3B90A5521401
-DTSTAMP:20261217T044609Z
-SEQUENCE:1
+DTSTAMP:20261218T202642Z
+SEQUENCE:2
 DTSTART:20261230T163000Z
-DTEND:20261230T213000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Night 3 (Final) 🏆
+DTEND:20261230T180000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – 3rd-place match 🥉
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\n🇬🇧 UK 
- start: 16:30 (7:30pm Riyadh)\n🥉 16:30 UK: third-place match\n🏆 Not b
- efore 18:00 UK: Final\n💰 $6 million to the winner\n👑 Carlos Alcaraz 
- 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil
-  Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Ne
- tflix\n🏟️ ANB Arena\, Riyadh
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\, first match
+ \n🇬🇧 UK start: Wed 30 Dec\, 16:30 (7:30pm Riyadh)\n🥉 The two losi
+ ng semi-finalists\n⏭️ Next: the Final\, not before 18:00 UK\n👑 Fiel
+ d: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 
+ 🇩🇪 · Daniil Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 
+ 🇦🇺\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -348,21 +349,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b373771-7b65-454b-ae77-7c15a2d924f2@claude-sports
-DTSTAMP:20261218T192401Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261220
-SUMMARY:🎾 ✨ 🇮🇳 World Tennis League · Exhibition
+DTSTAMP:20261218T202642Z
+SEQUENCE:2
+DTSTART:20261219T093000Z
+DTEND:20261219T143000Z
+SUMMARY:🎾 ✨ 🇮🇳 World Tennis League – Day 3 (Kyrgios · Bublik)
 LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
  nataka\, India
-DESCRIPTION:🏆 Exhibition · mixed team league (4 teams) · group stage\,
-  days 1-3\n🇬🇧 UK start: Thu 17 – Sat 19 Dec\, 09:30 (3pm Bengaluru
- )\, two ties a day\n👥 Eagles: Nick Kyrgios · Kites: Alexander Bublik 
- · Hawks: Zizou Bergs\n🔥 Kyrgios vs Bublik: Fri 18 Dec (second tie)\n
- 🏁 Final: Sun 20 Dec\, 12:30 UK\n📺 UK: TBC\n🏟️ S.M. Krishna Tenn
- is Stadium\, Bengaluru
+DESCRIPTION:🏆 Exhibition · mixed team league (4 teams) · last day of t
+ he group stage\n🇬🇧 UK start: Sat 19 Dec\, 09:30 (3pm Bengaluru) · f
+ inish time TBC\n🎾 Tie 1 (09:30 UK): Falcons vs Kites (Alexander Bublik)
+ \n🎾 Tie 2 (straight after\, time TBC): Eagles (Nick Kyrgios) vs Hawks (
+ Zizou Bergs)\n🎾 Each tie: men's singles\, women's singles and two doubl
+ es sets · order within a tie not published\n🏁 Top two teams play the f
+ inal: Sun 20 Dec\, 12:30 UK\n📺 UK: TBC\n🏟️ S.M. Krishna Tennis Sta
+ dium\, Bengaluru
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13111c24-8966-4de2-b35c-3d21dd42230b@claude-sports
@@ -436,6 +444,76 @@ DESCRIPTION:🏆 Exhibition · mixed doubles tiebreak tournament on the eve
   of Indian Wells\n🇬🇧 UK start: Wed 3 Mar\, 03:00\n🕖 Local: Tue 2 
  Mar\, 7pm Indian Wells\n👥 Players: TBC\n📺 UK: TBC\n🏟️ Indian We
  lls Tennis Garden\, Stadium 2
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7bd89f9e-cf41-4b62-9fcb-807c3d27f637@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20261227T180000Z
+DTEND:20261227T193000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: Medvedev vs de Minaur 🇦🇺
+LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 · quarter-final\
+ , second match\n🇬🇧 UK start: Sun 27 Dec\, not before 18:00 (9pm Riya
+ dh) · after Zverev vs Fritz\n🎾 Daniil Medvedev vs Alex de Minaur 🇦
+ 🇺 · winner plays Djokovic\n👑 Field: Carlos Alcaraz 🇪🇸 · Nova
+ k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Tay
+ lor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Netflix\n🏟️ A
+ NB Arena\, Riyadh
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b60ec6a3-1a7e-46c1-bf2c-9dc49a06787e@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20261228T180000Z
+DTEND:20261228T193000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇷🇸 Djokovic vs Medvedev/
+ de Minaur
+LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, s
+ econd match\n🇬🇧 UK start: Mon 28 Dec\, not before 18:00 (9pm Riyadh)
+  · after the Alcaraz semi-final\n🎾 Novak Djokovic 🇷🇸 vs winner o
+ f Medvedev/de Minaur\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djokovi
+ c 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Taylor Fritz
+  🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Netflix\n🏟️ ANB Arena\
+ , Riyadh
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:97d62b8e-504c-4753-9919-291a7a92b31f@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20261230T180000Z
+DTEND:20261230T200000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Final 🏆
+LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · the Final\n🇬🇧 UK st
+ art: Wed 30 Dec\, not before 18:00 (9pm Riyadh) · after the 3rd-place mat
+ ch\n🏆 The two semi-final winners\n💰 $6 million to the winner · 🆕
+  a new champion is guaranteed\n👑 Field: Carlos Alcaraz 🇪🇸 · Nova
+ k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Tay
+ lor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Netflix\n🏟️ A
+ NB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -717,5 +795,545 @@ DESCRIPTION:🏆 Team event · 🟪 Indoor hard court\n🗓️ Mon 22 Nov
  ue TBC
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5860056-6159-4c15-aa71-e291f08dd020@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+SUMMARY:🎾 🌍 🇭🇷 Prižmić vs Shevchenko 🇰🇿 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group A · Croatia 🇭🇷 v Kazakhstan 
+ 🇰🇿\n🎾 Men's singles: Dino Prižmić 🇭🇷 vs Aleksandr Shevche
+ nko 🇰🇿 (named line-ups\; nations can change players)\n🇬🇧 UK st
+ art: Fri 01 Jan\, 02:00 (10am Perth) · men's singles is first\n🔁 Each 
+ tie: one men's singles\, one women's singles and a mixed doubles\n📺 UK:
+  TBC\n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c29570c-a024-4e0c-9ae8-5f8c5aecc41e@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270101T090000Z
+DTEND:20270101T110000Z
+SUMMARY:🎾 🌍 🇵🇱 Hurkacz vs Kym 🇨🇭 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group E · Poland 🇵🇱 v Switzerland 
+ 🇨🇭\n🎾 Men's singles: Hubert Hurkacz 🇵🇱 vs Jérôme Kym 🇨
+ 🇭 (named line-ups\; nations can change players)\n🇬🇧 Session start
+ s Fri 01 Jan\, 09:00 (5pm Perth) · men's singles is SECOND\, after the wo
+ men's singles (start time TBC)\n🔁 Each tie: one men's singles\, one wom
+ en's singles and a mixed doubles\n📺 UK: TBC\n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5fc3f0b9-3dad-4350-9238-3b41cbdb1f7a@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270101T233000Z
+DTEND:20270102T013000Z
+SUMMARY:🎾 🌍 🇫🇷 Fils vs Fery 🇬🇧 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group D · France 🇫🇷 v Great Britain 
+ 🇬🇧\n🎾 Men's singles: Arthur Fils 🇫🇷 vs Arthur Fery 🇬🇧
+  (named line-ups\; nations can change players)\n🇬🇧 UK start: Fri 01 
+ Jan\, 23:30 (10:30am Sydney) · men's singles is first\n🔁 Each tie: one
+  men's singles\, one women's singles and a mixed doubles\n📺 UK: TBC\n
+ 🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d7df10a9-051c-47a5-afac-7aa500906285@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270102T020000Z
+DTEND:20270102T040000Z
+SUMMARY:🎾 🌍 🇮🇹 Cobolli vs Rune 🇩🇰 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group C · Italy 🇮🇹 v Denmark 🇩🇰
+ \n🎾 Men's singles: Flavio Cobolli 🇮🇹 vs Holger Rune 🇩🇰 (nam
+ ed line-ups\; nations can change players)\n🇬🇧 UK start: Sat 02 Jan\,
+  02:00 (10am Perth) · men's singles is first\n🔁 Each tie: one men's si
+ ngles\, one women's singles and a mixed doubles\n📺 UK: TBC\n🏟️ RAC
+  Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:770edde7-9533-44d9-90c6-60b51b8381c3@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270102T063000Z
+DTEND:20270102T083000Z
+SUMMARY:🎾 🌍 🇨🇿 Lehečka vs Tsitsipas 🇬🇷 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group B · Czechia 🇨🇿 v Greece 🇬
+ 🇷\n🎾 Men's singles: Jiří Lehečka 🇨🇿 vs Stefanos Tsitsipas 
+ 🇬🇷 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Sat 02 Jan\, 06:30 (5:30pm Sydney) · men's singles is first\n🔁 Each t
+ ie: one men's singles\, one women's singles and a mixed doubles\n📺 UK: 
+ TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b19e8fc8-e189-4407-bf0d-540f5de26239@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270102T090000Z
+DTEND:20270102T110000Z
+SUMMARY:🎾 🌍 🇺🇸 Shelton vs Shevchenko 🇰🇿 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group A · USA 🇺🇸 v Kazakhstan 🇰
+ 🇿\n🎾 Men's singles: Ben Shelton 🇺🇸 vs Aleksandr Shevchenko 
+ 🇰🇿 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Sat 02 Jan\, 09:00 (5pm Perth) · men's singles is first\n🔁 Each tie: 
+ one men's singles\, one women's singles and a mixed doubles\n📺 UK: TBC\
+ n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6e40c98b-57d7-4f46-aab7-8cf8c81dd705@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270102T233000Z
+DTEND:20270103T013000Z
+SUMMARY:🎾 🌍 🇧🇪 Blockx vs Etcheverry 🇦🇷 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group F · Belgium 🇧🇪 v Argentina 🇦
+ 🇷\n🎾 Men's singles: Alexander Blockx 🇧🇪 vs Tomás Martín Etch
+ everry 🇦🇷 (named line-ups\; nations can change players)\n🇬🇧 UK
+  start: Sat 02 Jan\, 23:30 (10:30am Sydney) · men's singles is first\n
+ 🔁 Each tie: one men's singles\, one women's singles and a mixed doubles
+ \n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0f32518f-e9a6-44f1-84ac-e1be54906dc7@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270103T020000Z
+DTEND:20270103T040000Z
+SUMMARY:🎾 🌍 🇩🇪 Hanfmann vs Kym 🇨🇭 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group E · Germany 🇩🇪 v Switzerland 
+ 🇨🇭\n🎾 Men's singles: Yannick Hanfmann 🇩🇪 vs Jérôme Kym 
+ 🇨🇭 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Sun 03 Jan\, 02:00 (10am Perth) · men's singles is first\n🔁 Each tie:
+  one men's singles\, one women's singles and a mixed doubles\n📺 UK: TBC
+ \n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:abf663b8-243e-4bc0-bcf3-a68409bc4210@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270103T080000Z
+DTEND:20270103T100000Z
+SUMMARY:🎾 🌍 🇦🇺 Hijikata vs Fery 🇬🇧 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group D · Australia 🇦🇺 v Great Britai
+ n 🇬🇧\n🎾 Men's singles: Rinky Hijikata 🇦🇺 vs Arthur Fery 
+ 🇬🇧 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Sun 03 Jan\, 08:00 · not before 7pm Sydney · men's singles after the wo
+ men's singles\n🔁 Each tie: one men's singles\, one women's singles and 
+ a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b4c856bc-7822-4c55-b08c-c5e26a1967cb@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270103T090000Z
+DTEND:20270103T110000Z
+SUMMARY:🎾 🌍 🇨🇦 Auger-Aliassime vs Cobolli 🇮🇹 · United Cu
+ p
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group C · Canada 🇨🇦 v Italy 🇮🇹\
+ n🎾 Men's singles: Félix Auger-Aliassime 🇨🇦 vs Flavio Cobolli 
+ 🇮🇹 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Sun 03 Jan\, 09:00 (5pm Perth) · men's singles is first\n🔁 Each tie: 
+ one men's singles\, one women's singles and a mixed doubles\n📺 UK: TBC\
+ n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1c863d9-4481-492f-9412-70d877739c16@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270103T233000Z
+DTEND:20270104T013000Z
+SUMMARY:🎾 🌍 🇨🇿 Lehečka vs Marozsán 🇭🇺 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group B · Czechia 🇨🇿 v Hungary 🇭
+ 🇺\n🎾 Men's singles: Jiří Lehečka 🇨🇿 vs Fábián Marozsán 
+ 🇭🇺 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Sun 03 Jan\, 23:30 (10:30am Sydney) · men's singles is first\n🔁 Each 
+ tie: one men's singles\, one women's singles and a mixed doubles\n📺 UK:
+  TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a158804-aa2f-4e2a-b54d-72345b7ebaca@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270104T020000Z
+DTEND:20270104T040000Z
+SUMMARY:🎾 🌍 🇵🇱 Hurkacz vs Hanfmann 🇩🇪 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group E · Poland 🇵🇱 v Germany 🇩
+ 🇪\n🎾 Men's singles: Hubert Hurkacz 🇵🇱 vs Yannick Hanfmann 🇩
+ 🇪 (named line-ups\; nations can change players)\n🇬🇧 UK start: Mon
+  04 Jan\, 02:00 (10am Perth) · men's singles is first\n🔁 Each tie: one
+  men's singles\, one women's singles and a mixed doubles\n📺 UK: TBC\n
+ 🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fdab8a2-4202-4b9d-a851-9d57ceee8a1f@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270104T063000Z
+DTEND:20270104T083000Z
+SUMMARY:🎾 🌍 🇪🇸 Jódar vs Etcheverry 🇦🇷 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group F · Spain 🇪🇸 v Argentina 🇦
+ 🇷\n🎾 Men's singles: Rafael Jódar 🇪🇸 vs Tomás Martín Etcheve
+ rry 🇦🇷 (named line-ups\; nations can change players)\n🇬🇧 UK st
+ art: Mon 04 Jan\, 06:30 (5:30pm Sydney) · men's singles is first\n🔁 Ea
+ ch tie: one men's singles\, one women's singles and a mixed doubles\n📺 
+ UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:af4361a0-d09a-4e67-a26f-382a45dea133@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270104T090000Z
+DTEND:20270104T110000Z
+SUMMARY:🎾 🌍 🇺🇸 Shelton vs Prižmić 🇭🇷 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group A · USA 🇺🇸 v Croatia 🇭🇷\n
+ 🎾 Men's singles: Ben Shelton 🇺🇸 vs Dino Prižmić 🇭🇷 (named
+  line-ups\; nations can change players)\n🇬🇧 UK start: Mon 04 Jan\, 0
+ 9:00 (5pm Perth) · men's singles is first\n🔁 Each tie: one men's singl
+ es\, one women's singles and a mixed doubles\n📺 UK: TBC\n🏟️ RAC Ar
+ ena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3d058754-00f0-498e-888d-7e985a64ebe1@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270104T233000Z
+DTEND:20270105T013000Z
+SUMMARY:🎾 🌍 🇬🇷 Tsitsipas vs Marozsán 🇭🇺 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group B · Greece 🇬🇷 v Hungary 🇭
+ 🇺\n🎾 Men's singles: Stefanos Tsitsipas 🇬🇷 vs Fábián Marozsá
+ n 🇭🇺 (named line-ups\; nations can change players)\n🇬🇧 UK star
+ t: Mon 04 Jan\, 23:30 (10:30am Sydney) · men's singles is first\n🔁 Eac
+ h tie: one men's singles\, one women's singles and a mixed doubles\n📺 U
+ K: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fe385681-c319-42bb-a7c2-0a4f1a4a516d@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270105T020000Z
+DTEND:20270105T040000Z
+SUMMARY:🎾 🌍 🇨🇦 Auger-Aliassime vs Rune 🇩🇰 · United Cup
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Group C · Canada 🇨🇦 v Denmark 🇩
+ 🇰\n🎾 Men's singles: Félix Auger-Aliassime 🇨🇦 vs Holger Rune 
+ 🇩🇰 (named line-ups\; nations can change players)\n🇬🇧 UK start:
+  Tue 05 Jan\, 02:00 (10am Perth) · men's singles is first\n🔁 Each tie:
+  one men's singles\, one women's singles and a mixed doubles\n📺 UK: TBC
+ \n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c5110ffb-f364-4903-a1f4-0a6af60b10d4@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270105T080000Z
+DTEND:20270105T100000Z
+SUMMARY:🎾 🌍 🇫🇷 Fils vs Hijikata 🇦🇺 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group D · France 🇫🇷 v Australia 🇦
+ 🇺\n🎾 Men's singles: Arthur Fils 🇫🇷 vs Rinky Hijikata 🇦🇺 
+ (named line-ups\; nations can change players)\n🇬🇧 UK start: Tue 05 J
+ an\, 08:00 · not before 7pm Sydney · men's singles after the women's sin
+ gles\n🔁 Each tie: one men's singles\, one women's singles and a mixed d
+ oubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fbb92be0-731f-470c-92d3-6eb166c7dcf6@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270105T233000Z
+DTEND:20270106T013000Z
+SUMMARY:🎾 🌍 🇧🇪 Blockx vs Jódar 🇪🇸 · United Cup
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Group F · Belgium 🇧🇪 v Spain 🇪🇸
+ \n🎾 Men's singles: Alexander Blockx 🇧🇪 vs Rafael Jódar 🇪🇸 
+ (named line-ups\; nations can change players)\n🇬🇧 Session starts Tue
+  05 Jan\, 23:30 (10:30am Sydney) · match order TBC\n🔁 Each tie: one me
+ n's singles\, one women's singles and a mixed doubles\n📺 UK: TBC\n🏟
+ ️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1f0b5496-7532-4f4e-9b3b-4e06b72f8306@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270106T020000Z
+DTEND:20270106T040000Z
+SUMMARY:🎾 🌍 United Cup – Quarter-final 1
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Quarter-final 1\n👥 Group A winner vs best
+  runner-up (Perth)\n🇬🇧 Session starts Wed 06 Jan\, 02:00 (10am Perth
+ ) · order of matches TBC\n🔁 Each tie: one men's singles\, one women's 
+ singles and a mixed doubles\n📺 UK: TBC\n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:08eca169-fda6-4388-b75a-f4b8232e56c2@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270106T090000Z
+DTEND:20270106T110000Z
+SUMMARY:🎾 🌍 United Cup – Quarter-final 2
+LOCATION:RAC Arena\nPerth\, Western Australia
+DESCRIPTION:🏆 United Cup · Quarter-final 2\n👥 Group C winner vs Grou
+ p E winner\n🇬🇧 Session starts Wed 06 Jan\, 09:00 (5pm Perth) · orde
+ r of matches TBC\n🔁 Each tie: one men's singles\, one women's singles a
+ nd a mixed doubles\n📺 UK: TBC\n🏟️ RAC Arena\, Perth
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:135805f7-087e-41ee-bedf-758bcc233227@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270107T063000Z
+DTEND:20270107T083000Z
+SUMMARY:🎾 🌍 United Cup – Quarter-final 3
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Quarter-final 3\n👥 Group B winner vs best
+  runner-up (Sydney)\n🇬🇧 Session starts Thu 07 Jan\, 06:30 (5:30pm Sy
+ dney) · order of matches TBC\n🔁 Each tie: one men's singles\, one wome
+ n's singles and a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\
+ , Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:552e9c6b-9b15-4975-9bcd-33d9123f86ac@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270108T063000Z
+DTEND:20270108T083000Z
+SUMMARY:🎾 🌍 United Cup – Quarter-final 4
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Quarter-final 4\n👥 Group D winner vs Grou
+ p F winner\n🇬🇧 Session starts Fri 08 Jan\, 06:30 (5:30pm Sydney) · 
+ order of matches TBC\n🔁 Each tie: one men's singles\, one women's singl
+ es and a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c150c1a9-f22b-4e85-83b5-18621cb67770@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270108T233000Z
+DTEND:20270109T013000Z
+SUMMARY:🎾 🌍 United Cup – Semi-final 1
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Semi-final 1\n👥 Winner QF2 vs winner QF3 
+ · day/night split TBC\n🇬🇧 Session starts Fri 08 Jan\, 23:30 (10:30a
+ m Sydney) · order of matches TBC\n🔁 Each tie: one men's singles\, one 
+ women's singles and a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Ar
+ ena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a56dc82d-3c15-4bd1-9762-5e889861416d@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270109T063000Z
+DTEND:20270109T083000Z
+SUMMARY:🎾 🌍 United Cup – Semi-final 2
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Semi-final 2\n👥 Winner QF1 vs winner QF4 
+ · day/night split TBC\n🇬🇧 Session starts Sat 09 Jan\, 06:30 (5:30pm
+  Sydney) · order of matches TBC\n🔁 Each tie: one men's singles\, one w
+ omen's singles and a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Are
+ na\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c3ae5007-f786-4f70-9ff0-3d4b7ef1d2f8@claude-sports
+DTSTAMP:20261218T202642Z
+SEQUENCE:0
+DTSTART:20270110T063000Z
+DTEND:20270110T093000Z
+SUMMARY:🎾 🌍 United Cup – Final 🏆
+LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+DESCRIPTION:🏆 United Cup · Final 🏆\n👥 The two semi-final winners\
+ n🇬🇧 Session starts Sun 10 Jan\, 06:30 (5:30pm Sydney) · order of ma
+ tches TBC\n🔁 Each tie: one men's singles\, one women's singles and a mi
+ xed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
