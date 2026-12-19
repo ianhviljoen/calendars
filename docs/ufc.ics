@@ -128,8 +128,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7eaaef11-a24d-4c70-a6af-088453b618f3@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
+DTSTAMP:20261219T043756Z
+SEQUENCE:2
 DTSTART:20270221T010000Z
 DTEND:20270221T040000Z
 SUMMARY:🥊 🏆 UFC 337: 🇺🇸 Sean Strickland vs Nassourdine Imavov 
@@ -140,9 +140,14 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="400 W Church St, Orlando,
  92,-81.3839
 DESCRIPTION:🥊 UFC 337 · numbered event\n👊 Main event: 🇺🇸 Sean 
  Strickland vs 🇫🇷 Nassourdine Imavov (rematch) · 🏆 Middleweight t
- itle\n🇬🇧 UK main card: Sun 21 Feb\, 01:00 (TBC – could be 02:00)\n
- 🇺🇸 US main card: 8pm ET per ufc.com (TBC) · prelims 5pm ET\n📺 UK
- : TNT Sports (TBC) · US: Paramount+\n🏟️ Kia Center\, Orlando\, FL
+ itle\n🥈 Co-main: Jorge Masvidal vs Mike Perry · Welterweight\n🃏 Als
+ o on the card: Caio Borralho vs Gregory Rodrigues · Charles Jourdain vs R
+ ob Font · Anthony Wint vs Allen Frye Jr. · Ryan Gandra vs Brunno Ferreir
+ a · Luis Hernandez vs Mickey Gall · Billy Quarantillo vs Adam Livingston
+  · Mike Davis vs Richie Miranda\n🇬🇧 UK main card: Sun 21 Feb\, 01:0
+ 0 (TBC – could be 02:00)\n🇺🇸 US main card: 8pm ET per ufc.com (TBC
+ ) · prelims 5pm or 6pm ET (ufc.com shows both: TBC)\n📺 UK: TNT Sports 
+ (TBC) · US: Paramount+\n🏟️ Kia Center\, Orlando\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
