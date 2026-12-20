@@ -26,8 +26,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac387676-e087-4eb9-9dea-acaa646a6fe6@claude-sports
-DTSTAMP:20261218T192401Z
-SEQUENCE:1
+DTSTAMP:20261220T043705Z
+SEQUENCE:2
 DTSTART:20261224T190000Z
 DTEND:20261224T230000Z
 SUMMARY:🥊 🇺🇸 Jake Paul vs Cédric Doumbé 🇫🇷
@@ -36,7 +36,8 @@ DESCRIPTION:🥊 Celebrity mega-fight · 8 rounds · cruiserweight\n🇬
  🇧 UK: Thu 24 Dec (Christmas Eve) · main card from 19:00 (11pm Dubai) 
  · Paul ring walk time TBC\n📺 UK: DAZN PPV & Prime Video PPV\n🔙 Paul
  's first fight since his KO loss to Anthony Joshua\n🃏 Undercard: Alista
- ir Overeem vs Jimi Manuwa\n🏟️ Coca-Cola Arena\, Dubai
+ ir Overeem vs Jimi Manuwa (heavyweight) · Jahmal Harvey vs Craig Morgan (
+ lightweight)\n🏟️ Coca-Cola Arena\, Dubai
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

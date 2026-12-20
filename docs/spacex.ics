@@ -9,21 +9,22 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@claude-sports
-DTSTAMP:20261218T193108Z
-SEQUENCE:0
+DTSTAMP:20261220T043302Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
-DTSTART:20261219T085300Z
-DTEND:20261219T111800Z
+DTSTART:20261219T111800Z
+DTEND:20261219T114800Z
 LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
 DESCRIPTION:🛰️ Mission: Amazon Leo (LF-04) · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sat 19 Dec\, 08:53\n🪟 Window: 08:53–11:18 UK\n
- 🕘 Local time: Sat 19 Dec\, 03:53 (Cape Canaveral SFS)\n✅ Go for launc
- h\n🔁 Booster B1080 · landing: A Shortfall of Gravitas\n📺 Webcast: h
- ttps://www.youtube.com/watch?v=XjiPXy16CPo\nℹ️ Amazon Leo\, formerly k
- nown as Project Kuiper\, is a mega constellation of satellites in Low Eart
- h Orbit designed to offer broadband internet access managed by Kuiper Syst
- ems LLC\, a subsidiary of Ama…\n🏟️ Space Launch Complex 40\, Cape C
- anaveral SFS\, FL\, USA\n🔗 Source: The Space Devs Launch Library
+ 🇧 UK launch time: Sat 19 Dec\, 11:18 (TBC)\n🪟 Window: 08:54–11:18 
+ UK\n🕘 Local time: Sat 19 Dec\, 06:18 (Cape Canaveral SFS)\n✅ Launched
+  successfully\n🔁 Booster B1080 · landing: A Shortfall of Gravitas\n
+ 📺 Webcast: https://www.youtube.com/watch?v=8aPGY741lMg\nℹ️ Amazon L
+ eo\, formerly known as Project Kuiper\, is a mega constellation of satelli
+ tes in Low Earth Orbit designed to offer broadband internet access managed
+  by Kuiper Systems LLC\, a subsidiary of Ama…\n🏟️ Space Launch Comp
+ lex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space Devs Launch
+  Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM
@@ -34,15 +35,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261219T043245Z
-SEQUENCE:1
+DTSTAMP:20261220T043243Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261220T204500Z
+DTSTART:20261220T205929Z
 DTEND:20261221T004500Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sun 20 Dec\, 20:45\n🪟 Window: 20:45–00:45 UK\n
- 🕘 Local time: Sun 20 Dec\, 12:45 (Vandenberg SFB)\n✅ Go for launch\n
+ 🇧 UK launch time: Sun 20 Dec\, 20:59\n🪟 Window: 20:45–00:45 UK\n
+ 🕘 Local time: Sun 20 Dec\, 12:59 (Vandenberg SFB)\n✅ Go for launch\n
  🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: h
  ttps://www.youtube.com/watch?v=z9uME3O2xHk\nℹ️ A batch of 27 satellite
  s for the Starlink mega-constellation - SpaceX's project for space-based I
@@ -106,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
-DTSTAMP:20261219T043245Z
-SEQUENCE:1
+DTSTAMP:20261220T043243Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon 9 · USSF-494
 DTSTART:20261228T014800Z
 DTEND:20261228T054800Z
@@ -115,10 +116,10 @@ LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
  h time: Mon 28 Dec\, 01:48\n🪟 Window: 01:48–05:48 UK\n🕘 Local time
  : Sun 27 Dec\, 17:48 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
- 82 · landing: Of Course I Still Love You\n📺 Webcast: https://x.com/i/b
- roadcasts/2VNzaXJAnLvKld\nℹ️ A classified mission for the United State
- s Space Force\, with a batch of Starshield satellites for the SDN Backbone
-  program.\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n
+ 82 · landing: Of Course I Still Love You\n📺 Webcast: https://www.youtu
+ be.com/watch?v=V8VS5QP2HAQ\nℹ️ A classified mission for the United Sta
+ tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
+ ne program.\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n
  🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
