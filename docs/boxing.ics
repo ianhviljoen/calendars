@@ -26,8 +26,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac387676-e087-4eb9-9dea-acaa646a6fe6@claude-sports
-DTSTAMP:20261220T043705Z
-SEQUENCE:2
+DTSTAMP:20261221T150000Z
+SEQUENCE:3
 DTSTART:20261224T190000Z
 DTEND:20261224T230000Z
 SUMMARY:🥊 🇺🇸 Jake Paul vs Cédric Doumbé 🇫🇷
@@ -36,8 +36,9 @@ DESCRIPTION:🥊 Celebrity mega-fight · 8 rounds · cruiserweight\n🇬
  🇧 UK: Thu 24 Dec (Christmas Eve) · main card from 19:00 (11pm Dubai) 
  · Paul ring walk time TBC\n📺 UK: DAZN PPV & Prime Video PPV\n🔙 Paul
  's first fight since his KO loss to Anthony Joshua\n🃏 Undercard: Alista
- ir Overeem vs Jimi Manuwa (heavyweight) · Jahmal Harvey vs Craig Morgan (
- lightweight)\n🏟️ Coca-Cola Arena\, Dubai
+ ir Overeem vs Errol Zimmerman (heavyweight\, replaces Jimi Manuwa – not 
+ medically cleared) · Jahmal Harvey vs Craig Morgan (lightweight)\n🏟️
+  Coca-Cola Arena\, Dubai
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -45,5 +46,22 @@ ACTION:DISPLAY
 DESCRIPTION:Starts in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6bebc19-e503-4498-82b8-482e85e5c978@claude-sports
+DTSTAMP:20261221T150000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:🥊 🏆 🇯🇵 Naoya Inoue vs Bruce Carrington 🇺🇸
+LOCATION:Tokyo Dome\n1-3-61 Koraku\, Bunkyo City\, Tokyo 112-0004\, Japan
+DESCRIPTION:🏆 WBC World Featherweight Title · Carrington (18-0) defends
+  · Inoue (33-0) goes for a 5th weight-division world title\n🗓️ Tue 9
+  Mar 2027 (Japan)\n⏰ Start time TBC (Netflix will announce it\; one repo
+ rt says the show starts 4:35pm Tokyo = 07:35 UK\, main event later)\n🥈 
+ Co-feature: Takuma Inoue vs Andrew Cain (WBC bantamweight title)\n📺 Net
+ flix (worldwide\, incl. UK) at no extra cost\n🏟️ Tokyo Dome\, Tokyo
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -1178,8 +1178,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c6bba05-3937-4da2-ba39-536b2a1e2d19@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+DTSTAMP:20261221T150000Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270117T190000
 DTEND;TZID=America/New_York:20270117T210000
 SUMMARY:⛳ 🖥️ TGL: 🌴 Los Angeles GC vs New York GC 🗽
@@ -1189,9 +1189,10 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
  :geo:26.841,-80.106
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 8 of 14 (regular season)
- \n🇬🇧 UK start: Mon 18 Jan\, 00:00 (TGL lists the time as TBD; Sky li
- sts 00:00)\n📺 US TV: ESPN\n📺 UK: Sky Sports Golf\n⛳ SoFi Center\, 
- Palm Beach Gardens\, FL\n🌴 Los Angeles GC vs 🗽 New York GC
+ \n🇬🇧 UK start: Mon 18 Jan\, 00:00 (7pm ET Sun 17 Jan) · TGL says "J
+ an 17 or 18": if it is Mon 18 Jan\, UK start is Tue 19 Jan 00:00 (TBC)\n
+ 📺 US TV: ESPN\n📺 UK: Sky Sports Golf\n⛳ SoFi Center\, Palm Beach G
+ ardens\, FL\n🌴 Los Angeles GC vs 🗽 New York GC
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1202,8 +1203,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5ffee6-35fb-43ed-b43b-7239ac8d605c@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+DTSTAMP:20261221T150000Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270117T210000
 DTEND;TZID=America/New_York:20270117T230000
 SUMMARY:⛳ 🖥️ TGL: 🌉 The Bay GC vs Motor City GC 🚗
@@ -1213,9 +1214,10 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
  :geo:26.841,-80.106
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 9 of 14 (regular season)
- \n🇬🇧 UK start: Mon 18 Jan\, 02:00 (TGL lists the time as TBD; Sky li
- sts 02:00)\n📺 US TV: ESPN\n📺 UK: Sky Sports Golf\n⛳ SoFi Center\, 
- Palm Beach Gardens\, FL\n🌉 The Bay GC vs 🚗 Motor City GC
+ \n🇬🇧 UK start: Mon 18 Jan\, 02:00 (9pm ET Sun 17 Jan) · TGL says "J
+ an 17 or 18": if it is Mon 18 Jan\, UK start is Tue 19 Jan 02:00 (TBC)\n
+ 📺 US TV: ESPN\n📺 UK: Sky Sports Golf\n⛳ SoFi Center\, Palm Beach G
+ ardens\, FL\n🌉 The Bay GC vs 🚗 Motor City GC
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1517,5 +1519,21 @@ ACTION:DISPLAY
 DESCRIPTION:Starts in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0dc39759-936f-46f2-8b50-7ce49ad48893@claude-sports
+DTSTAMP:20261221T150000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271220
+SUMMARY:⛳ ✨ 🇺🇸 PNC Championship · Exhibition
+LOCATION:Ritz-Carlton Golf Club Orlando\, Grande Lakes\n4040 Central Florid
+ a Pkwy\, Orlando\, FL 32837\, United States
+DESCRIPTION:🏌️ Exhibition · family team event (pro + family member) 
+ · 36-hole scramble\n🗓️ Sat 18 Dec – Sun 19 Dec 2027 (PGA Tour Cham
+ pions schedule)\n📺 UK: Sky Sports Golf (TBC)\n👨‍👦 Field TBC\n
+ ⛳ Ritz-Carlton Golf Club Orlando\, Grande Lakes
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

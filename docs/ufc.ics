@@ -57,9 +57,10 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1dff327c-5308-41a0-bf32-4d87c13657e5@claude-sports
-DTSTAMP:20261215T060043Z
-DTSTART:20270131T020000Z
-DTEND:20270131T050000Z
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART:20270131T010000Z
+DTEND:20270131T040000Z
 SUMMARY:🥊 🏆 UFC 336: 🇲🇲 Joshua Van vs Manel Kape 🇦🇴
 LOCATION:Scotiabank Arena\n40 Bay St\, Toronto\, ON M5J 2X2\, Canada
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Bay St, Toronto, ON M5J
@@ -68,9 +69,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Bay St, Toronto, ON M5J
 DESCRIPTION:🥊 UFC 336 · numbered event\n👊 Main event: 🇲🇲 Joshu
  a Van vs 🇦🇴 Manel Kape · 🏆 Flyweight title\n🥈 Co-main: Carlos
   Prates 🇧🇷 vs Michael Morales 🇪🇨 · interim welterweight title
- \n🇬🇧 UK main card: Sun 31 Jan\, 02:00\n🇺🇸 US main card: 9pm ET
- \n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Scotiabank Arena\, 
- Toronto\, Canada
+ \n🇬🇧 UK main card: Sun 31 Jan\, 01:00 · prelims 23:00 Sat\n🇺🇸
+  US main card: 8pm ET · prelims 6pm ET (ufc.com)\n📺 UK: TNT Sports (TB
+ C) · US: Paramount+\n🏟️ Scotiabank Arena\, Toronto\, Canada
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -128,8 +129,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7eaaef11-a24d-4c70-a6af-088453b618f3@claude-sports
-DTSTAMP:20261219T043756Z
-SEQUENCE:2
+DTSTAMP:20261221T150000Z
+SEQUENCE:3
 DTSTART:20270221T010000Z
 DTEND:20270221T040000Z
 SUMMARY:🥊 🏆 UFC 337: 🇺🇸 Sean Strickland vs Nassourdine Imavov 
@@ -145,9 +146,10 @@ DESCRIPTION:🥊 UFC 337 · numbered event\n👊 Main event: 🇺🇸 Sean
  ob Font · Anthony Wint vs Allen Frye Jr. · Ryan Gandra vs Brunno Ferreir
  a · Luis Hernandez vs Mickey Gall · Billy Quarantillo vs Adam Livingston
   · Mike Davis vs Richie Miranda\n🇬🇧 UK main card: Sun 21 Feb\, 01:0
- 0 (TBC – could be 02:00)\n🇺🇸 US main card: 8pm ET per ufc.com (TBC
- ) · prelims 5pm or 6pm ET (ufc.com shows both: TBC)\n📺 UK: TNT Sports 
- (TBC) · US: Paramount+\n🏟️ Kia Center\, Orlando\, FL
+ 0 · prelims 23:00 Sat · early prelims 21:00 Sat\n🇺🇸 US main card: 
+ 8pm ET · prelims 6pm ET · early prelims 4pm ET (ufc.com\, Paramount+)\n
+ 📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Kia Center\, Orlando\
+ , FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -182,16 +184,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5a4cf872-93dc-4783-bb36-26a7e94cdcc7@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:0
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
 DTSTART:20270307T010000Z
 DTEND:20270307T040000Z
 SUMMARY:🥊 UFC Fight Night – main event TBA
 LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
  s
 DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: to be announced\n🇬
- 🇧 UK main card: Sun 7 Mar\, 01:00\n🇺🇸 US main card: 8pm ET\n📺 
- UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Meta APEX\, Las Vegas\, NV
+ 🇧 UK main card: Sun 7 Mar\, 01:00 · prelims 22:00 Sat\n🇺🇸 US mai
+ n card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Meta 
+ APEX\, Las Vegas\, NV
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -202,17 +205,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:523582d6-5072-41b1-aeb4-34c9e2589c57@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270321
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART:20270320T200000Z
+DTEND:20270320T230000Z
 SUMMARY:🥊 🇬🇧 UFC Fight Night London – card TBA
 LOCATION:The O2 Arena\nPeninsula Square\, London SE10 0DX\, United Kingdom
-DESCRIPTION:🥊 UFC Fight Night · London\n📅 Sat 20 Mar 2027\n👊 Main
-  event: to be announced\n⏰ Start times TBC\n🎟️ Tickets: general sal
- e from 29 Jan\n📺 UK: TNT Sports (TBC)\n🏟️ The O2 Arena\, London
+DESCRIPTION:🥊 UFC Fight Night · London\n🇬🇧 UK main card: Sat 20 M
+ ar\, 20:00 · prelims 17:00 (ufc.com: 4pm / 1pm EDT)\n👊 Main event: to 
+ be announced\n🎟️ Tickets: general sale from 29 Jan\n📺 UK: TNT Spor
+ ts (TBC)\n🏟️ The O2 Arena\, London
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd3b2b8d-40c6-4e04-87b5-dc97eb38fa4e@claude-sports

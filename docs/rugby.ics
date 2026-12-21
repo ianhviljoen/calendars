@@ -500,19 +500,26 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abf82ef0-b53d-453b-95c9-3095fbe9244f@claude-sports
-DTSTAMP:20261215T055546Z
-DTSTART;VALUE=DATE:20270918
-DTEND;VALUE=DATE:20270919
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART:20270918T054500Z
+DTEND:20270918T074500Z
 SUMMARY:🏉 🇦🇺 Australia vs Ireland 🇮🇪
 LOCATION:GIO Stadium Canberra\nBattye St\, Bruce ACT 2617\, Australia
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Battye St, Bruce ACT 2617,
   Australia";X-APPLE-RADIUS=300;X-TITLE="GIO Stadium Canberra":geo:-35.2502
  ,149.1027
-DESCRIPTION:🏉 Rugby World Cup warm-up\n⏰ Kick-off time TBC\n📺 UK: S
- ky Sports (TBC)\n🏟️ GIO Stadium Canberra\, Canberra\n🇦🇺 Austral
- ia (Wallabies) (home) · 🇮🇪 Ireland (away)
+DESCRIPTION:🏉 Rugby World Cup warm-up\n🇬🇧 UK kick-off: Sat 18 Sep\
+ , 06:45\n🕐 Local kick-off: 15:45 Canberra\n📺 UK: Sky Sports (TBC)\n
+ 🏟️ GIO Stadium Canberra\, Canberra\n🇦🇺 Australia (Wallabies) (h
+ ome) · 🇮🇪 Ireland (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:54e24b93-f6f3-4613-9b96-36eebe9b55a5@claude-sports

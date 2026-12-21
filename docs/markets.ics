@@ -184,14 +184,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8cfb3b1-ec2f-5845-9a9b-f62c1559bca6@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270121T160100
 DTEND;TZID=America/New_York:20270121T170000
 SUMMARY:💰 🎬 Netflix earnings (Q4 2026)
 LOCATION:Netflix\nLos Gatos\, CA
 DESCRIPTION:💰 Netflix Q4 2026 results (after the close)\n🕓 Results ~4
- :01pm ET · video interview ~4:45pm ET (TBC)\n🔗 ir.netflix.net
+ :01pm ET · video interview 4:45pm ET (confirmed by Netflix\, 14 Dec)\n
+ 🔗 ir.netflix.net
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -411,8 +412,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:773e01d1-85cd-5742-acdf-d716e5b971b0@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270317T140000
 DTEND;TZID=America/New_York:20270317T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
@@ -420,8 +421,8 @@ LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
  e NW\, Washington\, DC 20551
 DESCRIPTION:🏦 FOMC meeting 16–17 Mar 2027 · decision day\n🕑 Rate d
  ecision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econ
- omic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 feder
- alreserve.gov/monetarypolicy/fomccalendars.htm
+ omic projections & dot plot (Mar/Jun/Sep/Nov meetings)\n🔗 federalreserv
+ e.gov/monetarypolicy/fomccalendars.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -495,15 +496,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7b9d8dc-c53b-5b85-b038-5b0ad72858e5@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20270413T070000
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20270413T064500
 DTEND;TZID=America/New_York:20270413T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q1 2027)
 LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
 DESCRIPTION:💰 JPMorgan Chase Q1 2027 results · kicks off bank earnings 
- season\n🕖 Results ~7:00am ET (before the open) – TBC · call 8:30am E
- T\n🔗 jpmorganchase.com/ir
+ season\n🕖 Results ~6:45am ET (before the open\; JPM release 27 Oct 2026
+  – may be revised nearer the date) · call 8:30am ET\n🔗 jpmorganchase
+ .com/ir
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -720,8 +722,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5dbeef4-a4d8-56f7-bf8a-c349bdc17f7c@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270609T140000
 DTEND;TZID=America/New_York:20270609T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
@@ -729,8 +731,8 @@ LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
  e NW\, Washington\, DC 20551
 DESCRIPTION:🏦 FOMC meeting 8–9 Jun 2027 · decision day\n🕑 Rate dec
  ision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econom
- ic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 federal
- reserve.gov/monetarypolicy/fomccalendars.htm
+ ic projections & dot plot (Mar/Jun/Sep/Nov meetings)\n🔗 federalreserve.
+ gov/monetarypolicy/fomccalendars.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -854,15 +856,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5be82a33-10a3-5ff4-b925-3f5385105f13@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20270713T070000
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20270713T064500
 DTEND;TZID=America/New_York:20270713T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q2 2027)
 LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
 DESCRIPTION:💰 JPMorgan Chase Q2 2027 results · kicks off bank earnings 
- season\n🕖 Results ~7:00am ET (before the open) – TBC · call 8:30am E
- T\n🔗 jpmorganchase.com/ir
+ season\n🕖 Results ~6:45am ET (before the open\; JPM release 27 Oct 2026
+  – may be revised nearer the date) · call 8:30am ET\n🔗 jpmorganchase
+ .com/ir
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1116,8 +1119,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91235a35-7f6f-5d62-b4f2-5b92674e50cd@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270915T140000
 DTEND;TZID=America/New_York:20270915T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
@@ -1125,8 +1128,8 @@ LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
  e NW\, Washington\, DC 20551
 DESCRIPTION:🏦 FOMC meeting 14–15 Sep 2027 · decision day\n🕑 Rate d
  ecision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econ
- omic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 feder
- alreserve.gov/monetarypolicy/fomccalendars.htm
+ omic projections & dot plot (Mar/Jun/Sep/Nov meetings)\n🔗 federalreserv
+ e.gov/monetarypolicy/fomccalendars.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1187,15 +1190,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:96bf4040-c118-572c-8143-c03da3f126a4@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20271012T070000
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20271012T064500
 DTEND;TZID=America/New_York:20271012T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q3 2027)
 LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
 DESCRIPTION:💰 JPMorgan Chase Q3 2027 results · kicks off bank earnings 
- season\n🕖 Results ~7:00am ET (before the open) – TBC · call 8:30am E
- T\n🔗 jpmorganchase.com/ir
+ season\n🕖 Results ~6:45am ET (before the open\; JPM release 27 Oct 2026
+  – may be revised nearer the date) · call 8:30am ET\n🔗 jpmorganchase
+ .com/ir
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1254,23 +1258,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9adf3f40-2d8f-58a0-87df-c818d807ef19@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20271027T140000
-DTEND;TZID=America/New_York:20271027T153000
-SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271028
+SUMMARY:🏦 🇺🇸 FOMC strategy meeting (no rate decision scheduled)
 LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
  e NW\, Washington\, DC 20551
-DESCRIPTION:🏦 FOMC meeting 26–27 Oct 2027 · decision day\n🕑 Rate d
- ecision & statement 2:00pm ET · press conference 2:30pm ET\n🔗 federalr
- eserve.gov/monetarypolicy/fomccalendars.htm
+DESCRIPTION:🏦 FOMC meeting 26–27 Oct 2027 · "Monetary Policy Strategy
+  Meeting"\n🧭 The Fed says this meeting is dedicated to broad monetary-p
+ olicy strategy issues: no usual policy decision\, statement or press confe
+ rence scheduled (press release 12 Nov 2026)\n🔗 federalreserve.gov/monet
+ arypolicy/fomccalendars.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Fed decision in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9279b16d-c2ac-5af4-b22f-b5f2fffb0a1f@claude-sports
@@ -1431,17 +1432,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c51c8e-6b2b-5c15-9609-a7eff9970f45@claude-sports
-DTSTAMP:20261221T001146Z
-SEQUENCE:0
-DTSTART;TZID=America/New_York:20271208T140000
-DTEND;TZID=America/New_York:20271208T153000
+DTSTAMP:20261221T150000Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20271117T140000
+DTEND;TZID=America/New_York:20271117T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
 LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
  e NW\, Washington\, DC 20551
-DESCRIPTION:🏦 FOMC meeting 7–8 Dec 2027 · decision day\n🕑 Rate dec
- ision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econom
- ic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 federal
- reserve.gov/monetarypolicy/fomccalendars.htm
+DESCRIPTION:🏦 FOMC meeting 16–17 Nov 2027 · decision day · last meet
+ ing of 2027 (Fed revised schedule\, 12 Nov 2026: no December meeting)\n
+ 🕑 Rate decision & statement 2:00pm ET · press conference 2:30pm ET\n
+ 📈 New economic projections & dot plot (Mar/Jun/Sep/Nov meetings)\n🔗 
+ federalreserve.gov/monetarypolicy/fomccalendars.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1530,5 +1532,44 @@ DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Christmas Day (observed)\
  n🔗 nyse.com/trade/hours-calendars
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:25de3996-97f1-4c99-b3a4-4b9a2662739a@claude-sports
+DTSTAMP:20261221T150000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261223T083000
+DTEND;TZID=America/New_York:20261223T090000
+SUMMARY:📊 🇺🇸 GDP (Q3 2026 third) + PCE inflation (Nov 2026)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q3 2026 third estimate (with corporate profits)\n🔥 
+ Personal Income & Outlays for Nov 2026: PCE inflation (the Fed's preferred
+  measure)\n🕣 Released 8:30am ET (before the US open)\n🔗 bea.gov/news
+ /schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ca0f005-6ce5-4b41-898e-7027a0be8a18@claude-sports
+DTSTAMP:20261221T150000Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261230T140000
+DTEND;TZID=America/New_York:20261230T143000
+SUMMARY:🏦 🇺🇸 FOMC minutes (8–9 Dec meeting)
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 Minutes of the FOMC meeting of 8–9 Dec 2026\n🕑 Releas
+ ed 2:00pm ET\n🔗 federalreserve.gov/newsevents/2026-december.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:FOMC minutes in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

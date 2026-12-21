@@ -9,41 +9,36 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@claude-sports
-DTSTAMP:20261220T043302Z
-SEQUENCE:2
+DTSTAMP:20261221T135138Z
+SEQUENCE:3
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
 DTSTART:20261219T111800Z
 DTEND:20261219T114800Z
 LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
 DESCRIPTION:🛰️ Mission: Amazon Leo (LF-04) · Low Earth Orbit\n🇬
  🇧 UK launch time: Sat 19 Dec\, 11:18 (TBC)\n🪟 Window: 08:54–11:18 
- UK\n🕘 Local time: Sat 19 Dec\, 06:18 (Cape Canaveral SFS)\n✅ Launched
-  successfully\n🔁 Booster B1080 · landing: A Shortfall of Gravitas\n
- 📺 Webcast: https://www.youtube.com/watch?v=8aPGY741lMg\nℹ️ Amazon L
- eo\, formerly known as Project Kuiper\, is a mega constellation of satelli
- tes in Low Earth Orbit designed to offer broadband internet access managed
-  by Kuiper Systems LLC\, a subsidiary of Ama…\n🏟️ Space Launch Comp
- lex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space Devs Launch
-  Library
+ UK\n🕘 Local time: Sat 19 Dec\, 06:18 (Cape Canaveral SFS)\nℹ️ Statu
+ s: Launch Successful\n🔁 Booster B1080 · landing: A Shortfall of Gravit
+ as\n📺 Webcast: https://www.youtube.com/watch?v=8aPGY741lMg\nℹ️ Amaz
+ on Leo\, formerly known as Project Kuiper\, is a mega constellation of sat
+ ellites in Low Earth Orbit designed to offer broadband internet access man
+ aged by Kuiper Systems LLC\, a subsidiary of Ama…\n🏟️ Space Launch 
+ Complex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space Devs La
+ unch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Launch in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261220T043243Z
-SEQUENCE:2
+DTSTAMP:20261221T135138Z
+SEQUENCE:3
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261220T205929Z
-DTEND:20261221T004500Z
+DTSTART:20261223T200200Z
+DTEND:20261224T000200Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sun 20 Dec\, 20:59\n🪟 Window: 20:45–00:45 UK\n
- 🕘 Local time: Sun 20 Dec\, 12:59 (Vandenberg SFB)\n✅ Go for launch\n
+ 🇧 UK launch time: Wed 23 Dec\, 20:02\n🪟 Window: 20:02–00:02 UK\n
+ 🕘 Local time: Wed 23 Dec\, 12:02 (Vandenberg SFB)\n✅ Go for launch\n
  🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: h
  ttps://www.youtube.com/watch?v=z9uME3O2xHk\nℹ️ A batch of 27 satellite
  s for the Starlink mega-constellation - SpaceX's project for space-based I
@@ -59,15 +54,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@claude-sports
-DTSTAMP:20261218T193108Z
-SEQUENCE:0
+DTSTAMP:20261221T135138Z
+SEQUENCE:1
 SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
-DTSTART:20261220T210000Z
-DTEND:20261220T221500Z
+DTSTART:20261221T210135Z
+DTEND:20261221T221500Z
 LOCATION:Orbital Launch Pad 2\nSpaceX Starbase\, TX\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 31-3 (Starship Flight 16) · Lo
- w Earth Orbit\n🇬🇧 UK launch time: Sun 20 Dec\, 21:00\n🪟 Window: 2
- 1:00–22:15 UK\n🕘 Local time: Sun 20 Dec\, 15:00 (SpaceX Starbase)\n
+ w Earth Orbit\n🇬🇧 UK launch time: Mon 21 Dec\, 21:01\n🪟 Window: 2
+ 1:00–22:15 UK\n🕘 Local time: Mon 21 Dec\, 15:01 (SpaceX Starbase)\n
  ✅ Go for launch\n🔁 Booster 23 · landing: Orbital Launch Mount B\n
  📺 Webcast: https://www.youtube.com/watch?v=xf5Wf5uXIdI\nℹ️ 16th tes
  t flight of the two-stage Starship launch vehicle and 5th flight of Starsh
@@ -83,15 +78,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
-DTSTAMP:20261219T043245Z
-SEQUENCE:1
+DTSTAMP:20261221T135138Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261223T200200Z
-DTEND:20261224T000200Z
+DTSTART:20261230T182100Z
+DTEND:20261230T222100Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Wed 23 Dec\, 20:02\n🪟 Window: 20:02–00:02 UK\n
- 🕘 Local time: Wed 23 Dec\, 12:02 (Vandenberg SFB)\n✅ Go for launch\n
+ 🇧 UK launch time: Wed 30 Dec\, 18:21\n🪟 Window: 18:21–22:21 UK\n
+ 🕘 Local time: Wed 30 Dec\, 10:21 (Vandenberg SFB)\n✅ Go for launch\n
  🔁 Booster B1097 · landing: Of Course I Still Love You\n📺 Webcast: h
  ttps://www.youtube.com/watch?v=sS0NXLyR0k4\nℹ️ A batch of 27 satellite
  s for the Starlink mega-constellation - SpaceX's project for space-based I
