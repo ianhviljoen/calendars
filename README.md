@@ -13,6 +13,8 @@ iPhone and Mac follow every change without anything being imported.
 | 🏎️ F1 | https://ianhviljoen.github.io/calendars/f1.ics |
 | 🥊 UFC | https://ianhviljoen.github.io/calendars/ufc.ics |
 | 🥊 Boxing | https://ianhviljoen.github.io/calendars/boxing.ics |
+| 🚀 Rocket Launches | https://ianhviljoen.github.io/calendars/spacex.ics |
+| 📈 Markets (US) | https://ianhviljoen.github.io/calendars/markets.ics |
 
 ## How it is updated
 

@@ -1,0 +1,1534 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:📈 Markets
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:20070311T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:20071104T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e376819c-d642-5431-ac8f-7a0def5abc9d@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20261224T130000
+DTEND;TZID=America/New_York:20261224T131500
+SUMMARY:🔔 🇺🇸 US markets close early (1pm ET) · Christmas Eve
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔔 NYSE & Nasdaq close at 1:00pm ET (Christmas Eve)\; eligibl
+ e options 1:15pm ET\n🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US markets close in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d3497e0d-ecc1-5903-bc26-e5e1b0e89b0a@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:🔒 🇺🇸 US markets closed · Christmas Day
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Christmas Day\n🔗 nyse.
+ com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1523525d-b424-5152-b6e2-1315e9e39c14@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🔒 🇺🇸 US markets closed · New Year's Day
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for New Year's Day\n🔗 nyse
+ .com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05c25701-f570-5301-b6d3-ca98e85763c9@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:🎤 📱 CES 2027 (Las Vegas)
+LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
+ 09
+DESCRIPTION:📱 Consumer Electronics Show · 6–9 Jan\n🟩 Nvidia's Jens
+ en Huang reported to appear (time TBC)\n🔗 ces.tech
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c283f54-83f5-5947-9e9c-a8be13546a57@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270108T083000
+DTEND;TZID=America/New_York:20270108T090000
+SUMMARY:💼 🇺🇸 Jobs report (Dec 2026)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Dec 2026: non-farm payrolls\, une
+ mployment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗
+  bls.gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87f6bcc1-4cdb-50b6-b7bb-1539ba52d26d@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270113T083000
+DTEND;TZID=America/New_York:20270113T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Dec 2026)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Dec 2026: headline & core inflati
+ on\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/ne
+ ws_release/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75dfaf44-f4f2-5e10-b786-63113547b61c@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T070000
+DTEND;TZID=America/New_York:20270114T093000
+SUMMARY:💰 🏦 JPMorgan earnings (Q4 2026)
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+DESCRIPTION:💰 JPMorgan Chase Q4 2026 results · kicks off bank earnings 
+ season\n🕖 Results ~7:00am ET (before the open) · call 8:30am ET\n🔗 
+ jpmorganchase.com/ir
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JPMorgan earnings in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:299f65ef-c79f-5ff9-9334-056094384a09@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T083000
+DTEND;TZID=America/New_York:20270114T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Dec 2026)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Dec 2026: wholesale inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/h
+ ome.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:21b4bb76-5238-5d71-92f2-46de783f5b64@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e1df0d5-b584-5738-92ff-0a8b2a12ae5d@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:🔒 🇺🇸 US markets closed · Martin Luther King Jr. Day
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Martin Luther King Jr. Da
+ y\n🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e8cfb3b1-ec2f-5845-9a9b-f62c1559bca6@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270121T160100
+DTEND;TZID=America/New_York:20270121T170000
+SUMMARY:💰 🎬 Netflix earnings (Q4 2026)
+LOCATION:Netflix\nLos Gatos\, CA
+DESCRIPTION:💰 Netflix Q4 2026 results (after the close)\n🕓 Results ~4
+ :01pm ET · video interview ~4:45pm ET (TBC)\n🔗 ir.netflix.net
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Netflix earnings in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7617bb9f-f7d9-5d1f-907e-4dfe0bf2522d@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270127T140000
+DTEND;TZID=America/New_York:20270127T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 26–27 Jan 2027 · decision day\n🕑 Rate d
+ ecision & statement 2:00pm ET · press conference 2:30pm ET\n🔗 federalr
+ eserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:37e94dd8-05bd-51ad-84e1-f3a6d08d3821@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270128T083000
+DTEND;TZID=America/New_York:20270128T090000
+SUMMARY:📊 🇺🇸 GDP (Q4 2026 advance) + PCE inflation (Dec 2026)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q4 2026 advance estimate – first look at the quarter
+ \n🔥 Personal Income & Outlays for Dec 2026: PCE inflation (the Fed's pr
+ eferred measure)\n🕣 Released 8:30am ET (before the US open)\n🔗 bea.g
+ ov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d896ddca-0277-56f9-be7c-287da9bb3a53@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270205T083000
+DTEND;TZID=America/New_York:20270205T090000
+SUMMARY:💼 🇺🇸 Jobs report (Jan)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Jan: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8081f13c-9531-5869-b35c-102ba3e5fcaa@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270211T083000
+DTEND;TZID=America/New_York:20270211T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Jan)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Jan: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ba8946f8-7972-53d8-8470-386e6cc6ca83@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270212T083000
+DTEND;TZID=America/New_York:20270212T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Jan)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Jan: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b8453246-ad98-524e-ba46-88d92ded0041@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🔒 🇺🇸 US markets closed · Washington's Birthday
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Washington's Birthday\n
+ 🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:68cf0a82-94d5-5e41-a40d-c34e97d92ff2@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be57f550-06c2-5824-801b-ec5c31c9bef5@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270225T083000
+DTEND;TZID=America/New_York:20270225T090000
+SUMMARY:📊 🇺🇸 GDP (Q4 2026 second) + PCE inflation (Jan)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q4 2026 second estimate\n🔥 Personal Income & Outlay
+ s for Jan: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30
+ am ET (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0d8dad70-5412-5314-8d08-73cec77b9d22@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270305T083000
+DTEND;TZID=America/New_York:20270305T090000
+SUMMARY:💼 🇺🇸 Jobs report (Feb)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Feb: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d95fb5ac-0a0c-5328-b421-6a19e3deba5d@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270310T083000
+DTEND;TZID=America/New_York:20270310T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Feb)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Feb: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:84fe28c3-c5b9-5bb2-82a2-659b338e16e6@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270312T083000
+DTEND;TZID=America/New_York:20270312T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Feb)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Feb: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2bd2e08c-01c2-5289-b6b7-50e429926202@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:🎤 🟩 Nvidia GTC 2027 (San Jose)
+LOCATION:San Jose McEnery Convention Center\n150 W San Carlos St\, San Jose
+ \, CA 95113
+DESCRIPTION:🟩 Nvidia's AI conference · 15–18 Mar\n🎤 Jensen Huang k
+ eynote Mon 15 Mar at SAP Center (time TBC)\n🔗 nvidia.com/gtc
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:773e01d1-85cd-5742-acdf-d716e5b971b0@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270317T140000
+DTEND;TZID=America/New_York:20270317T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 16–17 Mar 2027 · decision day\n🕑 Rate d
+ ecision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econ
+ omic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 feder
+ alreserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11c93e7a-faa4-5ca5-9d17-60fc2bd5a431@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:🎯 🇺🇸 Quad witching · quarterly options expiry
+DESCRIPTION:🧙 Stock & index options and futures all expire: heavy volume
+ \, S&P rebalance day
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4e86bc-7551-56b2-98e3-78eb5fca6625@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:🔒 🇺🇸 US markets closed · Good Friday
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Good Friday\n🔗 nyse.co
+ m/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:043301e0-f734-5462-a50e-825f7d1320f3@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270331T083000
+DTEND;TZID=America/New_York:20270331T090000
+SUMMARY:📊 🇺🇸 GDP (Q4 2026 third) + PCE inflation (Feb)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q4 2026 third estimate\n🔥 Personal Income & Outlays
+  for Feb: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30a
+ m ET (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:608738e4-a6b8-5e8d-a0ad-15d053422098@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270402T083000
+DTEND;TZID=America/New_York:20270402T090000
+SUMMARY:💼 🇺🇸 Jobs report (Mar)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Mar: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7b9d8dc-c53b-5b85-b038-5b0ad72858e5@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270413T070000
+DTEND;TZID=America/New_York:20270413T093000
+SUMMARY:💰 🏦 JPMorgan earnings (Q1 2027)
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+DESCRIPTION:💰 JPMorgan Chase Q1 2027 results · kicks off bank earnings 
+ season\n🕖 Results ~7:00am ET (before the open) – TBC · call 8:30am E
+ T\n🔗 jpmorganchase.com/ir
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JPMorgan earnings in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebe754c2-a7e6-5c44-a82b-48ae36373b06@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270413T083000
+DTEND;TZID=America/New_York:20270413T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Mar)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Mar: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:af4cd7fc-56b7-5519-a7f9-401fcd04d77c@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270414T083000
+DTEND;TZID=America/New_York:20270414T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Mar)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Mar: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c4a9f36-7459-574a-9fdb-ddd9a2e1c371@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94b64e66-04b9-515d-926b-050db0a996eb@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270428T140000
+DTEND;TZID=America/New_York:20270428T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 27–28 Apr 2027 · decision day\n🕑 Rate d
+ ecision & statement 2:00pm ET · press conference 2:30pm ET\n🔗 federalr
+ eserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b776a225-ac79-51ad-8e44-99c3a21d1b03@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270429T083000
+DTEND;TZID=America/New_York:20270429T090000
+SUMMARY:📊 🇺🇸 GDP (Q1 advance) + PCE inflation (Mar)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q1 advance estimate – first look at the quarter\n
+ 🔥 Personal Income & Outlays for Mar: PCE inflation (the Fed's preferred
+  measure)\n🕣 Released 8:30am ET (before the US open)\n🔗 bea.gov/news
+ /schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddceafed-d2eb-5604-a07b-55d1bd5cab62@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270507T083000
+DTEND;TZID=America/New_York:20270507T090000
+SUMMARY:💼 🇺🇸 Jobs report (Apr)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Apr: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:23794541-a257-5a0a-bcd0-c76c47a84fee@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270512T083000
+DTEND;TZID=America/New_York:20270512T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Apr)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Apr: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:44724151-3e3b-5ed7-b699-9e9561e328be@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270513T083000
+DTEND;TZID=America/New_York:20270513T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Apr)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Apr: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:130b68db-c6ef-54ec-8097-7e8a5761fff0@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:373aef36-106a-5b7e-b867-9d93b16b02e9@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270527T083000
+DTEND;TZID=America/New_York:20270527T090000
+SUMMARY:📊 🇺🇸 GDP (Q1 second) + PCE inflation (Apr)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q1 second estimate\n🔥 Personal Income & Outlays for
+  Apr: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30am ET
+  (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f05b6733-7179-5173-af7d-94f64f9a07fc@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:🔒 🇺🇸 US markets closed · Memorial Day
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Memorial Day\n🔗 nyse.c
+ om/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6984d32c-4d7a-5449-948c-5e7e305601bb@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270604T083000
+DTEND;TZID=America/New_York:20270604T090000
+SUMMARY:💼 🇺🇸 Jobs report (May)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for May: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5dbeef4-a4d8-56f7-bf8a-c349bdc17f7c@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270609T140000
+DTEND;TZID=America/New_York:20270609T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 8–9 Jun 2027 · decision day\n🕑 Rate dec
+ ision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econom
+ ic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aa8c2417-7eda-521f-b342-365c17484e78@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270610T083000
+DTEND;TZID=America/New_York:20270610T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (May)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for May: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d586740b-9080-5666-8bd0-e39c2daccc94@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270611T083000
+DTEND;TZID=America/New_York:20270611T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (May)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for May: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:75bf8aa3-e0a6-5d88-9c6f-a36e0f241aaa@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270618
+SUMMARY:🎯 🇺🇸 Quad witching · quarterly options expiry
+DESCRIPTION:🧙 Stock & index options and futures all expire: heavy volume
+ \, S&P rebalance day\n📅 Moved to Thursday: Friday is a market holiday
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39e56316-03df-5f25-8e73-12b7aeeccdc7@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:🔒 🇺🇸 US markets closed · Juneteenth (observed)
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Juneteenth (observed)\n
+ 🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7cd13c-de0a-513d-b2ab-3a537731df11@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270625T083000
+DTEND;TZID=America/New_York:20270625T090000
+SUMMARY:📊 🇺🇸 GDP (Q1 third) + PCE inflation (May)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q1 third estimate\n🔥 Personal Income & Outlays for 
+ May: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30am ET 
+ (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4a13977e-6235-5d25-afeb-eb181b55f3ff@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270702T083000
+DTEND;TZID=America/New_York:20270702T090000
+SUMMARY:💼 🇺🇸 Jobs report (Jun)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Jun: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:181f4c29-6277-51cf-aa42-0136de58fb6c@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:🔒 🇺🇸 US markets closed · Independence Day (observed)
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Independence Day (observe
+ d)\n🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5be82a33-10a3-5ff4-b925-3f5385105f13@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270713T070000
+DTEND;TZID=America/New_York:20270713T093000
+SUMMARY:💰 🏦 JPMorgan earnings (Q2 2027)
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+DESCRIPTION:💰 JPMorgan Chase Q2 2027 results · kicks off bank earnings 
+ season\n🕖 Results ~7:00am ET (before the open) – TBC · call 8:30am E
+ T\n🔗 jpmorganchase.com/ir
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JPMorgan earnings in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f4918bc3-d904-58e9-b360-7a4b0ea7e1f9@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270714T083000
+DTEND;TZID=America/New_York:20270714T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Jun)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Jun: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b1923dc5-75f9-502a-b6af-aeff853cb825@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270715T083000
+DTEND;TZID=America/New_York:20270715T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Jun)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Jun: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8314347b-088a-5abe-8bca-53064cc3348f@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e949ea8d-359c-58b8-905b-54634448b985@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270728T140000
+DTEND;TZID=America/New_York:20270728T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 27–28 Jul 2027 · decision day\n🕑 Rate d
+ ecision & statement 2:00pm ET · press conference 2:30pm ET\n🔗 federalr
+ eserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e89d53c6-7a3c-56f8-b3f2-5590daca6c3c@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270729T083000
+DTEND;TZID=America/New_York:20270729T090000
+SUMMARY:📊 🇺🇸 GDP (Q2 advance) + PCE inflation (Jun)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q2 advance estimate – first look at the quarter\n
+ 🔥 Personal Income & Outlays for Jun: PCE inflation (the Fed's preferred
+  measure)\n🕣 Released 8:30am ET (before the US open)\n🔗 bea.gov/news
+ /schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2b31378c-b253-55ca-ab70-9ce6132427c8@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270806T083000
+DTEND;TZID=America/New_York:20270806T090000
+SUMMARY:💼 🇺🇸 Jobs report (Jul)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Jul: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3991ed80-b507-5918-858b-19ef7fc4a121@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270810T083000
+DTEND;TZID=America/New_York:20270810T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Jul)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Jul: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:01f19cbe-ec72-5599-b035-47529721c93f@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270811T083000
+DTEND;TZID=America/New_York:20270811T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Jul)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Jul: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe87749-cac8-59d9-a2e0-1e5de721902e@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2e96573-6f84-5cf5-8920-97397381e2c5@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270825T083000
+DTEND;TZID=America/New_York:20270825T090000
+SUMMARY:📊 🇺🇸 GDP (Q2 second) + PCE inflation (Jul)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q2 second estimate\n🔥 Personal Income & Outlays for
+  Jul: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30am ET
+  (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6b3101e8-9dde-5389-b41f-8c88723b2184@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270903T083000
+DTEND;TZID=America/New_York:20270903T090000
+SUMMARY:💼 🇺🇸 Jobs report (Aug)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Aug: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87f07fae-b74a-598c-a2d1-70108b90a8bf@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:🔒 🇺🇸 US markets closed · Labor Day
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Labor Day\n🔗 nyse.com/
+ trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b4181a63-5575-58d3-91be-71b01ab9d28f@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270910T083000
+DTEND;TZID=America/New_York:20270910T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Aug)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Aug: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:11144f5a-7859-5006-b9eb-05f01900b44e@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270914T083000
+DTEND;TZID=America/New_York:20270914T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Aug)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Aug: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:91235a35-7f6f-5d62-b4f2-5b92674e50cd@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270915T140000
+DTEND;TZID=America/New_York:20270915T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 14–15 Sep 2027 · decision day\n🕑 Rate d
+ ecision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econ
+ omic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 feder
+ alreserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1ef98955-af1f-5c0f-abc1-5d05671046e5@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:🎯 🇺🇸 Quad witching · quarterly options expiry
+DESCRIPTION:🧙 Stock & index options and futures all expire: heavy volume
+ \, S&P rebalance day
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:812a6ba1-458a-5d79-a8d9-21ccbe41450f@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270930T083000
+DTEND;TZID=America/New_York:20270930T090000
+SUMMARY:📊 🇺🇸 GDP (Q2 third) + PCE inflation (Aug)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q2 third estimate\n🔥 Personal Income & Outlays for 
+ Aug: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30am ET 
+ (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46700593-ea73-5cf8-9434-af13c0467763@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271008T083000
+DTEND;TZID=America/New_York:20271008T090000
+SUMMARY:💼 🇺🇸 Jobs report (Sep)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Sep: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:96bf4040-c118-572c-8143-c03da3f126a4@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271012T070000
+DTEND;TZID=America/New_York:20271012T093000
+SUMMARY:💰 🏦 JPMorgan earnings (Q3 2027)
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+DESCRIPTION:💰 JPMorgan Chase Q3 2027 results · kicks off bank earnings 
+ season\n🕖 Results ~7:00am ET (before the open) – TBC · call 8:30am E
+ T\n🔗 jpmorganchase.com/ir
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JPMorgan earnings in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f62b1cf1-62ee-5f97-8e63-5e985f520517@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271014T083000
+DTEND;TZID=America/New_York:20271014T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Sep)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Sep: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bce1627f-15b6-5236-a570-db0c98690d63@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a5d5b1a-583e-50a9-ae1d-c88f79e717a4@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271015T083000
+DTEND;TZID=America/New_York:20271015T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Sep)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Sep: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9adf3f40-2d8f-58a0-87df-c818d807ef19@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271027T140000
+DTEND;TZID=America/New_York:20271027T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 26–27 Oct 2027 · decision day\n🕑 Rate d
+ ecision & statement 2:00pm ET · press conference 2:30pm ET\n🔗 federalr
+ eserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9279b16d-c2ac-5af4-b22f-b5f2fffb0a1f@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271028T083000
+DTEND;TZID=America/New_York:20271028T090000
+SUMMARY:📊 🇺🇸 GDP (Q3 advance) + PCE inflation (Sep)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q3 advance estimate – first look at the quarter\n
+ 🔥 Personal Income & Outlays for Sep: PCE inflation (the Fed's preferred
+  measure)\n🕣 Released 8:30am ET (before the US open)\n🔗 bea.gov/news
+ /schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2ec6ea93-e920-55a7-8f15-c84cf8b5c078@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271105T083000
+DTEND;TZID=America/New_York:20271105T090000
+SUMMARY:💼 🇺🇸 Jobs report (Oct)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Oct: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6431eca8-ce56-5177-ac01-8fc94905a031@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271110T083000
+DTEND;TZID=America/New_York:20271110T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Oct)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Oct: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:841354be-30b9-52b7-a46e-5508f0fcd29a@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271112T083000
+DTEND;TZID=America/New_York:20271112T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Oct)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Oct: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ac5b70b2-82db-597d-af76-686f66bb87e4@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271119
+DTEND;VALUE=DATE:20271120
+SUMMARY:🎯 🇺🇸 Monthly options expiry
+DESCRIPTION:🎯 Monthly stock & index options expire (third Friday)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17f81626-515a-55ac-bb14-ffe90ae52c48@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271124T083000
+DTEND;TZID=America/New_York:20271124T090000
+SUMMARY:📊 🇺🇸 GDP (Q3 second) + PCE inflation (Oct)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q3 second estimate\n🔥 Personal Income & Outlays for
+  Oct: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30am ET
+  (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a3f45bda-9da5-5b92-9875-2603b6450a17@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:🔒 🇺🇸 US markets closed · Thanksgiving Day
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Thanksgiving Day\n🔗 ny
+ se.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c27ff936-6b1d-5235-a262-1953338a63bb@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271126T130000
+DTEND;TZID=America/New_York:20271126T131500
+SUMMARY:🔔 🇺🇸 US markets close early (1pm ET) · day after Thanksgi
+ ving
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔔 NYSE & Nasdaq close at 1:00pm ET (day after Thanksgiving)\
+ ; eligible options 1:15pm ET\n🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US markets close in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f7f865-3dad-57bb-b713-271f9f9818fc@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271203T083000
+DTEND;TZID=America/New_York:20271203T090000
+SUMMARY:💼 🇺🇸 Jobs report (Nov)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:💼 Employment Situation for Nov: non-farm payrolls\, unemploy
+ ment rate\, wages\n🕣 Released 8:30am ET (before the US open)\n🔗 bls.
+ gov/schedule/news_release/empSit.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jobs report in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a9c51c8e-6b2b-5c15-9609-a7eff9970f45@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271208T140000
+DTEND;TZID=America/New_York:20271208T153000
+SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
+ e NW\, Washington\, DC 20551
+DESCRIPTION:🏦 FOMC meeting 7–8 Dec 2027 · decision day\n🕑 Rate dec
+ ision & statement 2:00pm ET · press conference 2:30pm ET\n📈 New econom
+ ic projections & dot plot (Mar/Jun/Sep/Dec meetings – TBC)\n🔗 federal
+ reserve.gov/monetarypolicy/fomccalendars.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Fed decision in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a248c979-fc9d-51e6-b88b-3812469c8a70@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271210T083000
+DTEND;TZID=America/New_York:20271210T090000
+SUMMARY:🔥 🇺🇸 CPI inflation (Nov)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🔥 Consumer Price Index for Nov: headline & core inflation\n
+ 🕣 Released 8:30am ET (before the US open)\n🔗 bls.gov/schedule/news_r
+ elease/cpi.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:CPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:017d61f8-95d7-58e8-bd7d-2565af1304d3@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271215T083000
+DTEND;TZID=America/New_York:20271215T090000
+SUMMARY:🏭 🇺🇸 PPI producer prices (Nov)
+LOCATION:Bureau of Labor Statistics\nWashington\, DC
+DESCRIPTION:🏭 Producer Price Index for Nov: wholesale inflation\n🕣 Re
+ leased 8:30am ET (before the US open)\n🔗 bls.gov/schedule/2027/home.htm
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:PPI in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0ea81b-1735-548f-aee4-2e6c4aa29763@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+SUMMARY:🎯 🇺🇸 Quad witching · quarterly options expiry
+DESCRIPTION:🧙 Stock & index options and futures all expire: heavy volume
+ \, S&P rebalance day
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:981116b3-a460-52f0-9139-1dcb8d890997@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20271222T083000
+DTEND;TZID=America/New_York:20271222T090000
+SUMMARY:📊 🇺🇸 GDP (Q3 third) + PCE inflation (Nov)
+LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+DESCRIPTION:📊 GDP Q3 third estimate\n🔥 Personal Income & Outlays for 
+ Nov: PCE inflation (the Fed's preferred measure)\n🕣 Released 8:30am ET 
+ (before the US open)\n🔗 bea.gov/news/schedule
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:GDP & PCE in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88fcd4b7-0640-53d8-80fd-a7a17872c2f6@claude-sports
+DTSTAMP:20261221T001146Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:🔒 🇺🇸 US markets closed · Christmas Day (observed)
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+DESCRIPTION:🔒 NYSE & Nasdaq closed all day for Christmas Day (observed)\
+ n🔗 nyse.com/trade/hours-calendars
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

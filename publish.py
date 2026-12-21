@@ -23,6 +23,7 @@ FEEDS = [
     ("ufc", "🥊 UFC", ["UFC 2027.ics"]),
     ("boxing", "🥊 Boxing", ["Boxing 2027.ics"]),
     ("spacex", "🚀 Rocket Launches", ["Rocket Launches.ics"]),
+    ("markets", "📈 Markets", ["Markets 2027.ics"]),
 ]
 
 
