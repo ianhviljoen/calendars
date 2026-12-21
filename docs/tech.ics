@@ -1,0 +1,387 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:💡 Tech & AI
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:2f091094-5207-5e55-af1f-e68fbd32715f@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART:20270105T030000Z
+DTEND:20270105T040000Z
+SUMMARY:💡 📺 Samsung 'The First Look' 2027
+LOCATION:Wynn / Encore Las Vegas\n3131 S Las Vegas Blvd\, Las Vegas\, NV 89
+ 109
+DESCRIPTION:📺 Samsung's pre-CES show: its 2027 TVs\, screens and home te
+ ch (no phones)\n🇬🇧 UK: Tue 5 Jan\, 03:00 · 🇺🇸 Las Vegas: Mon 
+ 4 Jan\, 7pm PT\n📡 Livestream: Samsung Newsroom\, YouTube\, Samsung TV P
+ lus\n🔗 news.samsung.com/us
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:54c2f7ad-f59b-567e-a861-45fcd607dc75@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART:20270105T160000Z
+DTEND:20270105T170000Z
+SUMMARY:💡 📺 LG World Premiere (CES)
+LOCATION:Mandalay Bay Convention Center\nLas Vegas\, NV
+DESCRIPTION:📺 LG's CES press conference: 'physical AI' for the home\, ne
+ w TVs and appliances\n🇬🇧 UK: Tue 5 Jan\, 16:00 · 🇺🇸 8am PT\n
+ 📡 Livestream: lg.com/global/ces2027\, LG Global YouTube\n🔗 lg.com/gl
+ obal/newsroom
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5eba551-39bd-59c9-a445-acb8287b7b8a@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270110
+SUMMARY:💡 🎰 CES 2027 · Las Vegas
+LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
+ 09
+DESCRIPTION:🎰 The world's biggest consumer-tech show · show floor 6–9
+  Jan\n🗓️ Media days 4–5 Jan: CES Unveiled (Mon 4 Jan\, 00:00–03:0
+ 0 UK Tue) · AMD\, LG\, Samsung press events\n🎤 Keynotes (UK time): Way
+ mo Wed 6 Jan 02:30 · CTA + Warner Music Wed 16:30 · Qualcomm Wed 18:40 
+ · Nvidia fireside (Ian Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 
+ 01:00 · Take-Two (Strauss Zelnick) Thu 18:00\n🟩 Jensen Huang reported 
+ to appear as a guest (not confirmed)\n📡 Selected sessions: live.ces.tec
+ h\n🔗 ces.tech
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ac26d99-c6ea-5bbd-bc04-68c6e599930a@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART:20270106T163000Z
+DTEND:20270106T180000Z
+SUMMARY:💡 🎤 CES opening keynote · CTA + Warner Music
+LOCATION:Venetian\, Palazzo Ballroom\nLas Vegas\, NV
+DESCRIPTION:🎤 CTA State of the Industry + Warner Music Group CEO Robert 
+ Kyncl\n🇬🇧 UK: Wed 6 Jan\, 16:30 · 🇺🇸 8:30am PT\n🔗 ces.tech
+ /keynote
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fb585ef-916d-5bfa-963b-2e2d6a0d15ff@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART:20270107T010000Z
+DTEND:20270107T023000Z
+SUMMARY:💡 💻 Lenovo Tech World at the Sphere (with Nvidia)
+LOCATION:Sphere\n255 Sands Ave\, Las Vegas\, NV 89169
+DESCRIPTION:💻 Lenovo CEO Yang Yuanqing's CES keynote\, with an Nvidia sp
+ eaker\n🇬🇧 UK: Thu 7 Jan\, 01:00 · 🇺🇸 Wed 6 Jan\, 5pm PT\n📡
+  Livestream: live.ces.tech\, YouTube (likely)\n🔗 ces.tech/keynote
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46e45136-047b-5d98-9281-3482122693e1@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART:20270107T140000Z
+DTEND:20270107T141500Z
+SUMMARY:💡 🎮 Nintendo Direct · Metroid Ravenous
+LOCATION:Online
+DESCRIPTION:🎮 ~15-minute Nintendo Direct on Metroid Ravenous\n🇬🇧 U
+ K: Thu 7 Jan\, 14:00 · 🇺🇸 6am PT\n📡 Nintendo YouTube / Nintendo 
+ Today app\n🔗 nintendo.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e13ed693-3929-578b-93a3-1a7bb3e98bff@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270205
+SUMMARY:💡 🇬🇧 TechEx Global 2027 · London
+LOCATION:Olympia London\nHammersmith Rd\, London W14 8UX
+DESCRIPTION:🇬🇧 Enterprise tech and AI expo · 3–4 Feb\, 9am–6pm\n
+ 🎟️ Free expo pass\n🔗 techexevent.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f8fe487-abc1-5d27-8302-191e6881a7a5@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:💡 📱 MWC Barcelona 2027
+LOCATION:Fira Gran Via\nAv. Joan Carles I\, 64\, 08908 L'Hospitalet de Llob
+ regat\, Barcelona
+DESCRIPTION:📱 The biggest phone and mobile-tech show · 1–4 Mar\n🔗 
+ mwcbarcelona.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0188a53-ad23-5975-b3e2-be78720b21e7@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:💡 🎮 GDC 2027 · San Francisco
+LOCATION:Moscone Center\n747 Howard St\, San Francisco\, CA 94103
+DESCRIPTION:🎮 Game Developers Conference (GDC Festival of Gaming) · 1
+ –4 Mar (no Friday this year)\n🔗 gdconf.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98c58aba-4f27-5093-bf91-649e6cdbf0a0@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:💡 🌳 RootsTech 2027 · Salt Lake City + online
+LOCATION:Salt Palace Convention Center\n100 S West Temple\, Salt Lake City\
+ , UT 84101
+DESCRIPTION:🌳 The world's biggest family-history event · 4–6 Mar\, in
+  person and online\n🎤 General sessions/keynotes daily at 18:00 UK (11am
+  MST) · speakers include Jane Seymour and CeCe Moore\n🖥️ Online even
+ t free · in-person early bird $99 (3 days) / $69 (1 day)\n🔗 familysear
+ ch.org/rootstech
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:580f5954-06bf-5531-97cc-7e6c3dbba39b@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:💡 🤠 SXSW 2027 · Austin
+LOCATION:Austin Convention Center\n500 E Cesar Chavez St\, Austin\, TX 7870
+ 1
+DESCRIPTION:🤠 SXSW 15–21 Mar · Innovation Conference (tech/AI talks) 
+ 15–20 Mar\n🔗 sxsw.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a7a6eaa-8128-5e9e-8e29-7a6b2c767a3d@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270319
+SUMMARY:💡 🟩 Nvidia GTC 2027 · San Jose
+LOCATION:San Jose McEnery Convention Center\n150 W San Carlos St\, San Jose
+ \, CA 95113
+DESCRIPTION:🟩 Nvidia's AI conference · 15–18 Mar (workshops 14 Mar)\n
+ 🎤 Jensen Huang keynote Mon 15 Mar at SAP Center: time TBC (past ones ~1
+ 1am PT = 18:00 UK)\n📡 Keynote livestreamed free on nvidia.com\n🔗 nvi
+ dia.com/gtc
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c5f0c2f9-548b-5a7a-82e5-438039cb22ef@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:💡 🧠 ICLR 2027 (AI research)
+LOCATION:Venue TBC
+DESCRIPTION:🧠 Top AI research conference · main conference 26–28 Apr\
+ , workshops 29–30 Apr\n📍 Venue TBC\n🔗 iclr.cc
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1531961-11af-5a2f-8098-c3aa6ff1f0ea@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270605
+SUMMARY:💡 🖥️ Computex 2027 · Taipei
+LOCATION:Taipei World Trade Center Hall 1\nTaipei\, Taiwan
+DESCRIPTION:🖥️ Asia's big PC and chip show: Nvidia\, AMD\, Intel\, Qua
+ lcomm keynotes usually here · 1–4 Jun\n🔗 computextaipei.com.tw
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c158b2ca-ade8-5084-8c78-4dc0bc4c366b@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:💡 🇬🇧 London Tech Week 2027
+LOCATION:Olympia London\nHammersmith Rd\, London W14 8UX
+DESCRIPTION:🇬🇧 UK's biggest tech week · 7–11 Jun (expo at Olympia 
+ 7–9 Jun)\n🔗 londontechweek.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d12c10b-1190-5cd8-87e5-17c4bcd46719@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270609
+DTEND;VALUE=DATE:20270611
+SUMMARY:💡 🪟 Microsoft Build 2027
+LOCATION:San Francisco\nVenue TBC
+DESCRIPTION:🪟 Microsoft's developer and AI conference · 9–10 Jun\n
+ 📍 Venue not announced yet\n📡 Usually livestreamed\n🔗 build.micros
+ oft.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e9b95b-2403-573f-9bdb-98c9af8c7bbb@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270620
+SUMMARY:💡 🇫🇷 VivaTech 2027 · Paris
+LOCATION:Paris Expo Porte de Versailles\n1 Place de la Porte de Versailles\
+ , 75015 Paris
+DESCRIPTION:🇫🇷 Europe's big startup and tech show · 16–19 Jun\n
+ 🔗 vivatech.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:52c79d49-6832-579c-b99b-e97c75dd03a1@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270623
+SUMMARY:💡 🌍 Geneva AI Summit 2027
+LOCATION:Palexpo\nRoute François-Peyrot 30\, 1218 Grand-Saconnex\, Geneva
+DESCRIPTION:🌍 The international government AI summit (after India 2026) 
+ · 21–22 Jun\n🔗 bakom.admin.ch
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea5dab3a-b182-5b66-8c66-1cd6790b5fab@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270702
+SUMMARY:💡 🤖 AI Engineer World's Fair 2027
+LOCATION:Moscone West\n800 Howard St\, San Francisco\, CA 94103
+DESCRIPTION:🤖 Big AI builders' conference · 29 Jun–1 Jul\n📡 Talks 
+ usually posted on YouTube\n🔗 ai.engineer
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2209e7fb-93bf-5813-a470-217267bd70bf@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270807
+SUMMARY:💡 🧠 ICML 2027 (AI research)
+LOCATION:Venue TBC
+DESCRIPTION:🧠 Top machine-learning conference · main conference 2–4 A
+ ug\n📍 Venue TBC\n🔗 icml.cc
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f1c8c6b-3ba4-5aec-bab5-b6a747b52086@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270830
+SUMMARY:💡 🎮 gamescom 2027 · Cologne
+LOCATION:Koelnmesse\nMesseplatz 1\, 50679 Köln
+DESCRIPTION:🎮 Europe's biggest games show · 23–29 Aug (trade day 23 A
+ ug)\n🔗 gamescom.global
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:221b13f7-6726-553b-8110-571b7d510214@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270825
+SUMMARY:💡 🎮 gamescom Opening Night Live
+LOCATION:LANXESS arena\nWilly-Brandt-Platz 3\, 50679 Köln
+DESCRIPTION:🎮 Big games-reveal show with Geoff Keighley · Tue 24 Aug\n
+ ⏰ Time TBC (usually 19:00 UK)\n📡 Livestreamed (YouTube\, Twitch)\n
+ 🔗 gamescom.global
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b06b926-7a7c-5070-95b1-eb9ff6075205@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270908
+SUMMARY:💡 📺 IFA 2027 · Berlin
+LOCATION:Messe Berlin\nMessedamm 22\, 14055 Berlin
+DESCRIPTION:📺 Europe's biggest consumer-electronics show · 3–7 Sep\n
+ 🔗 ifa-berlin.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ae469a2-e45b-5591-993c-22e6c7889b2e@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270921
+SUMMARY:💡 🎮 Tokyo Game Show 2027
+LOCATION:Makuhari Messe\nChiba\, Japan
+DESCRIPTION:🎮 Japan's big games show · 16–20 Sep\n📡 Usually stream
+ ed\n🔗 tgs.cesa.or.jp
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:244674d9-db52-5ecd-914d-2c72238b8f60@claude-sports
+DTSTAMP:20261221T234632Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271204
+SUMMARY:💡 ☁️ AWS re:Invent 2027 · Las Vegas
+LOCATION:Las Vegas\, NV
+DESCRIPTION:☁️ Amazon's cloud and AI conference · 29 Nov–3 Dec\n📡
+  Keynotes livestreamed\n🔗 aws.amazon.com/events
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
