@@ -16,6 +16,7 @@ iPhone and Mac follow every change without anything being imported.
 | 🚀 Rocket Launches | https://ianhviljoen.github.io/calendars/spacex.ics |
 | 📈 Markets (US) | https://ianhviljoen.github.io/calendars/markets.ics |
 | 💡 Tech & AI | https://ianhviljoen.github.io/calendars/tech.ics |
+| 🎙️ Politics & Talks | https://ianhviljoen.github.io/calendars/politics.ics |
 
 ## How it is updated
 

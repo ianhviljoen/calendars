@@ -25,6 +25,7 @@ FEEDS = [
     ("spacex", "🚀 Rocket Launches", ["Rocket Launches.ics"]),
     ("markets", "📈 Markets", ["Markets 2027.ics"]),
     ("tech", "💡 Tech & AI", ["Tech 2027.ics"]),
+    ("politics", "🎙️ Politics & Talks", ["Politics 2027.ics"]),
 ]
 
 
