@@ -1033,4 +1033,107 @@ DESCRIPTION:📊 Gartner's European CIO conference · 8–11 Nov\n🔗 gart
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:32f67de6-8c7a-43ea-8e8d-ae543a44b20c@claude-sports
+DTSTAMP:20261222T002612Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:💡 🔮 EST: xAI Grok 4.8+ release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/Sp
+ aceX\n📊 Kalshi 22 Dec: ~50–58% by 25 Dec · ~80–84% by 1 Jan · ~88
+ –93% by 8 Jan\n🔄 I re-check the odds in the daily run and move this t
+ o the real date once it's announced\n🔗 kalshi.com/markets/kxgrok
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
+DTSTAMP:20261222T002612Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:💡 🔮 EST: OpenAI next model (Astra 6.4+)
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
+ igher)\n📊 Kalshi 22 Dec: ~57–61% by 1 Feb · ~79–84% by 1 Mar · ~8
+ 4–89% by 1 Apr · ~97% by 1 Jun\n🔄 I re-check the odds in the daily r
+ un and move this to the real date once it's announced\n🔗 kalshi.com/mar
+ kets/kxgpt
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f434a1c7-16b1-41e5-9817-f16252053fc9@claude-sports
+DTSTAMP:20261222T002612Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:💡 🔮 EST: Samsung Galaxy Unpacked (Galaxy S27)
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · Samsung hasn't announced a date or city yet (o
+ nly 'The First Look' on 4 Jan is confirmed)\n📱 Galaxy S27 launch · lea
+ ker Lanzuk says January\, February at the latest · Samsung usually holds 
+ it on a Wednesday (candidates 20/27 Jan or 3–24 Feb)\n📅 Past: S24 17 
+ Jan 2024\, S25 22 Jan 2025\, S26 25 Feb 2026 · invites go out about 2 wee
+ ks before\n🔄 Moved to the real date and time as soon as the invite land
+ s\n🔗 applescoop.org (Samsung 2027 timeline\, 15 Dec)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
+DTSTAMP:20261222T002612Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:💡 🔮 EST: Anthropic Claude Fable 5.3+ release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
+ )\n📊 Kalshi 22 Dec: ~5–7% by 1 Jan · ~13–22% by 15 Jan · ~24–34
+ % by 22 Jan · ~55–57% by 1 Feb · ~67–77% by 1 Mar\n🔄 I re-check t
+ he odds in the daily run and move this to the real date once it's announce
+ d\n🔗 kalshi.com/markets/kxclaude
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b77167ee-add6-4d6e-bc2c-6e823c6e901b@claude-sports
+DTSTAMP:20261222T002612Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
+SUMMARY:💡 🔮 EST: xAI Grok 5 release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 xAI's next big model (slipped from 2026)\n
+ 📊 Kalshi 22 Dec: ~1% by 1 Jan · ~3–12% by 1 Feb · ~13–22% by 1 Ma
+ r · ~25–32% by 1 Apr · ~46–54% by 1 May\n🔄 I re-check the odds in
+  the daily run and move this to the real date once it's announced\n🔗 ka
+ lshi.com/markets/kxgrok
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:435b81a5-fb87-43c7-8f7a-1434da044796@claude-sports
+DTSTAMP:20261222T002612Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:💡 🔮 EST: Anthropic Claude 6 / Opus 6 release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 First Claude 6-generation model (any family\
+ , e.g. Opus 6)\n📊 Kalshi 22 Dec · Claude 6: ~34–36% by 31 Mar · ~71
+ –73% by 30 Jun · ~92–93% by 30 Sep\n📊 Opus 6 specifically: ~14–1
+ 6% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Apr\n🔄 I re-check t
+ he odds in the daily run and move this to the real date once it's announce
+ d\n🔗 kalshi.com/markets/kxclaude
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
