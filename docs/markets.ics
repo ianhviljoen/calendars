@@ -190,29 +190,6 @@ TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:26a4a457-8ca8-556c-8c3e-6c33bd73490f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-RRULE:FREQ=YEARLY
-SUMMARY:📌 Decide: keep or cancel Unusual Whales
-DESCRIPTION:Tier 1: personal reminder\nPersonal. Unusual Whales renews on 4
-  Jan ($756). Decide before it renews.\n🔗 Ian's own reminder
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Decide: keep or cancel Unusual Whales tomorrow
-TRIGGER:-PT15H
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Decide: keep or cancel Unusual Whales today
-TRIGGER:PT8H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:0db11c1c-01ab-51d2-907c-bb6234e164e5@claude-sports
 DTSTAMP:20261221T232844Z
 SEQUENCE:0
@@ -4774,6 +4751,183 @@ SUMMARY:₿ Bitcoin quarterly options expiry (Deribit)
 DESCRIPTION:Tier 3: good to know\nDeribit quarterly bitcoin futures and opt
  ions expire at 08:00 UTC (last Friday of the quarter).\n🔗 support.derib
  it.com (contract introduction policy)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3686c55e-605f-40c1-8cb2-13b474e64d18@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🪶 🔮 EST: Robinhood weekend stock trading starts
+DESCRIPTION:Tier 3: good to know\n🔮 ESTIMATE · not announced: reported 
+ for some time in January 2027\, no day given (this is the last Friday of t
+ he month)\nTrade selected stocks and ETFs from 8pm ET Friday to 4am ET Mon
+ day\, limit orders only\nReported by the Wall Street Journal\; Robinhood i
+ tself only says it is coming soon\, pending regulatory review\n🔗 robinh
+ ood.com/newsroom
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85d9e50a-38e4-49c8-8813-7f59e62bc96c@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:🪶 🔮 EST: Robinhood earnings (Q4 2026)
+DESCRIPTION:Tier 3: good to know\n🔮 ESTIMATE · not announced: Kalshi an
+ d earnings trackers expect Tue 9 Feb\, after the close\; last year it was 
+ 10 Feb\nHOOD results\, then the call at about 5pm ET / 22:00 UK\n🔗 inve
+ stors.robinhood.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:27be90a0-c8cc-4f61-9b38-ed2eaba04ff9@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:🔵 🔮 EST: Coinbase earnings (Q4 2026)
+DESCRIPTION:Tier 3: good to know\n🔮 ESTIMATE · not announced: last year
+  it was Thu 12 Feb\, after the close\n📊 Kalshi 22 Dec: ~78–79% for th
+ e week of 6–12 Feb · ~14–15% for 13–19 Feb\n🔗 investor.coinbase.
+ com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf4f0b5-cae4-4767-88b5-f29fa58c2ee2@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎤 📈 MoneyShow + TradersEXPO 2027 (Las Vegas)
+LOCATION:Paris Las Vegas\n3655 S Las Vegas Blvd\, Las Vegas\, NV 89109
+DESCRIPTION:Tier 3: good to know\nBig show for retail traders and investors
+ : talks\, live trading and brokers · 22–24 Feb\, in person\n🔗 moneys
+ how.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e0aca4-24e6-4565-8f3c-4aa369f1396b@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270225
+SUMMARY:🎤 💳 Fintech Meetup 2027 (Las Vegas)
+LOCATION:The Venetian\, Las Vegas
+DESCRIPTION:Tier 3: good to know\nLarge US fintech and payments conference 
+ · 22–24 Feb\n🔗 fintechmeetup.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d0df289-f83c-40ce-9d7d-0f38c3663e7b@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270402
+SUMMARY:🎤 ₿ Digital Asset Summit 2027 (New York)
+LOCATION:Javits Center North\n445 11th Ave\, New York\, NY 10001
+DESCRIPTION:Tier 3: good to know\nBlockworks' conference on crypto and Wall
+  Street · 30 Mar–1 Apr\n🔗 blockworks.com/events
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd223a1f-588b-450c-ab76-c903ed9b62f7@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🎤 🏛️ Berkshire Hathaway annual meeting (Omaha)
+LOCATION:CHI Health Center\n455 N 10th St\, Omaha\, NE 68102
+DESCRIPTION:Tier 3: good to know\nShareholder meeting\, Sat 1 May\, with a 
+ tribute to Warren Buffett. Berkshire gave this date in its 2026 guide\; th
+ e 2027 notice\, times and venue are still TBC\n📡 CNBC streamed it in 20
+ 26 (2027 TBC)\n🔗 berkshirehathaway.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1a92166-9d0e-4d55-a3b8-8bd697ae2b95@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:🎤 ₿ Consensus 2027 (Miami)
+LOCATION:Miami Beach Convention Center\nMiami Beach\, FL
+DESCRIPTION:Tier 3: good to know\nCoinDesk's big US crypto conference · 4
+ –6 May\n🔗 consensus.coindesk.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:966f5d91-f947-4d8e-899d-5d588f2f6d1f@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270507
+SUMMARY:🎤 📈 Options Industry Conference 2027 (Texas)
+LOCATION:Omni PGA Frisco Resort\nFrisco\, TX
+DESCRIPTION:Tier 3: good to know\nThe US options industry's yearly meeting:
+  exchanges\, brokers and the OCC · 4–6 May\n🔗 optionsconference.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01f389b0-d612-441f-96ae-53f3a4b32296@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:🎤 ₿ TOKEN2049 New York 2027
+LOCATION:New York\, NY\nVenue TBC
+DESCRIPTION:Tier 3: good to know\nFirst US edition of the biggest global cr
+ ypto conference · 16–17 Jun\n🔗 token2049.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30bab940-b644-40a3-b957-0466f947f676@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270718
+SUMMARY:🎤 ₿ Bitcoin 2027 (Nashville)
+LOCATION:Music City Center\nNashville\, TN
+DESCRIPTION:Tier 3: good to know\nThe main bitcoin conference\; politicians
+  and big holders often speak · 15–17 Jul\n🔗 conference.b.tc
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:98a51d83-0941-4523-8def-22a8064caa9a@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270916
+SUMMARY:🎤 🔷 Schwab IMPACT 2027 (San Diego)
+LOCATION:San Diego Convention Center\nSan Diego\, CA
+DESCRIPTION:Tier 3: good to know\nCharles Schwab's yearly conference for in
+ vestment advisers · 13–15 Sep\n🔗 impact.schwab.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5e81d3e8-1e6d-451b-8b2a-fc154e5aea51@claude-sports
+DTSTAMP:20261222T020912Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:🎤 💳 Money20/20 USA 2027 (Las Vegas)
+LOCATION:Las Vegas Convention Center and Resorts World\nLas Vegas\, NV
+DESCRIPTION:Tier 3: good to know\nThe biggest US fintech and payments show 
+ · 19–21 Oct\n🔗 us.money2020.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
