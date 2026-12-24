@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5eba551-39bd-59c9-a445-acb8287b7b8a@claude-sports
-DTSTAMP:20261221T234632Z
-SEQUENCE:0
+DTSTAMP:20261224T044518Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:💡 🎰 CES 2027 · Las Vegas
@@ -59,12 +59,13 @@ LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
  09
 DESCRIPTION:🎰 The world's biggest consumer-tech show · show floor 6–9
   Jan\n🗓️ Media days 4–5 Jan: CES Unveiled (Mon 4 Jan\, 00:00–03:0
- 0 UK Tue) · AMD\, LG\, Samsung press events\n🎤 Keynotes (UK time): Way
- mo Wed 6 Jan 02:30 · CTA + Warner Music Wed 16:30 · Qualcomm Wed 18:40 
- · Nvidia fireside (Ian Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 
- 01:00 · Take-Two (Strauss Zelnick) Thu 18:00\n🟩 Jensen Huang reported 
- to appear as a guest (not confirmed)\n📡 Selected sessions: live.ces.tec
- h\n🔗 ces.tech
+ 0 UK Tue) · AMD\, LG\, Samsung press events\n📺 Also (UK time): Hisense
+  press event Tue 5 Jan 23:00 · ASUS online launch Tue 23:00 · ASUS ROG o
+ nline Wed 6 Jan 03:00\n🎤 Keynotes (UK time): Waymo Wed 6 Jan 02:30 · C
+ TA + Warner Music Wed 16:30 · Qualcomm Wed 18:40 · Nvidia fireside (Ian 
+ Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 01:00 · Take-Two (Strau
+ ss Zelnick) Thu 18:00\n🟩 Jensen Huang reported to appear as a guest (no
+ t confirmed)\n📡 Selected sessions: live.ces.tech\n🔗 ces.tech
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -89,15 +90,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fb585ef-916d-5bfa-963b-2e2d6a0d15ff@claude-sports
-DTSTAMP:20261221T234632Z
-SEQUENCE:0
+DTSTAMP:20261224T044518Z
+SEQUENCE:1
 DTSTART:20270107T010000Z
 DTEND:20270107T023000Z
 SUMMARY:💡 💻 Lenovo Tech World at the Sphere (with Nvidia)
 LOCATION:Sphere\n255 Sands Ave\, Las Vegas\, NV 89169
 DESCRIPTION:💻 Lenovo CEO Yang Yuanqing's CES keynote\, with an Nvidia sp
- eaker\n🇬🇧 UK: Thu 7 Jan\, 01:00 · 🇺🇸 Wed 6 Jan\, 5pm PT\n📡
-  Livestream: live.ces.tech\, YouTube (likely)\n🔗 ces.tech/keynote
+ eaker · also Lisa Su (AMD)\, Lip-Bu Tan (Intel)\, Yann LeCun\, David Beck
+ ham\n🇬🇧 UK: Thu 7 Jan\, 01:00 · 🇺🇸 Wed 6 Jan\, 5pm PT\n📡 L
+ ivestream: live.ces.tech\, YouTube (likely)\n🔗 ces.tech/keynote
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -400,15 +402,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2af0d79a-25e3-4a04-903f-f4796ceb009a@claude-sports
-DTSTAMP:20261222T000409Z
-SEQUENCE:0
+DTSTAMP:20261224T044518Z
+SEQUENCE:1
 DTSTART:20270105T180000Z
 DTEND:20270105T190000Z
 SUMMARY:💡 🧩 AMD CES 2027 event
 LOCATION:Las Vegas\, NV
 DESCRIPTION:🧩 AMD's CES event with Jack Huynh: CPU and GPU news expected
- \n🇬🇧 UK: Tue 5 Jan\, 18:00 · 🇺🇸 10am PT\n📡 Livestream link
-  not published yet\n🔗 amd.com
+ \n🇬🇧 UK: Tue 5 Jan\, 18:00 · 🇺🇸 10am PT\n📡 Livestream: AMD
+ 's CES page (amd.com)\n🔗 amd.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
