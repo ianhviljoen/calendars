@@ -1035,34 +1035,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f67de6-8c7a-43ea-8e8d-ae543a44b20c@claude-sports
-DTSTAMP:20261222T002612Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
 SUMMARY:💡 🔮 EST: xAI Grok 4.8+ release
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/Sp
- aceX\n📊 Kalshi 22 Dec: ~50–58% by 25 Dec · ~80–84% by 1 Jan · ~88
- –93% by 8 Jan\n🔄 I re-check the odds in the daily run and move this t
- o the real date once it's announced\n🔗 kalshi.com/markets/kxgrok
+ aceX\n📊 Kalshi 24 Dec: ~25–35% by 25 Dec · ~55–60% by 1 Jan · ~73
+ –81% by 8 Jan\n🗣️ Musk said on 17 Dec it ships "next week"\; two ea
+ rlier dates passed\n🔄 I re-check the odds in the daily run and move thi
+ s to the real date once it's announced\n🔗 kalshi.com/markets/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
-DTSTAMP:20261222T002612Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270127
-DTEND;VALUE=DATE:20270128
+DTSTAMP:20261224T044146Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
 SUMMARY:💡 🔮 EST: OpenAI next model (Astra 6.4+)
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
- igher)\n📊 Kalshi 22 Dec: ~57–61% by 1 Feb · ~79–84% by 1 Mar · ~8
- 4–89% by 1 Apr · ~97% by 1 Jun\n🔄 I re-check the odds in the daily r
- un and move this to the real date once it's announced\n🔗 kalshi.com/mar
- kets/kxgpt
+ igher)\n📊 Kalshi 24 Dec: ~40–43% by 1 Feb · ~80–83% by 1 Mar (was 
+ ~57–61% by 1 Feb on 22 Dec)\n🔄 I re-check the odds in the daily run a
+ nd move this to the real date once it's announced\n🔗 kalshi.com/markets
+ /kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

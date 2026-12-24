@@ -1729,17 +1729,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1c38c0e6-7838-4818-86f2-6135853c4bdb@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270206T150000
-DTEND;TZID=Europe/London:20270206T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270207T163000
+DTEND;TZID=Europe/London:20270207T183000
 SUMMARY:⚽ 🔫 Arsenal vs Liverpool 🔴
 LOCATION:Emirates Stadium\nHornsey Rd\, London N7 7AJ\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Hornsey Rd, London N7 7AJ,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Emirates Stadium":geo:51.5549
  ,-0.1084
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Emirates Stadium\, Lond
- on\n🔫 Arsenal (home) · 🔴 Liverpool (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Sky Sports\n🏟️ E
+ mirates Stadium\, London\n🔫 Arsenal (home) · 🔴 Liverpool (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1750,7 +1750,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a1f3c505-acda-418d-90a2-89549c78db26@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270206T150000
 DTEND;TZID=Europe/London:20270206T170000
 SUMMARY:⚽ 🕊️ Brighton vs Hull City 🐯
@@ -1758,9 +1759,9 @@ LOCATION:Amex Stadium\nVillage Way\, Brighton BN1 9BL\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Village Way, Brighton BN1 
  9BL, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Amex Stadium":geo:50.8616
  ,-0.0837
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Amex Stadium\, Brighton
- \n🕊️ Brighton (home) · 🐯 Hull City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Amex Stadium\, Brighton\n🕊️ Brighton (home) · 
+ 🐯 Hull City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1771,7 +1772,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cc75bd2-78a9-4104-82a8-5d8f6f4095b6@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270206T150000
 DTEND;TZID=Europe/London:20270206T170000
 SUMMARY:⚽ 🦅 Crystal Palace vs Coventry City 🐘
@@ -1779,9 +1781,9 @@ LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
   6PU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Selhurst Park":geo:51.39
  83,-0.0855
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Selhurst Park\, London\
- n🦅 Crystal Palace (home) · 🐘 Coventry City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Selhurst Park\, London\n🦅 Crystal Palace (home) ·
+  🐘 Coventry City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1792,18 +1794,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec2ff7e0-149e-45b0-a4e3-7d88d436530b@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270206T150000
-DTEND;TZID=Europe/London:20270206T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270207T140000
+DTEND;TZID=Europe/London:20270207T160000
 SUMMARY:⚽ 🍬 Everton vs Newcastle United 🐦‍⬛
 LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
  ited Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
  ool L5 9SR, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Hill Dickinson Sta
  dium":geo:53.425,-3.003
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Hill Dickinson Stadium\
- , Liverpool\n🍬 Everton (home) · 🐦‍⬛ Newcastle United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Sky Sports\n🏟️ H
+ ill Dickinson Stadium\, Liverpool\n🍬 Everton (home) · 🐦‍⬛ Newca
+ stle United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1814,17 +1817,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fae23aac-37bd-46a8-94e7-d00a876a9bce@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270206T150000
-DTEND;TZID=Europe/London:20270206T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270207T140000
+DTEND;TZID=Europe/London:20270207T160000
 SUMMARY:⚽ 🏡 Fulham vs Manchester City 🩵
 LOCATION:Craven Cottage\nStevenage Rd\, London SW6 6HH\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Stevenage Rd, London SW6 6
  HH, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Craven Cottage":geo:51.474
  9,-0.2217
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Craven Cottage\, London
- \n🏡 Fulham (home) · 🩵 Manchester City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Sky Sports\n🏟️ C
+ raven Cottage\, London\n🏡 Fulham (home) · 🩵 Manchester City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1835,17 +1838,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2332112c-e4a5-4139-b8b9-846254edd452@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270206T150000
-DTEND;TZID=Europe/London:20270206T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270206T123000
+DTEND;TZID=Europe/London:20270206T143000
 SUMMARY:⚽ 🚜 Ipswich Town vs Tottenham Hotspur 🐓
 LOCATION:Portman Road\nPortman Rd\, Ipswich IP1 2DA\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Portman Rd, Ipswich IP1 2D
  A, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Portman Road":geo:52.055,1.
  1449
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Portman Road\, Ipswich\
- n🚜 Ipswich Town (home) · 🐓 Tottenham Hotspur (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 TNT Sports\n🏟️ P
+ ortman Road\, Ipswich\n🚜 Ipswich Town (home) · 🐓 Tottenham Hotspur 
+ (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1856,17 +1860,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecad9241-cb33-438f-be44-55d9b17be9e7@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270206T150000
-DTEND;TZID=Europe/London:20270206T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270205T200000
+DTEND;TZID=Europe/London:20270205T220000
 SUMMARY:⚽ 🦚 Leeds United vs Bournemouth 🍒
 LOCATION:Elland Road\nElland Rd\, Leeds LS11 0ES\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Elland Rd, Leeds LS11 0ES,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Elland Road":geo:53.7778,-1.5
  722
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Elland Road\, Leeds\n
- 🦚 Leeds United (home) · 🍒 Bournemouth (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Sky Sports\n🏟️ E
+ lland Road\, Leeds\n🦚 Leeds United (home) · 🍒 Bournemouth (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1877,18 +1881,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5526f5e-7339-40bb-a044-9593806cc5a2@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270206T150000
-DTEND;TZID=Europe/London:20270206T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270206T173000
+DTEND;TZID=Europe/London:20270206T193000
 SUMMARY:⚽ 😈 Manchester United vs Chelsea 🔵
 LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
  gdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
  ster M16 0RA, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Old Trafford":ge
  o:53.4631,-2.2913
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Old Trafford\, Manchest
- er\n😈 Manchester United (home) · 🔵 Chelsea (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Sky Sports\n🏟️ O
+ ld Trafford\, Manchester\n😈 Manchester United (home) · 🔵 Chelsea (a
+ way)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1899,7 +1904,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44599004-f1c1-48f2-a33b-155c171321ec@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270206T150000
 DTEND;TZID=Europe/London:20270206T170000
 SUMMARY:⚽ 🌳 Nottingham Forest vs Brentford 🐝
@@ -1907,9 +1913,9 @@ LOCATION:City Ground\nPavilion Rd\, Nottingham NG2 5FJ\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Pavilion Rd, Nottingham NG
  2 5FJ, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="City Ground":geo:52.94,
  -1.1328
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ City Ground\, Nottingha
- m\n🌳 Nottingham Forest (home) · 🐝 Brentford (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ City Ground\, Nottingham\n🌳 Nottingham Forest (hom
+ e) · 🐝 Brentford (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1920,7 +1926,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca44c1cf-39b9-4a69-8d01-710c11966992@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270206T150000
 DTEND;TZID=Europe/London:20270206T170000
 SUMMARY:⚽ 🐈‍⬛ Sunderland vs Aston Villa 🦁
@@ -1929,9 +1936,9 @@ LOCATION:Stadium of Light\nVaux Brewery Way\, Sunderland SR5 1SU\, United K
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vaux Brewery Way, Sunderla
  nd SR5 1SU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Stadium of Light":
  geo:54.9146,-1.3884
-DESCRIPTION:🏆 Premier League · Matchweek 24\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Stadium of Light\, Sund
- erland\n🐈‍⬛ Sunderland (home) · 🦁 Aston Villa (away)
+DESCRIPTION:🏆 Premier League · Matchweek 24\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Stadium of Light\, Sunderland\n🐈‍⬛ Sunderland 
+ (home) · 🦁 Aston Villa (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1942,17 +1949,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9dc19c59-6ffd-4f50-9212-de0cc7b29573@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T213000
 SUMMARY:⚽ 🦁 Aston Villa vs Bournemouth 🍒
 LOCATION:Villa Park\nTrinity Rd\, Birmingham B6 6HE\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Trinity Rd, Birmingham B6 
  6HE, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Villa Park":geo:52.5092,-
  1.8848
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Villa Park\, Birmingham
- \n🦁 Aston Villa (home) · 🍒 Bournemouth (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ V
+ illa Park\, Birmingham\n🦁 Aston Villa (home) · 🍒 Bournemouth (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1963,18 +1970,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f76f5056-bb77-4780-8f0b-7b168fb37f8b@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T213000
 SUMMARY:⚽ 🐘 Coventry City vs Liverpool 🔴
 LOCATION:Coventry Building Society Arena\nJudds Ln\, Coventry CV6 6GE\, Uni
  ted Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Judds Ln, Coventry CV6 6GE
  , United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Coventry Building Society Ar
  ena":geo:52.4481,-1.4956
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Coventry Building Socie
- ty Arena\, Coventry\n🐘 Coventry City (home) · 🔴 Liverpool (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ C
+ oventry Building Society Arena\, Coventry\n🐘 Coventry City (home) · 
+ 🔴 Liverpool (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1985,17 +1993,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b80001fb-a539-4fc2-9a91-8d22a48f93b4@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T213000
 SUMMARY:⚽ 🦅 Crystal Palace vs Brentford 🐝
 LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
   6PU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Selhurst Park":geo:51.39
  83,-0.0855
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Selhurst Park\, London\
- n🦅 Crystal Palace (home) · 🐝 Brentford (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ S
+ elhurst Park\, London\n🦅 Crystal Palace (home) · 🐝 Brentford (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2006,18 +2014,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:768c8ccd-94f2-48c6-bcdb-bdfac590043c@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T213000
 SUMMARY:⚽ 🍬 Everton vs Leeds United 🦚
 LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
  ited Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
  ool L5 9SR, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Hill Dickinson Sta
  dium":geo:53.425,-3.003
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Hill Dickinson Stadium\
- , Liverpool\n🍬 Everton (home) · 🦚 Leeds United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ H
+ ill Dickinson Stadium\, Liverpool\n🍬 Everton (home) · 🦚 Leeds Unite
+ d (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2028,17 +2037,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3a47a78-2a2d-4a11-9daa-c14d52d298af@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T213000
 SUMMARY:⚽ 🏡 Fulham vs Nottingham Forest 🌳
 LOCATION:Craven Cottage\nStevenage Rd\, London SW6 6HH\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Stevenage Rd, London SW6 6
  HH, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Craven Cottage":geo:51.474
  9,-0.2217
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Craven Cottage\, London
- \n🏡 Fulham (home) · 🌳 Nottingham Forest (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ C
+ raven Cottage\, London\n🏡 Fulham (home) · 🌳 Nottingham Forest (away
+ )
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2049,17 +2059,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:96f4a812-5acd-4c37-a217-8c51118aef24@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270209T193000
+DTEND;TZID=Europe/London:20270209T213000
 SUMMARY:⚽ 🐯 Hull City vs Sunderland 🐈‍⬛
 LOCATION:MKM Stadium\nWalton St\, Hull HU3 6HU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Walton St, Hull HU3 6HU, U
  nited Kingdom";X-APPLE-RADIUS=150;X-TITLE="MKM Stadium":geo:53.7465,-0.367
  8
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ MKM Stadium\, Hull\n
- 🐯 Hull City (home) · 🐈‍⬛ Sunderland (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ M
+ KM Stadium\, Hull\n🐯 Hull City (home) · 🐈‍⬛ Sunderland (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2070,17 +2080,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:79e6b17d-a3ba-4815-b9d0-361baa655f8e@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270211T200000
+DTEND;TZID=Europe/London:20270211T220000
 SUMMARY:⚽ 🚜 Ipswich Town vs Arsenal 🔫
 LOCATION:Portman Road\nPortman Rd\, Ipswich IP1 2DA\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Portman Rd, Ipswich IP1 2D
  A, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Portman Road":geo:52.055,1.
  1449
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Portman Road\, Ipswich\
- n🚜 Ipswich Town (home) · 🔫 Arsenal (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\nℹ️ Ma
+ y change if either side is in the FA Cup 4th round against a Champions Lea
+ gue play-off club\n🏟️ Portman Road\, Ipswich\n🚜 Ipswich Town (home
+ ) · 🔫 Arsenal (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2091,18 +2103,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec9cce24-f0dc-4b81-bf6a-0296fc42cb4c@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270209T201500
+DTEND;TZID=Europe/London:20270209T221500
 SUMMARY:⚽ 😈 Manchester United vs Brighton 🕊️
 LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
  gdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
  ster M16 0RA, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Old Trafford":ge
  o:53.4631,-2.2913
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Old Trafford\, Manchest
- er\n😈 Manchester United (home) · 🕊️ Brighton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ O
+ ld Trafford\, Manchester\n😈 Manchester United (home) · 🕊️ Brighto
+ n (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2113,18 +2126,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f214487b-0c66-454f-ac65-f2a10f717def@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270210T193000
+DTEND;TZID=Europe/London:20270210T213000
 SUMMARY:⚽ 🐦‍⬛ Newcastle United vs Chelsea 🔵
 LOCATION:St James' Park\nBarrack Rd\, Newcastle upon Tyne NE1 4ST\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Barrack Rd, Newcastle upon
   Tyne NE1 4ST, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="St James' Park"
  :geo:54.9756,-1.6217
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ St James' Park\, Newcas
- tle upon Tyne\n🐦‍⬛ Newcastle United (home) · 🔵 Chelsea (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ S
+ t James' Park\, Newcastle upon Tyne\n🐦‍⬛ Newcastle United (home) ·
+  🔵 Chelsea (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2135,18 +2149,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6adc3f01-9508-4e2e-9cf4-5dbc000371f1@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270210T200000
-DTEND;TZID=Europe/London:20270210T220000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270210T201500
+DTEND;TZID=Europe/London:20270210T221500
 SUMMARY:⚽ 🐓 Tottenham Hotspur vs Manchester City 🩵
 LOCATION:Tottenham Hotspur Stadium\n782 High Rd\, London N17 0BX\, United K
  ingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="782 High Rd, London N17 0B
  X, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Tottenham Hotspur Stadium":
  geo:51.6043,-0.0664
-DESCRIPTION:🏆 Premier League · Matchweek 25\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Tottenham Hotspur Stadi
- um\, London\n🐓 Tottenham Hotspur (home) · 🩵 Manchester City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 25\n📺 TNT Sports\n🏟️ T
+ ottenham Hotspur Stadium\, London\n🐓 Tottenham Hotspur (home) · 🩵 M
+ anchester City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2157,7 +2172,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88955f78-3e59-47ff-935e-07f31fa078ad@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270220T150000
 DTEND;TZID=Europe/London:20270220T170000
 SUMMARY:⚽ 🍒 Bournemouth vs Crystal Palace 🦅
@@ -2166,9 +2182,9 @@ LOCATION:Vitality Stadium\nKings Park Dr\, Bournemouth BH7 7AF\, United Kin
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kings Park Dr, Bournemouth
   BH7 7AF, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Vitality Stadium":ge
  o:50.7352,-1.8384
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Vitality Stadium\, Bour
- nemouth\n🍒 Bournemouth (home) · 🦅 Crystal Palace (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Vitality Stadium\, Bournemouth\n🍒 Bournemouth (hom
+ e) · 🦅 Crystal Palace (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2179,17 +2195,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a1faef23-650d-405d-abde-69fa71af2691@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270220T150000
-DTEND;TZID=Europe/London:20270220T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270220T123000
+DTEND;TZID=Europe/London:20270220T143000
 SUMMARY:⚽ 🔫 Arsenal vs Fulham 🏡
 LOCATION:Emirates Stadium\nHornsey Rd\, London N7 7AJ\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Hornsey Rd, London N7 7AJ,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Emirates Stadium":geo:51.5549
  ,-0.1084
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Emirates Stadium\, Lond
- on\n🔫 Arsenal (home) · 🏡 Fulham (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 TNT Sports\nℹ️ Mo
+ ves to 20:00 the same day if Arsenal play away in the Champions League pla
+ y-off that Wednesday\n🏟️ Emirates Stadium\, London\n🔫 Arsenal (hom
+ e) · 🏡 Fulham (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2200,7 +2218,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:362c59d1-c22f-4d2f-99a4-457ba87a96cf@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270220T150000
 DTEND;TZID=Europe/London:20270220T170000
 SUMMARY:⚽ 🐝 Brentford vs Coventry City 🐘
@@ -2209,9 +2228,9 @@ LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
   0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
  :geo:51.4882,-0.2886
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
- \, Brentford\n🐝 Brentford (home) · 🐘 Coventry City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Brentford (
+ home) · 🐘 Coventry City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2222,17 +2241,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c63d3412-58f7-4835-97d6-9e079fbcbd65@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270220T150000
-DTEND;TZID=Europe/London:20270220T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270222T200000
+DTEND;TZID=Europe/London:20270222T220000
 SUMMARY:⚽ 🕊️ Brighton vs Tottenham Hotspur 🐓
 LOCATION:Amex Stadium\nVillage Way\, Brighton BN1 9BL\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Village Way, Brighton BN1 
  9BL, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Amex Stadium":geo:50.8616
  ,-0.0837
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Amex Stadium\, Brighton
- \n🕊️ Brighton (home) · 🐓 Tottenham Hotspur (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Sky Sports\n🏟️ A
+ mex Stadium\, Brighton\n🕊️ Brighton (home) · 🐓 Tottenham Hotspur 
+ (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2243,7 +2263,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f151bbca-a630-49e9-b9c4-a90ead5c8f87@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270220T150000
 DTEND;TZID=Europe/London:20270220T170000
 SUMMARY:⚽ 🔵 Chelsea vs Ipswich Town 🚜
@@ -2251,9 +2272,9 @@ LOCATION:Stamford Bridge\nFulham Rd\, London SW6 1HS\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Fulham Rd, London SW6 1HS,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Stamford Bridge":geo:51.4817,
  -0.191
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Stamford Bridge\, Londo
- n\n🔵 Chelsea (home) · 🚜 Ipswich Town (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Stamford Bridge\, London\n🔵 Chelsea (home) · 🚜
+  Ipswich Town (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2264,7 +2285,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f41714ee-e75a-43d4-96d8-5667e2b1a16e@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270220T150000
 DTEND;TZID=Europe/London:20270220T170000
 SUMMARY:⚽ 🦚 Leeds United vs Aston Villa 🦁
@@ -2272,9 +2294,9 @@ LOCATION:Elland Road\nElland Rd\, Leeds LS11 0ES\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Elland Rd, Leeds LS11 0ES,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Elland Road":geo:53.7778,-1.5
  722
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Elland Road\, Leeds\n
- 🦚 Leeds United (home) · 🦁 Aston Villa (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Elland Road\, Leeds\n🦚 Leeds United (home) · 🦁
+  Aston Villa (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2285,17 +2307,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc11fb7a-bf5b-440c-b92d-d497419f0188@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270220T150000
-DTEND;TZID=Europe/London:20270220T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270221T140000
+DTEND;TZID=Europe/London:20270221T160000
 SUMMARY:⚽ 🔴 Liverpool vs Hull City 🐯
 LOCATION:Anfield\nAnfield Rd\, Liverpool L4 0TH\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Anfield Rd, Liverpool L4 0
  TH, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Anfield":geo:53.4308,-2.96
  08
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Anfield\, Liverpool\n
- 🔴 Liverpool (home) · 🐯 Hull City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Sky Sports\n🏟️ A
+ nfield\, Liverpool\n🔴 Liverpool (home) · 🐯 Hull City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2306,18 +2328,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2eed5716-0ed4-4987-a2d8-88e03f564baf@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270220T150000
-DTEND;TZID=Europe/London:20270220T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270220T173000
+DTEND;TZID=Europe/London:20270220T193000
 SUMMARY:⚽ 🩵 Manchester City vs Newcastle United 🐦‍⬛
 LOCATION:Etihad Stadium\nAshton New Rd\, Manchester M11 3FF\, United Kingdo
  m
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Ashton New Rd, Manchester 
  M11 3FF, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Etihad Stadium":geo:5
  3.4831,-2.2004
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Etihad Stadium\, Manche
- ster\n🩵 Manchester City (home) · 🐦‍⬛ Newcastle United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Sky Sports\n🏟️ E
+ tihad Stadium\, Manchester\n🩵 Manchester City (home) · 🐦‍⬛ Newc
+ astle United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2328,17 +2351,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:20ed1ae4-92a9-4678-a6d2-b856c6f90c48@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270220T150000
-DTEND;TZID=Europe/London:20270220T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270221T163000
+DTEND;TZID=Europe/London:20270221T183000
 SUMMARY:⚽ 🌳 Nottingham Forest vs Manchester United 😈
 LOCATION:City Ground\nPavilion Rd\, Nottingham NG2 5FJ\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Pavilion Rd, Nottingham NG
  2 5FJ, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="City Ground":geo:52.94,
  -1.1328
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ City Ground\, Nottingha
- m\n🌳 Nottingham Forest (home) · 😈 Manchester United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Sky Sports\n🏟️ C
+ ity Ground\, Nottingham\n🌳 Nottingham Forest (home) · 😈 Manchester 
+ United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2349,7 +2373,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3093e3cc-76f5-46a6-90bd-57da5f9423d4@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270220T150000
 DTEND;TZID=Europe/London:20270220T170000
 SUMMARY:⚽ 🐈‍⬛ Sunderland vs Everton 🍬
@@ -2358,9 +2383,9 @@ LOCATION:Stadium of Light\nVaux Brewery Way\, Sunderland SR5 1SU\, United K
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vaux Brewery Way, Sunderla
  nd SR5 1SU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Stadium of Light":
  geo:54.9146,-1.3884
-DESCRIPTION:🏆 Premier League · Matchweek 26\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Stadium of Light\, Sund
- erland\n🐈‍⬛ Sunderland (home) · 🍬 Everton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Stadium of Light\, Sunderland\n🐈‍⬛ Sunderland 
+ (home) · 🍬 Everton (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2371,17 +2396,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c325226-9a95-45ba-9abe-ec81091d4458@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270227T150000
-DTEND;TZID=Europe/London:20270227T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270228T140000
+DTEND;TZID=Europe/London:20270228T160000
 SUMMARY:⚽ 🦁 Aston Villa vs Chelsea 🔵
 LOCATION:Villa Park\nTrinity Rd\, Birmingham B6 6HE\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Trinity Rd, Birmingham B6 
  6HE, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Villa Park":geo:52.5092,-
  1.8848
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Villa Park\, Birmingham
- \n🦁 Aston Villa (home) · 🔵 Chelsea (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Sky Sports\n🏟️ V
+ illa Park\, Birmingham\n🦁 Aston Villa (home) · 🔵 Chelsea (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2392,7 +2417,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c28c564-5735-4f56-be85-daecb69a7d79@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270227T150000
 DTEND;TZID=Europe/London:20270227T170000
 SUMMARY:⚽ 🐘 Coventry City vs Bournemouth 🍒
@@ -2401,9 +2427,9 @@ LOCATION:Coventry Building Society Arena\nJudds Ln\, Coventry CV6 6GE\, Uni
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Judds Ln, Coventry CV6 6GE
  , United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Coventry Building Society Ar
  ena":geo:52.4481,-1.4956
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Coventry Building Socie
- ty Arena\, Coventry\n🐘 Coventry City (home) · 🍒 Bournemouth (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Coventry Building Society Arena\, Coventry\n🐘 Cove
+ ntry City (home) · 🍒 Bournemouth (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2414,7 +2440,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:212f0b0b-2f0b-4751-88dc-daf5108e318e@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270227T150000
 DTEND;TZID=Europe/London:20270227T170000
 SUMMARY:⚽ 🦅 Crystal Palace vs Sunderland 🐈‍⬛
@@ -2422,9 +2449,9 @@ LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
   6PU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Selhurst Park":geo:51.39
  83,-0.0855
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Selhurst Park\, London\
- n🦅 Crystal Palace (home) · 🐈‍⬛ Sunderland (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Selhurst Park\, London\n🦅 Crystal Palace (home) ·
+  🐈‍⬛ Sunderland (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2435,7 +2462,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ce076d20-3884-41ab-a74c-7f925ac4b835@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270227T150000
 DTEND;TZID=Europe/London:20270227T170000
 SUMMARY:⚽ 🍬 Everton vs Nottingham Forest 🌳
@@ -2444,9 +2472,9 @@ LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
  ool L5 9SR, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Hill Dickinson Sta
  dium":geo:53.425,-3.003
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Hill Dickinson Stadium\
- , Liverpool\n🍬 Everton (home) · 🌳 Nottingham Forest (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Hill Dickinson Stadium\, Liverpool\n🍬 Everton (hom
+ e) · 🌳 Nottingham Forest (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2457,17 +2485,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c8571701-a79a-4c72-bd87-c2f4d0675157@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270227T150000
-DTEND;TZID=Europe/London:20270227T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270226T200000
+DTEND;TZID=Europe/London:20270226T220000
 SUMMARY:⚽ 🏡 Fulham vs Leeds United 🦚
 LOCATION:Craven Cottage\nStevenage Rd\, London SW6 6HH\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Stevenage Rd, London SW6 6
  HH, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Craven Cottage":geo:51.474
  9,-0.2217
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Craven Cottage\, London
- \n🏡 Fulham (home) · 🦚 Leeds United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Sky Sports\n🏟️ C
+ raven Cottage\, London\n🏡 Fulham (home) · 🦚 Leeds United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2478,17 +2506,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:119a021c-9927-48c8-ad9c-bdd73656110c@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270227T150000
-DTEND;TZID=Europe/London:20270227T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270227T123000
+DTEND;TZID=Europe/London:20270227T143000
 SUMMARY:⚽ 🐯 Hull City vs Manchester City 🩵
 LOCATION:MKM Stadium\nWalton St\, Hull HU3 6HU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Walton St, Hull HU3 6HU, U
  nited Kingdom";X-APPLE-RADIUS=150;X-TITLE="MKM Stadium":geo:53.7465,-0.367
  8
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ MKM Stadium\, Hull\n
- 🐯 Hull City (home) · 🩵 Manchester City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 TNT Sports\nℹ️ Mo
+ ves to 20:00 the same day if Man City play away in the Champions League pl
+ ay-off that Wednesday\n🏟️ MKM Stadium\, Hull\n🐯 Hull City (home) 
+ · 🩵 Manchester City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2499,7 +2529,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:080c3cdc-9b63-4a62-9c77-1a77a50927fe@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270227T150000
 DTEND;TZID=Europe/London:20270227T170000
 SUMMARY:⚽ 🚜 Ipswich Town vs Brighton 🕊️
@@ -2507,9 +2538,9 @@ LOCATION:Portman Road\nPortman Rd\, Ipswich IP1 2DA\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Portman Rd, Ipswich IP1 2D
  A, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Portman Road":geo:52.055,1.
  1449
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Portman Road\, Ipswich\
- n🚜 Ipswich Town (home) · 🕊️ Brighton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ Portman Road\, Ipswich\n🚜 Ipswich Town (home) · 
+ 🕊️ Brighton (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2520,18 +2551,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2dd6c196-152a-4974-93a3-d9de0cff13be@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270227T150000
-DTEND;TZID=Europe/London:20270227T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270228T163000
+DTEND;TZID=Europe/London:20270228T183000
 SUMMARY:⚽ 😈 Manchester United vs Arsenal 🔫
 LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
  gdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
  ster M16 0RA, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Old Trafford":ge
  o:53.4631,-2.2913
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Old Trafford\, Manchest
- er\n😈 Manchester United (home) · 🔫 Arsenal (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Sky Sports\n🏟️ O
+ ld Trafford\, Manchester\n😈 Manchester United (home) · 🔫 Arsenal (a
+ way)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2542,7 +2574,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:15f0a3ff-8347-4730-a6c5-70f436e12ab7@claude-sports
-DTSTAMP:20261215T051354Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=Europe/London:20270227T150000
 DTEND;TZID=Europe/London:20270227T170000
 SUMMARY:⚽ 🐦‍⬛ Newcastle United vs Brentford 🐝
@@ -2551,9 +2584,9 @@ LOCATION:St James' Park\nBarrack Rd\, Newcastle upon Tyne NE1 4ST\, United
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Barrack Rd, Newcastle upon
   Tyne NE1 4ST, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="St James' Park"
  :geo:54.9756,-1.6217
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ St James' Park\, Newcas
- tle upon Tyne\n🐦‍⬛ Newcastle United (home) · 🐝 Brentford (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Not live on UK TV (3p
+ m blackout)\n🏟️ St James' Park\, Newcastle upon Tyne\n🐦‍⬛ Newc
+ astle United (home) · 🐝 Brentford (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2564,18 +2597,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6a5f2781-3ffc-483f-9dc0-ee5941640c79@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270227T150000
-DTEND;TZID=Europe/London:20270227T170000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=Europe/London:20270227T173000
+DTEND;TZID=Europe/London:20270227T193000
 SUMMARY:⚽ 🐓 Tottenham Hotspur vs Liverpool 🔴
 LOCATION:Tottenham Hotspur Stadium\n782 High Rd\, London N17 0BX\, United K
  ingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="782 High Rd, London N17 0B
  X, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Tottenham Hotspur Stadium":
  geo:51.6043,-0.0664
-DESCRIPTION:🏆 Premier League · Matchweek 27\n⏰ Kick-off time TBC (TV 
- picks not yet announced)\n📺 UK TV: TBC\n🏟️ Tottenham Hotspur Stadi
- um\, London\n🐓 Tottenham Hotspur (home) · 🔴 Liverpool (away)
+DESCRIPTION:🏆 Premier League · Matchweek 27\n📺 Sky Sports\n🏟️ T
+ ottenham Hotspur Stadium\, London\n🐓 Tottenham Hotspur (home) · 🔴 L
+ iverpool (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

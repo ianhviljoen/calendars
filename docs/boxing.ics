@@ -9,7 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:ff6c2050-216a-412a-b3d9-5945e1d867d1@claude-sports
-DTSTAMP:20261215T060642Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:🥊 🏆 🇬🇧 Daniel Dubois vs Joseph Parker 🇳🇿
@@ -18,27 +19,30 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Etihad Campus, Manchester
  M11 3DU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Co-op Live":geo:53.48
  4,-2.197
 DESCRIPTION:🏆 WBO World Heavyweight Title · 12 rounds\n🗓️ Sat 30 J
- an 2027\n⏰ Ring walks usually ~10–11pm UK – time TBC\n🕰️ Origin
- ally set for Feb 2025 – called off when Dubois fell ill\n📺 UK: DAZN\n
- 🏟️ Co-op Live\, Manchester
+ an 2027\n⏰ Card listed from 19:00 UK · ring walks usually ~10–11pm\, 
+ time TBC\n🕰️ Originally set for Feb 2025 – called off when Dubois f
+ ell ill\n📺 UK: DAZN\n🃏 Undercard: Lewis Edmondson vs Bradley Rea · 
+ Louie O'Doherty vs Michael Gomez Jr · Harry Powell vs Jake Goodwin\n🏟
+ ️ Co-op Live\, Manchester
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac387676-e087-4eb9-9dea-acaa646a6fe6@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:3
+DTSTAMP:20261224T043945Z
+SEQUENCE:4
 DTSTART:20261224T190000Z
 DTEND:20261224T230000Z
 SUMMARY:🥊 🇺🇸 Jake Paul vs Cédric Doumbé 🇫🇷
 LOCATION:Coca-Cola Arena\nCity Walk\, Dubai\, United Arab Emirates
 DESCRIPTION:🥊 Celebrity mega-fight · 8 rounds · cruiserweight\n🇬
  🇧 UK: Thu 24 Dec (Christmas Eve) · main card from 19:00 (11pm Dubai) 
- · Paul ring walk time TBC\n📺 UK: DAZN PPV & Prime Video PPV\n🔙 Paul
- 's first fight since his KO loss to Anthony Joshua\n🃏 Undercard: Alista
- ir Overeem vs Errol Zimmerman (heavyweight\, replaces Jimi Manuwa – not 
- medically cleared) · Jahmal Harvey vs Craig Morgan (lightweight)\n🏟️
-  Coca-Cola Arena\, Dubai
+ · Paul ring walk ~22:00 (estimate)\n📺 UK: DAZN PPV & Prime Video PPV 
+ · free prelims on YouTube from 12:30\n🔙 Paul's first fight since his K
+ O loss to Anthony Joshua\n⚖️ Weigh-in: Paul 200 lb · Doumbé 197.6 lb
+ \n🃏 Undercard: Alistair Overeem vs Errol Zimmerman (heavyweight\, repla
+ ces Jimi Manuwa – not medically cleared) · Jahmal Harvey vs Craig Morga
+ n (lightweight)\n🏟️ Coca-Cola Arena\, Dubai
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -49,19 +53,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6bebc19-e503-4498-82b8-482e85e5c978@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART:20270309T073500Z
+DTEND:20270309T123500Z
 SUMMARY:🥊 🏆 🇯🇵 Naoya Inoue vs Bruce Carrington 🇺🇸
 LOCATION:Tokyo Dome\n1-3-61 Koraku\, Bunkyo City\, Tokyo 112-0004\, Japan
 DESCRIPTION:🏆 WBC World Featherweight Title · Carrington (18-0) defends
   · Inoue (33-0) goes for a 5th weight-division world title\n🗓️ Tue 9
-  Mar 2027 (Japan)\n⏰ Start time TBC (Netflix will announce it\; one repo
- rt says the show starts 4:35pm Tokyo = 07:35 UK\, main event later)\n🥈 
- Co-feature: Takuma Inoue vs Andrew Cain (WBC bantamweight title)\n📺 Net
- flix (worldwide\, incl. UK) at no extra cost\n🏟️ Tokyo Dome\, Tokyo
+  Mar 2027 (Japan)\n🇬🇧 UK: Tue 9 Mar\, show starts 07:35 (4:35pm Toky
+ o\, doors 3:05pm) · main event later\, time TBC\n🥈 Co-feature: Takuma 
+ Inoue vs opponent TBA (Andrew Cain reported)\n📺 Netflix (worldwide\, in
+ cl. UK) at no extra cost\n🏟️ Tokyo Dome\, Tokyo\n🔗 the-next-level-
+ 2027.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
 END:VEVENT
 END:VCALENDAR

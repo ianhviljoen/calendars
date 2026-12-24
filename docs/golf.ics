@@ -1010,8 +1010,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4839af14-d0fa-4d68-93cc-0d04edfd9eb0@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T150000
 SUMMARY:⛳ 🖥️ TGL: 🍀 Boston Common Golf vs Motor City GC 🚗
@@ -1022,8 +1022,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach
  :geo:26.841,-80.106
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 1 of 14 (regular season)
  \n🇬🇧 UK start: Sun 27 Dec\, 18:00\n📺 US TV: ESPN\n📺 UK: Sky Sp
- orts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🍀 Boston Common G
- olf vs 🚗 Motor City GC
+ orts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🍀 Boston Common: 
+ Rory McIlroy · Keegan Bradley · Michael Thorbjornsen\n🚗 Motor City: B
+ rooks Koepka · Si Woo Kim · Jackson Koivun
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1034,8 +1035,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c0b28185-1918-4cb2-b9e4-923273c2e571@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T170000
 SUMMARY:⛳ 🖥️ TGL: 🪐 Jupiter Links GC vs Los Angeles GC 🌴
@@ -1046,8 +1047,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach
  :geo:26.841,-80.106
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 2 of 14 (regular season)
  \n🇬🇧 UK start: Sun 27 Dec\, 20:00\n📺 US TV: ABC\n📺 UK: Sky Spo
- rts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🪐 Jupiter Links GC
-  vs 🌴 Los Angeles GC
+ rts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🪐 Jupiter Links: T
+ iger Woods · Max Homa · Tom Kim\n🌴 Los Angeles: Justin Rose · Sahith
+  Theegala · Ben James
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

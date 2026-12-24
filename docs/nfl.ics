@@ -404,7 +404,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:48422524-1f38-481c-b640-11e1820dcc51@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261224T201500
 DTEND;TZID=America/New_York:20261224T234500
 SUMMARY:🏈 🤠 Texans @ Eagles 🦅
@@ -414,9 +415,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Lincoln Financial Field
  Way, Philadelphia, PA 19148, United States";X-APPLE-RADIUS=300;X-TITLE="Li
  ncoln Financial Field":geo:39.9008,-75.1675
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Fri 25 Dec\, 01:15\n
- 📺 US TV: Prime Video\n🇬🇧 UK: every game on DAZN NFL Game Pass\n
- 🏟️ Lincoln Financial Field\, Philadelphia\, PA\n🤠 Houston Texans (
- away) @ 🦅 Philadelphia Eagles (home)
+ 📺 US TV: Prime Video\n📺 UK live: Sky Sports NFL & Main Event · ever
+ y game on DAZN NFL Game Pass\n🏟️ Lincoln Financial Field\, Philadelph
+ ia\, PA\n🤠 Houston Texans (away) @ 🦅 Philadelphia Eagles (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -427,7 +428,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3846bcff-b9ae-421a-a2c0-6cac97dd00ac@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261225T130000
 DTEND;TZID=America/New_York:20261225T163000
 SUMMARY:🏈 🧀 Packers @ Bears 🐻
@@ -437,8 +439,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1410 Special Olympics Dr,
  Chicago, IL 60605, United States";X-APPLE-RADIUS=300;X-TITLE="Soldier Fiel
  d":geo:41.8623,-87.6167
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Fri 25 Dec\, 18:00\n
- 📺 US TV: Netflix\n🇬🇧 UK: Netflix\n🏟️ Soldier Field\, Chicago
- \, IL\n🧀 Green Bay Packers (away) @ 🐻 Chicago Bears (home)
+ 📺 US TV: Netflix\n🇬🇧 UK: Netflix · DAZN NFL Game Pass\n🏟️ S
+ oldier Field\, Chicago\, IL\n🧀 Green Bay Packers (away) @ 🐻 Chicago 
+ Bears (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -449,7 +452,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0040b25d-9f8b-4b87-a7d4-01897bb10fc2@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261225T163000
 DTEND;TZID=America/New_York:20261225T200000
 SUMMARY:🏈 🦬 Bills @ Broncos 🐴
@@ -459,8 +463,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1701 Bryant St, Denver, CO
   80204, United States";X-APPLE-RADIUS=300;X-TITLE="Empower Field at Mile H
  igh":geo:39.7439,-105.0201
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Fri 25 Dec\, 21:30\n
- 📺 US TV: Netflix\n🇬🇧 UK: Netflix\n🏟️ Empower Field at Mile H
- igh\, Denver\, CO\n🦬 Buffalo Bills (away) @ 🐴 Denver Broncos (home)
+ 📺 US TV: Netflix\n🇬🇧 UK: Netflix · DAZN NFL Game Pass\n🏟️ E
+ mpower Field at Mile High\, Denver\, CO\n🦬 Buffalo Bills (away) @ 🐴 
+ Denver Broncos (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -471,7 +476,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0174417a-2e68-4713-a2bf-e414e968d43f@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261225T201500
 DTEND;TZID=America/New_York:20261225T234500
 SUMMARY:🏈 🐏 Rams @ Seahawks 🌊
@@ -481,9 +487,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="800 Occidental Ave S, Seat
  tle, WA 98134, United States";X-APPLE-RADIUS=300;X-TITLE="Lumen Field":geo
  :47.5952,-122.3316
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sat 26 Dec\, 01:15\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Lu
- men Field\, Seattle\, WA\n🐏 Los Angeles Rams (away) @ 🌊 Seattle Seah
- awks (home)
+ 📺 US TV: FOX\n📺 UK live: Sky Sports NFL & Main Event · every game o
+ n DAZN NFL Game Pass\n🏟️ Lumen Field\, Seattle\, WA\n🐏 Los Angeles
+  Rams (away) @ 🌊 Seattle Seahawks (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -494,7 +500,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a673d347-5439-4f7d-80e6-63b00600aa75@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T200000
 SUMMARY:🏈 🐅 Bengals @ Colts 🐎
@@ -504,9 +511,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="500 S Capitol Ave, Indiana
  polis, IN 46225, United States";X-APPLE-RADIUS=300;X-TITLE="Lucas Oil Stad
  ium":geo:39.7601,-86.1639
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sat 26 Dec\, 21:30\n
- 📺 US TV: NFL Network\n🇬🇧 UK: every game on DAZN NFL Game Pass\n
- 🏟️ Lucas Oil Stadium\, Indianapolis\, IN\n🐅 Cincinnati Bengals (aw
- ay) @ 🐎 Indianapolis Colts (home)
+ 📺 US TV: NFL Network\n📺 UK live: Sky Sports NFL & Main Event (part) 
+ · every game on DAZN NFL Game Pass\n🏟️ Lucas Oil Stadium\, Indianapo
+ lis\, IN\n🐅 Cincinnati Bengals (away) @ 🐎 Indianapolis Colts (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -563,7 +570,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:733420df-d81d-4dba-b31d-b244a1508b44@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T163000
 SUMMARY:🏈 🐆 Panthers @ Steelers 🏗️
@@ -573,9 +581,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Art Rooney Ave, Pittsb
  urgh, PA 15212, United States";X-APPLE-RADIUS=300;X-TITLE="Acrisure Stadiu
  m":geo:40.4468,-80.0158
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sun 27 Dec\, 18:00\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Ac
- risure Stadium\, Pittsburgh\, PA\n🐆 Carolina Panthers (away) @ 🏗️ 
- Pittsburgh Steelers (home)
+ 📺 US TV: FOX\n📺 UK live: Sky Sports NFL · every game on DAZN NFL Ga
+ me Pass\n🏟️ Acrisure Stadium\, Pittsburgh\, PA\n🐆 Carolina Panther
+ s (away) @ 🏗️ Pittsburgh Steelers (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -586,7 +594,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8d6f24-cf8a-461c-8fd0-f2e5fda5ea34@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T163000
 SUMMARY:🏈 🐶 Browns @ Ravens 🐦‍⬛
@@ -596,9 +605,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1101 Russell St, Baltimore
  , MD 21230, United States";X-APPLE-RADIUS=300;X-TITLE="M&T Bank Stadium":g
  eo:39.278,-76.6227
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sun 27 Dec\, 18:00\n
- 📺 US TV: CBS\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ M&
- T Bank Stadium\, Baltimore\, MD\n🐶 Cleveland Browns (away) @ 🐦‍⬛
-  Baltimore Ravens (home)
+ 📺 US TV: CBS\n📺 UK live: 5 Action (Channel 5) · every game on DAZN 
+ NFL Game Pass\n🏟️ M&T Bank Stadium\, Baltimore\, MD\n🐶 Cleveland B
+ rowns (away) @ 🐦‍⬛ Baltimore Ravens (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -655,7 +664,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe1febae-09a4-4ff3-9746-d0ee530dbbfd@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T163000
 SUMMARY:🏈 🇺🇸 Patriots @ Jets ✈️
@@ -665,9 +675,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 MetLife Stadium Dr, East
   Rutherford, NJ 07073, United States";X-APPLE-RADIUS=300;X-TITLE="MetLife 
  Stadium":geo:40.8135,-74.0745
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sun 27 Dec\, 18:00\n
- 📺 US TV: CBS\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Me
- tLife Stadium\, East Rutherford\, NJ\n🇺🇸 New England Patriots (away)
-  @ ✈️ New York Jets (home)
+ 📺 US TV: CBS\n📺 UK live: Sky Sports+ · every game on DAZN NFL Game 
+ Pass\n🏟️ MetLife Stadium\, East Rutherford\, NJ\n🇺🇸 New England
+  Patriots (away) @ ✈️ New York Jets (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -678,7 +688,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5c3f69cd-b3be-4222-b3ac-e125227f5f65@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261227T160500
 DTEND;TZID=America/New_York:20261227T193500
 SUMMARY:🏈 🔱 Titans @ Raiders ☠️
@@ -688,9 +699,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3333 Al Davis Way, Las Veg
  as, NV 89118, United States";X-APPLE-RADIUS=300;X-TITLE="Allegiant Stadium
  ":geo:36.0909,-115.1833
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sun 27 Dec\, 21:05\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Al
- legiant Stadium\, Las Vegas\, NV\n🔱 Tennessee Titans (away) @ ☠️ La
- s Vegas Raiders (home)
+ 📺 US TV: FOX\n📺 UK live: Sky Sports+ · every game on DAZN NFL Game 
+ Pass\n🏟️ Allegiant Stadium\, Las Vegas\, NV\n🔱 Tennessee Titans (a
+ way) @ ☠️ Las Vegas Raiders (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -701,7 +712,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70c03516-1543-41fa-a6e8-9e90d576874a@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261227T162500
 DTEND;TZID=America/New_York:20261227T195500
 SUMMARY:🏈 ⛏️ 49ers @ Chiefs 🏹
@@ -711,9 +723,10 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Arrowhead Dr, Kansas Cit
  y, MO 64129, United States";X-APPLE-RADIUS=300;X-TITLE="GEHA Field at Arro
  whead Stadium":geo:39.0489,-94.4839
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sun 27 Dec\, 21:25\n
- 📺 US TV: CBS\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ GE
- HA Field at Arrowhead Stadium\, Kansas City\, MO\n⛏️ San Francisco 49e
- rs (away) @ 🏹 Kansas City Chiefs (home)
+ 📺 US TV: CBS\n📺 UK live: Sky Sports NFL (NFL.com lists Sky Sports+) 
+ · every game on DAZN NFL Game Pass\n🏟️ GEHA Field at Arrowhead Stadi
+ um\, Kansas City\, MO\n⛏️ San Francisco 49ers (away) @ 🏹 Kansas Cit
+ y Chiefs (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -724,7 +737,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5ff694f-e4c1-47a0-a027-9bc335f43de6@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261227T202000
 DTEND;TZID=America/New_York:20261227T235000
 SUMMARY:🏈 🐾 Jaguars @ Cowboys ⭐
@@ -733,9 +747,10 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 AT&T Way, Arlington, TX
  76011, United States";X-APPLE-RADIUS=300;X-TITLE="AT&T Stadium":geo:32.747
  3,-97.0945
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Mon 28 Dec\, 01:20\n
- 📺 US TV: NBC · Sunday Night Football\n🇬🇧 UK: every game on DAZN 
- NFL Game Pass\n🏟️ AT&T Stadium\, Arlington\, TX\n🐾 Jacksonville Ja
- guars (away) @ ⭐ Dallas Cowboys (home)
+ 📺 US TV: NBC · Sunday Night Football\n📺 UK live: Sky Sports NFL & M
+ ain Event · Channel 5 · every game on DAZN NFL Game Pass\n🏟️ AT&T S
+ tadium\, Arlington\, TX\n🐾 Jacksonville Jaguars (away) @ ⭐ Dallas Cow
+ boys (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -746,8 +761,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33c8e975-fa0e-452b-ab0f-7c389a01ff4c@claude-sports
-DTSTAMP:20261218T050000Z
-SEQUENCE:1
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261228T201500
 DTEND;TZID=America/New_York:20261228T234500
 SUMMARY:🏈 🗽 Giants @ Lions 🦁
@@ -756,9 +771,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2000 Brush St, Detroit, MI
   48226, United States";X-APPLE-RADIUS=300;X-TITLE="Ford Field":geo:42.34,-
  83.0456
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Tue 29 Dec\, 01:15\n
- 📺 US TV: ESPN & ABC · Monday Night Football\n🇬🇧 UK: every game o
- n DAZN NFL Game Pass\n🏟️ Ford Field\, Detroit\, MI\n🗽 New York Gia
- nts (away) @ 🦁 Detroit Lions (home)
+ 📺 US TV: ESPN & ABC · Monday Night Football\n📺 UK live: Sky Sports 
+ NFL & Main Event · every game on DAZN NFL Game Pass\n🏟️ Ford Field\,
+  Detroit\, MI\n🗽 New York Giants (away) @ 🦁 Detroit Lions (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -815,7 +830,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11da2ea6-df9e-4392-99ee-653f7e175998@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T163000
 SUMMARY:🏈 🌊 Seahawks @ Panthers 🐆
@@ -825,7 +841,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="800 S Mint St, Charlotte,
  NC 28202, United States";X-APPLE-RADIUS=300;X-TITLE="Bank of America Stadi
  um":geo:35.2258,-80.8528
 DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 18:00\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Ba
+ 📺 US TV: CBS\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Ba
  nk of America Stadium\, Charlotte\, NC\n🌊 Seattle Seahawks (away) @ 
  🐆 Carolina Panthers (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -998,19 +1014,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2710a37-ec8a-46eb-b356-25c7aa9741bb@claude-sports
-DTSTAMP:20261215T052031Z
-DTSTART;TZID=America/New_York:20270103T202000
-DTEND;TZID=America/New_York:20270103T235000
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART;TZID=America/New_York:20270103T162500
+DTEND;TZID=America/New_York:20270103T195500
 SUMMARY:🏈 🦅 Eagles @ 49ers ⛏️
 LOCATION:Levi's Stadium\n4900 Marie P DeBartolo Way\, Santa Clara\, CA 9505
  4\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4900 Marie P DeBartolo Way
  , Santa Clara, CA 95054, United States";X-APPLE-RADIUS=300;X-TITLE="Levi's
   Stadium":geo:37.403,-121.97
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Mon 04 Jan\, 01:20\n
- 📺 US TV: NBC · Sunday Night Football\n🇬🇧 UK: every game on DAZN 
- NFL Game Pass\n🏟️ Levi's Stadium\, Santa Clara\, CA\n🦅 Philadelphi
- a Eagles (away) @ ⛏️ San Francisco 49ers (home)
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\n
+ 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Le
+ vi's Stadium\, Santa Clara\, CA\n🦅 Philadelphia Eagles (away) @ ⛏️ 
+ San Francisco 49ers (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1044,23 +1061,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fa2833-9de2-40bf-9b19-1930414b34b7@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20270103T130000
-DTEND;TZID=America/New_York:20270103T163000
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20270102T163000
+DTEND;TZID=America/New_York:20270102T200000
 SUMMARY:🏈 🎖️ Commanders @ Jaguars 🐾
 LOCATION:EverBank Stadium\n1 EverBank Stadium Dr\, Jacksonville\, FL 32202\
  , United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 EverBank Stadium Dr, Jac
  ksonville, FL 32202, United States";X-APPLE-RADIUS=300;X-TITLE="EverBank S
  tadium":geo:30.3239,-81.6373
-DESCRIPTION:🏆 NFL · Week 17\n⏰ Day\, kick-off time and TV TBC: NFL se
- ts them around 21-22 Dec\nℹ️ Two of these four games (Commanders @ Jag
- uars\, Chiefs @ Chargers\, Broncos @ Patriots\, Rams @ Buccaneers) move to
-  Sat 2 Jan: 21:30 UK (NBC/Peacock) and 01:00 UK Sun (Peacock)\n🇬🇧 UK
- : every game on DAZN NFL Game Pass\n🏟️ EverBank Stadium\, Jacksonvill
- e\, FL\n🎖️ Washington Commanders (away) @ 🐾 Jacksonville Jaguars (
- home)
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sat 02 Jan\, 21:30\n
+ 📺 US TV: NBC\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Ev
+ erBank Stadium\, Jacksonville\, FL\n🎖️ Washington Commanders (away) @
+  🐾 Jacksonville Jaguars (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1071,22 +1085,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:974ad894-b651-4838-97bf-ed6efc404fdb@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20270103T130000
-DTEND;TZID=America/New_York:20270103T163000
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20270102T200000
+DTEND;TZID=America/New_York:20270102T233000
 SUMMARY:🏈 🏹 Chiefs @ Chargers ⚡
 LOCATION:SoFi Stadium\n1001 Stadium Dr\, Inglewood\, CA 90301\, United Stat
  es
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 Stadium Dr, Inglewood
  , CA 90301, United States";X-APPLE-RADIUS=300;X-TITLE="SoFi Stadium":geo:3
  3.9535,-118.3392
-DESCRIPTION:🏆 NFL · Week 17\n⏰ Day\, kick-off time and TV TBC: NFL se
- ts them around 21-22 Dec\nℹ️ Two of these four games (Commanders @ Jag
- uars\, Chiefs @ Chargers\, Broncos @ Patriots\, Rams @ Buccaneers) move to
-  Sat 2 Jan: 21:30 UK (NBC/Peacock) and 01:00 UK Sun (Peacock)\n🇬🇧 UK
- : every game on DAZN NFL Game Pass\n🏟️ SoFi Stadium\, Inglewood\, CA\
- n🏹 Kansas City Chiefs (away) @ ⚡ Los Angeles Chargers (home)
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 01:00\n
+ 📺 US TV: Peacock\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟
+ ️ SoFi Stadium\, Inglewood\, CA\n🏹 Kansas City Chiefs (away) @ ⚡ Lo
+ s Angeles Chargers (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1097,22 +1109,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:202bb06d-83e7-49dd-8d71-4468b96a8651@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
-DTSTART;TZID=America/New_York:20270103T130000
-DTEND;TZID=America/New_York:20270103T163000
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
+DTSTART;TZID=America/New_York:20270103T202000
+DTEND;TZID=America/New_York:20270103T235000
 SUMMARY:🏈 🐴 Broncos @ Patriots 🇺🇸
 LOCATION:Gillette Stadium\n1 Patriot Pl\, Foxborough\, MA 02035\, United St
  ates
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Patriot Pl, Foxborough, 
  MA 02035, United States";X-APPLE-RADIUS=300;X-TITLE="Gillette Stadium":geo
  :42.0909,-71.2643
-DESCRIPTION:🏆 NFL · Week 17\n⏰ Day\, kick-off time and TV TBC: NFL se
- ts them around 21-22 Dec\nℹ️ Two of these four games (Commanders @ Jag
- uars\, Chiefs @ Chargers\, Broncos @ Patriots\, Rams @ Buccaneers) move to
-  Sat 2 Jan: 21:30 UK (NBC/Peacock) and 01:00 UK Sun (Peacock)\n🇬🇧 UK
- : every game on DAZN NFL Game Pass\n🏟️ Gillette Stadium\, Foxborough\
- , MA\n🐴 Denver Broncos (away) @ 🇺🇸 New England Patriots (home)
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Mon 04 Jan\, 01:20\n
+ 📺 US TV: NBC · Sunday Night Football\n🇬🇧 UK: every game on DAZN 
+ NFL Game Pass\n🏟️ Gillette Stadium\, Foxborough\, MA\n🐴 Denver Bro
+ ncos (away) @ 🇺🇸 New England Patriots (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1123,8 +1133,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:92e6de40-b332-4b0a-8f1d-3e38efe5abb7@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T163000
 SUMMARY:🏈 🐏 Rams @ Buccaneers 🏴‍☠️
@@ -1133,13 +1143,10 @@ LOCATION:Raymond James Stadium\n4201 N Dale Mabry Hwy\, Tampa\, FL 33607\,
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4201 N Dale Mabry Hwy, Tam
  pa, FL 33607, United States";X-APPLE-RADIUS=300;X-TITLE="Raymond James Sta
  dium":geo:27.9759,-82.5033
-DESCRIPTION:🏆 NFL · Week 17\n⏰ Day\, kick-off time and TV TBC: NFL se
- ts them around 21-22 Dec\nℹ️ Two of these four games (Commanders @ Jag
- uars\, Chiefs @ Chargers\, Broncos @ Patriots\, Rams @ Buccaneers) move to
-  Sat 2 Jan: 21:30 UK (NBC/Peacock) and 01:00 UK Sun (Peacock)\n🇬🇧 UK
- : every game on DAZN NFL Game Pass\n🏟️ Raymond James Stadium\, Tampa\
- , FL\n🐏 Los Angeles Rams (away) @ 🏴‍☠️ Tampa Bay Buccaneers (h
- ome)
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 18:00\n
+ 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Ra
+ ymond James Stadium\, Tampa\, FL\n🐏 Los Angeles Rams (away) @ 🏴‍
+ ☠️ Tampa Bay Buccaneers (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

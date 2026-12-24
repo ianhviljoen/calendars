@@ -26,21 +26,21 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9e34c9f9-2728-41a0-9df7-13bb51b79b94@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:2
-DTSTART:20261227T163000Z
-DTEND:20261227T180000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: 🇩🇪 Zverev vs Fritz 🇺
- 🇸
+DTSTAMP:20261224T043945Z
+SEQUENCE:3
+DTSTART:20261227T180000Z
+DTEND:20261227T193000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: 🇩🇪 Zverev vs Ruud 🇳
+ 🇴
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 · quarter-final\
- , first match\n🇬🇧 UK start: Sun 27 Dec\, 16:30 (7:30pm Riyadh)\n🎾
-  Alexander Zverev 🇩🇪 vs Taylor Fritz 🇺🇸 · winner plays Alcara
- z\n⏭️ Next: Medvedev vs de Minaur\, not before 18:00 UK\n👑 Field: C
- arlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩
- 🇪 · Daniil Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 🇦
- 🇺\n🔄 Medvedev replaces Jannik Sinner (out after knee surgery)\n📺 
- UK: Netflix\n🏟️ ANB Arena\, Riyadh
+ , second match\n🇬🇧 UK start: Sun 27 Dec\, not before 18:00 (9pm Riya
+ dh) · after Medvedev vs Musetti\n🎾 Alexander Zverev 🇩🇪 vs Casper
+  Ruud 🇳🇴 · winner plays Djokovic\n👑 Field: Carlos Alcaraz 🇪
+ 🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Med
+ vedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n🔄 Ruud repla
+ ces Taylor Fritz (injured\, out 21 Dec)\n📺 UK: Netflix\n🏟️ ANB Are
+ na\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -51,20 +51,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94BFCF6F-8B47-4ECD-930F-812B9BA1CB8E
-DTSTAMP:20261218T202642Z
-SEQUENCE:2
+DTSTAMP:20261224T043945Z
+SEQUENCE:3
 DTSTART:20261228T163000Z
 DTEND:20261228T180000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇪🇸 Alcaraz vs Zverev/Fri
- tz
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇪🇸 Alcaraz vs Medvedev/M
+ usetti
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, f
  irst match\n🇬🇧 UK start: Mon 28 Dec\, 16:30 (7:30pm Riyadh)\n🎾 Ca
- rlos Alcaraz 🇪🇸 vs winner of Zverev/Fritz\n⏭️ Next: Djokovic sem
- i-final\, not before 18:00 UK\n👑 Field: Carlos Alcaraz 🇪🇸 · Nova
- k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Tay
- lor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n🗓️ Tue 29 Dec: rest da
- y\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
+ rlos Alcaraz 🇪🇸 vs winner of Medvedev/Musetti\n⏭️ Next: Djokovic
+  semi-final\, not before 18:00 UK\n👑 Field: Carlos Alcaraz 🇪🇸 · 
+ Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev ·
+  Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n🗓️ Tue 29 Dec: res
+ t day\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -75,8 +75,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14BC18A2-E6D6-487C-BFC1-3B90A5521401
-DTSTAMP:20261218T202642Z
-SEQUENCE:2
+DTSTAMP:20261224T043945Z
+SEQUENCE:3
 DTSTART:20261230T163000Z
 DTEND:20261230T180000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – 3rd-place match 🥉
@@ -85,8 +85,8 @@ DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\, first match
  \n🇬🇧 UK start: Wed 30 Dec\, 16:30 (7:30pm Riyadh)\n🥉 The two losi
  ng semi-finalists\n⏭️ Next: the Final\, not before 18:00 UK\n👑 Fiel
  d: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 
- 🇩🇪 · Daniil Medvedev · Taylor Fritz 🇺🇸 · Alex de Minaur 
- 🇦🇺\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
+ 🇩🇪 · Daniil Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 
+ 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -415,8 +415,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:279f35a1-198d-4bb7-83f3-4a279a5c0646@claude-sports
-DTSTAMP:20261218T192401Z
-SEQUENCE:1
+DTSTAMP:20261224T043945Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270115
 SUMMARY:🎾 ✨ 🇦🇺 Kooyong Classic · Exhibition
@@ -424,11 +424,11 @@ LOCATION:Kooyong Lawn Tennis Club\n489 Glenferrie Rd\, Kooyong VIC 3144\, A
  ustralia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · warm-up for the Australia
  n Open\n🗓️ Tue 12 Jan – Thu 14 Jan\n👥 Players: Andrey Rublev · 
- Arthur Fils · Denis Shapovalov · Flavio Cobolli · Holger Rune · Learne
- r Tien · Lorenzo Musetti · Matteo Berrettini · Nick Kyrgios\n🇬🇧 U
- K times: TBC (order of play released the day before\; Melbourne is 11 hour
- s ahead)\n📺 UK: TBC (SBS in Australia)\n🏟️ Kooyong Lawn Tennis Clu
- b\, Melbourne
+ Arthur Fils · Flavio Cobolli · Holger Rune · Learner Tien · Lorenzo Mu
+ setti · Marin Čilić · Nick Kyrgios · Rafael Jódar\n🔄 Out: Matteo 
+ Berrettini (injured) · Denis Shapovalov\n🇬🇧 UK times: TBC (order of
+  play released the day before\; Melbourne is 11 hours ahead)\n📺 UK: TBC
+  (SBS in Australia)\n🏟️ Kooyong Lawn Tennis Club\, Melbourne
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -455,19 +455,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7bd89f9e-cf41-4b62-9fcb-807c3d27f637@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:0
-DTSTART:20261227T180000Z
-DTEND:20261227T193000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: Medvedev vs de Minaur 🇦🇺
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
+DTSTART:20261227T163000Z
+DTEND:20261227T180000Z
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: Medvedev vs Musetti 🇮🇹
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 · quarter-final\
- , second match\n🇬🇧 UK start: Sun 27 Dec\, not before 18:00 (9pm Riya
- dh) · after Zverev vs Fritz\n🎾 Daniil Medvedev vs Alex de Minaur 🇦
- 🇺 · winner plays Djokovic\n👑 Field: Carlos Alcaraz 🇪🇸 · Nova
- k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Tay
- lor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Netflix\n🏟️ A
- NB Arena\, Riyadh
+ , first match\n🇬🇧 UK start: Sun 27 Dec\, 16:30 (7:30pm Riyadh)\n🎾
+  Daniil Medvedev vs Lorenzo Musetti 🇮🇹 · winner plays Alcaraz\n⏭
+ ️ Next: Zverev vs Ruud\, not before 18:00 UK\n👑 Field: Carlos Alcaraz
+  🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Danii
+ l Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n🔄 Muset
+ ti replaces Alex de Minaur (withdrew) · Medvedev replaces Jannik Sinner (
+ knee surgery)\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -478,20 +479,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b60ec6a3-1a7e-46c1-bf2c-9dc49a06787e@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:0
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART:20261228T180000Z
 DTEND:20261228T193000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇷🇸 Djokovic vs Medvedev/
- de Minaur
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇷🇸 Djokovic vs Zverev/Ru
+ ud
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, s
  econd match\n🇬🇧 UK start: Mon 28 Dec\, not before 18:00 (9pm Riyadh)
   · after the Alcaraz semi-final\n🎾 Novak Djokovic 🇷🇸 vs winner o
- f Medvedev/de Minaur\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djokovi
- c 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Taylor Fritz
-  🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Netflix\n🏟️ ANB Arena\
- , Riyadh
+ f Zverev/Ruud\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷
+ 🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casper Ruud 🇳
+ 🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Arena\, Ri
+ yadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -502,8 +503,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97d62b8e-504c-4753-9919-291a7a92b31f@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:0
+DTSTAMP:20261224T043945Z
+SEQUENCE:1
 DTSTART:20261230T180000Z
 DTEND:20261230T200000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Final 🏆
@@ -512,8 +513,8 @@ DESCRIPTION:🏆 Exhibition · 🟦 Hard court · the Final\n🇬🇧 UK st
  art: Wed 30 Dec\, not before 18:00 (9pm Riyadh) · after the 3rd-place mat
  ch\n🏆 The two semi-final winners\n💰 $6 million to the winner · 🆕
   a new champion is guaranteed\n👑 Field: Carlos Alcaraz 🇪🇸 · Nova
- k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Tay
- lor Fritz 🇺🇸 · Alex de Minaur 🇦🇺\n📺 UK: Netflix\n🏟️ A
+ k Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Cas
+ per Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ A
  NB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT

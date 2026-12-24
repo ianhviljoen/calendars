@@ -29,69 +29,40 @@ TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
-UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261221T135138Z
-SEQUENCE:3
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261223T200200Z
-DTEND:20261224T000200Z
-LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
-DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Wed 23 Dec\, 20:02\n🪟 Window: 20:02–00:02 UK\n
- 🕘 Local time: Wed 23 Dec\, 12:02 (Vandenberg SFB)\n✅ Go for launch\n
- 🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: h
- ttps://www.youtube.com/watch?v=z9uME3O2xHk\nℹ️ A batch of 27 satellite
- s for the Starlink mega-constellation - SpaceX's project for space-based I
- nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
- g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
-TRANSP:TRANSPARENT
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Launch in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@claude-sports
-DTSTAMP:20261221T135138Z
-SEQUENCE:1
+DTSTAMP:20261224T043314Z
+SEQUENCE:2
 SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
-DTSTART:20261221T210135Z
+DTSTART:20261221T211357Z
 DTEND:20261221T221500Z
 LOCATION:Orbital Launch Pad 2\nSpaceX Starbase\, TX\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 31-3 (Starship Flight 16) · Lo
- w Earth Orbit\n🇬🇧 UK launch time: Mon 21 Dec\, 21:01\n🪟 Window: 2
- 1:00–22:15 UK\n🕘 Local time: Mon 21 Dec\, 15:01 (SpaceX Starbase)\n
- ✅ Go for launch\n🔁 Booster 23 · landing: Orbital Launch Mount B\n
- 📺 Webcast: https://www.youtube.com/watch?v=xf5Wf5uXIdI\nℹ️ 16th tes
- t flight of the two-stage Starship launch vehicle and 5th flight of Starsh
- ip V3.\n🏟️ Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA\n🔗 So
- urce: The Space Devs Launch Library
+ w Earth Orbit\n🇬🇧 UK launch time: Mon 21 Dec\, 21:13 (TBC)\n🪟 Win
+ dow: 21:00–22:15 UK\n🕘 Local time: Mon 21 Dec\, 15:13 (SpaceX Starbas
+ e)\nℹ️ Status: Launch Successful\n🔁 Booster 23 · landing: Orbital 
+ Launch Mount B\n📺 Webcast: https://www.youtube.com/watch?v=sZ1Q-9AcoAs\
+ nℹ️ 16th test flight of the two-stage Starship launch vehicle and 5th 
+ flight of Starship V3.\n🏟️ Orbital Launch Pad 2\, SpaceX Starbase\, T
+ X\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Launch in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
-DTSTAMP:20261221T135138Z
-SEQUENCE:2
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261230T182100Z
-DTEND:20261230T222100Z
+UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
+DTSTAMP:20261224T043314Z
+SEQUENCE:4
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
+DTSTART:20261226T191800Z
+DTEND:20261226T231800Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
-DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Wed 30 Dec\, 18:21\n🪟 Window: 18:21–22:21 UK\n
- 🕘 Local time: Wed 30 Dec\, 10:21 (Vandenberg SFB)\n✅ Go for launch\n
- 🔁 Booster B1097 · landing: Of Course I Still Love You\n📺 Webcast: h
- ttps://www.youtube.com/watch?v=sS0NXLyR0k4\nℹ️ A batch of 27 satellite
- s for the Starlink mega-constellation - SpaceX's project for space-based I
- nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
- g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Sat 26 Dec\, 19:18\n🪟 Window: 19:18–23:18 UK\n
+ 🕘 Local time: Sat 26 Dec\, 11:18 (Vandenberg SFB)\n✅ Go for launch\n
+ 🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: u
+ sually live on X (@SpaceX) and spacex.com · TBC\nℹ️ A batch of 27 sat
+ ellites for the Starlink mega-constellation - SpaceX's project for space-b
+ ased Internet communication system.\n🏟️ Space Launch Complex 4E\, Van
+ denberg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM
@@ -116,6 +87,30 @@ DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
  tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
  ne program.\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n
  🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
+DTSTAMP:20261221T135138Z
+SEQUENCE:2
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
+DTSTART:20261230T182100Z
+DTEND:20261230T222100Z
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Wed 30 Dec\, 18:21\n🪟 Window: 18:21–22:21 UK\n
+ 🕘 Local time: Wed 30 Dec\, 10:21 (Vandenberg SFB)\n✅ Go for launch\n
+ 🔁 Booster B1097 · landing: Of Course I Still Love You\n📺 Webcast: h
+ ttps://www.youtube.com/watch?v=sS0NXLyR0k4\nℹ️ A batch of 27 satellite
+ s for the Starlink mega-constellation - SpaceX's project for space-based I
+ nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
+ g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM
