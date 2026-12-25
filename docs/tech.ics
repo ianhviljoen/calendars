@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5eba551-39bd-59c9-a445-acb8287b7b8a@claude-sports
-DTSTAMP:20261224T044518Z
-SEQUENCE:1
+DTSTAMP:20261225T050029Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:💡 🎰 CES 2027 · Las Vegas
@@ -64,8 +64,9 @@ DESCRIPTION:🎰 The world's biggest consumer-tech show · show floor 6–9
  nline Wed 6 Jan 03:00\n🎤 Keynotes (UK time): Waymo Wed 6 Jan 02:30 · C
  TA + Warner Music Wed 16:30 · Qualcomm Wed 18:40 · Nvidia fireside (Ian 
  Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 01:00 · Take-Two (Strau
- ss Zelnick) Thu 18:00\n🟩 Jensen Huang reported to appear as a guest (no
- t confirmed)\n📡 Selected sessions: live.ces.tech\n🔗 ces.tech
+ ss Zelnick) Thu 18:00\n🟩 Jensen Huang: invitation-only talk reported fo
+ r Tue 5 Jan 20:00–21:00 UK (noon PT\; The Information via BigGo\, not co
+ nfirmed by Nvidia)\n📡 Selected sessions: live.ces.tech\n🔗 ces.tech
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1037,35 +1038,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f67de6-8c7a-43ea-8e8d-ae543a44b20c@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261225T050029Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
 SUMMARY:💡 🔮 EST: xAI Grok 4.8+ release
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/Sp
- aceX\n📊 Kalshi 24 Dec: ~25–35% by 25 Dec · ~55–60% by 1 Jan · ~73
- –81% by 8 Jan\n🗣️ Musk said on 17 Dec it ships "next week"\; two ea
- rlier dates passed\n🔄 I re-check the odds in the daily run and move thi
- s to the real date once it's announced\n🔗 kalshi.com/markets/kxgrok
+ aceX\n📊 Kalshi 25 Dec: ~27–30% by 1 Jan · ~59–74% by 8 Jan (was ~5
+ 5–60% by 1 Jan on 24 Dec)\n🗣️ Musk said on 17 Dec it ships "next we
+ ek"\; two earlier dates passed\n🔄 I re-check the odds in the daily run 
+ and move this to the real date once it's announced\n🔗 kalshi.com/market
+ s/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
-DTSTAMP:20261224T044146Z
-SEQUENCE:1
+DTSTAMP:20261225T050029Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:💡 🔮 EST: OpenAI next model (Astra 6.4+)
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
- igher)\n📊 Kalshi 24 Dec: ~40–43% by 1 Feb · ~80–83% by 1 Mar (was 
- ~57–61% by 1 Feb on 22 Dec)\n🔄 I re-check the odds in the daily run a
- nd move this to the real date once it's announced\n🔗 kalshi.com/markets
- /kxgpt
+ igher)\n📊 Kalshi: ~40–44% by 1 Feb (25 Dec) · ~80–83% by 1 Mar (24
+  Dec)\n🔄 I re-check the odds in the daily run and move this to the real
+  date once it's announced\n🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1089,18 +1090,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
-DTSTAMP:20261222T002612Z
-SEQUENCE:0
+DTSTAMP:20261225T050029Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:💡 🔮 EST: Anthropic Claude Fable 5.3+ release
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
- )\n📊 Kalshi 22 Dec: ~5–7% by 1 Jan · ~13–22% by 15 Jan · ~24–34
- % by 22 Jan · ~55–57% by 1 Feb · ~67–77% by 1 Mar\n🔄 I re-check t
- he odds in the daily run and move this to the real date once it's announce
- d\n🔗 kalshi.com/markets/kxclaude
+ )\n📊 Kalshi: ~54–56% by 1 Feb (25 Dec) · on 22 Dec: ~13–22% by 15 
+ Jan · ~24–34% by 22 Jan · ~67–77% by 1 Mar\n🔄 I re-check the odds
+  in the daily run and move this to the real date once it's announced\n🔗
+  kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1123,19 +1124,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:435b81a5-fb87-43c7-8f7a-1434da044796@claude-sports
-DTSTAMP:20261222T002612Z
-SEQUENCE:0
+DTSTAMP:20261225T050029Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:💡 🔮 EST: Anthropic Claude 6 / Opus 6 release
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 First Claude 6-generation model (any family\
- , e.g. Opus 6)\n📊 Kalshi 22 Dec · Claude 6: ~34–36% by 31 Mar · ~71
- –73% by 30 Jun · ~92–93% by 30 Sep\n📊 Opus 6 specifically: ~14–1
- 6% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Apr\n🔄 I re-check t
- he odds in the daily run and move this to the real date once it's announce
- d\n🔗 kalshi.com/markets/kxclaude
+ , e.g. Opus 6)\n📊 Kalshi · Claude 6: ~73–74% by 30 Jun (25 Dec) · o
+ n 22 Dec: ~34–36% by 31 Mar · ~92–93% by 30 Sep\n📊 Opus 6 specific
+ ally: ~14–16% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Apr\n🔄
+  I re-check the odds in the daily run and move this to the real date once 
+ it's announced\n🔗 kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

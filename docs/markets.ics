@@ -342,16 +342,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be4b3d5f-df82-5584-b795-78c732bff740@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
+DTSTAMP:20261225T050029Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
 SUMMARY:🇨🇳 🇺🇸 US–China trade truce expires
-DESCRIPTION:Tier 1: moves the whole market\nThe Kuala Lumpur trade truce ru
- ns to Sun 10 Jan 2027\; a lapse would revive higher tariffs.\n🔗 China M
- OFCOM via China Daily (18 Dec 2026)\; S&P Global\nTrump (10 Dec) and China
- 's commerce ministry (17 Dec) both say it will be extended\, but there is 
- no new date or US legal text yet.
+DESCRIPTION:Tier 1: moves the whole market\nThe US–China trade truce now 
+ runs to Sat 10 Jul 2027 (extended by 6 months from 10 Jan)\; a lapse would
+  revive higher tariffs.\n🔗 AP via abc7chicago.com and Al Jazeera (24 De
+ c 2026)\nAnnounced by US Treasury Secretary Bessent and Trade Representati
+ ve Greer on 23 Dec\; confirmed by China's commerce ministry on 24 Dec.
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -4930,5 +4930,26 @@ DESCRIPTION:Tier 3: good to know\nThe biggest US fintech and payments show
  · 19–21 Oct\n🔗 us.money2020.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:111be30c-1998-4e12-9b04-4303f8f10fe1@claude-sports
+DTSTAMP:20261225T050029Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+SUMMARY:🧩 🇺🇸 US tariff on Chinese chips due to rise
+DESCRIPTION:Tier 2: often matters\nThe extra Section 301 tariff on Chinese 
+ semiconductors (0% now\, on top of an existing 50%) is due to rise today. 
+ The new rate must be announced at least 30 days before (by about 24 May).\
+ n🔗 federalregister.gov (USTR notice 2025-23912)\nRate not announced yet
+ \; it could change in US–China talks.\nAdded by daily check on 25 Dec 20
+ 26
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US tariff on Chinese chips due to rise today
+TRIGGER:PT8H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

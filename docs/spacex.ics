@@ -73,17 +73,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
-DTSTAMP:20261220T043243Z
-SEQUENCE:2
+DTSTAMP:20261225T045344Z
+SEQUENCE:3
 SUMMARY:🚀 Falcon 9 · USSF-494
-DTSTART:20261228T014800Z
-DTEND:20261228T054800Z
+DTSTART:20261230T012000Z
+DTEND:20261230T052000Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
- h time: Mon 28 Dec\, 01:48\n🪟 Window: 01:48–05:48 UK\n🕘 Local time
- : Sun 27 Dec\, 17:48 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
+ h time: Wed 30 Dec\, 01:20\n🪟 Window: 01:20–05:20 UK\n🕘 Local time
+ : Tue 29 Dec\, 17:20 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
  82 · landing: Of Course I Still Love You\n📺 Webcast: https://www.youtu
- be.com/watch?v=V8VS5QP2HAQ\nℹ️ A classified mission for the United Sta
+ be.com/watch?v=uIQvVStUl_k\nℹ️ A classified mission for the United Sta
  tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
  ne program.\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n
  🔗 Source: The Space Devs Launch Library
@@ -97,45 +97,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
-DTSTAMP:20261221T135138Z
-SEQUENCE:2
+DTSTAMP:20261225T045344Z
+SEQUENCE:3
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20261230T182100Z
-DTEND:20261230T222100Z
+DTSTART:20270102T173800Z
+DTEND:20270102T213800Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Wed 30 Dec\, 18:21\n🪟 Window: 18:21–22:21 UK\n
- 🕘 Local time: Wed 30 Dec\, 10:21 (Vandenberg SFB)\n✅ Go for launch\n
+ 🇧 UK launch time: Sat 02 Jan\, 17:38\n🪟 Window: 17:38–21:38 UK\n
+ 🕘 Local time: Sat 02 Jan\, 09:38 (Vandenberg SFB)\n✅ Go for launch\n
  🔁 Booster B1097 · landing: Of Course I Still Love You\n📺 Webcast: h
- ttps://www.youtube.com/watch?v=sS0NXLyR0k4\nℹ️ A batch of 27 satellite
+ ttps://www.youtube.com/watch?v=MZD8P9Wz-BY\nℹ️ A batch of 27 satellite
  s for the Starlink mega-constellation - SpaceX's project for space-based I
  nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
  g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
-TRANSP:TRANSPARENT
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Launch in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49@claude-sports
-DTSTAMP:20261218T193108Z
-SEQUENCE:0
-SUMMARY:🚀 Falcon 9 · NROL-195
-DTSTART:20270103T085000Z
-DTEND:20270103T125000Z
-LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
-DESCRIPTION:🛰️ Mission: NROL-195 · Low Earth Orbit\n🇬🇧 UK launc
- h time: Sun 03 Jan\, 08:50 (TBC)\n🪟 Window: 08:50–12:50 UK\n🕘 Loca
- l time: Sun 03 Jan\, 00:50 (Vandenberg SFB)\n⏳ Date/time to be confirmed
- \n🔁 Booster Unknown F9 · landing: Landing Zone 4\n📺 Webcast: usuall
- y live on X (@SpaceX) and spacex.com · TBC\nℹ️ Seventeenth batch of s
- atellites for a reconnaissance satellite constellation built by SpaceX and
-  Northrop Grumman for the National Reconnaissance Office to provide imagin
- g and other reconnaissance …\n🏟️ Space Launch Complex 4E\, Vandenbe
- rg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM

@@ -396,8 +396,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58699e19-32c6-4643-a6a7-685fa4bc72ba@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:3
+DTSTAMP:20261225T050029Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270117
 SUMMARY:🎾 ✨ 🇦🇺 AO Opening Week exhibitions · Alcaraz\, Zverev
@@ -408,8 +408,9 @@ DESCRIPTION:🏆 Exhibition / charity matches before the Australian Open\n
  os Alcaraz vs Alex de Minaur · Stefanos Tsitsipas vs Flavio Cobolli\n📅
   Fri 15 Jan: Frances Tiafoe vs Arthur Fils (opponent TBC) · Future Stars 
  Showdown (Rafael Jodar)\n📅 Sat 16 Jan: Grand Slam Showdown · Australia
-  vs USA\, 04:00–05:00 UK (3pm Melbourne\, players TBC)\n🇬🇧 UK time
- s: TBC (Melbourne is 11 hours ahead)\n📺 UK: TBC\n🏟️ Melbourne Park
+  vs USA\, 04:00–05:00 UK (3pm Melbourne) · Mark Philippoussis & Sam Gro
+ th vs James Blake & Sam Querrey\n🇬🇧 UK times: TBC (Melbourne is 11 h
+ ours ahead)\n📺 UK: TBC\n🏟️ Melbourne Park
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

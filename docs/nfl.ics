@@ -712,8 +712,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70c03516-1543-41fa-a6e8-9e90d576874a@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+DTSTAMP:20261225T050029Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261227T162500
 DTEND;TZID=America/New_York:20261227T195500
 SUMMARY:🏈 ⛏️ 49ers @ Chiefs 🏹
@@ -723,10 +723,10 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Arrowhead Dr, Kansas Cit
  y, MO 64129, United States";X-APPLE-RADIUS=300;X-TITLE="GEHA Field at Arro
  whead Stadium":geo:39.0489,-94.4839
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sun 27 Dec\, 21:25\n
- 📺 US TV: CBS\n📺 UK live: Sky Sports NFL (NFL.com lists Sky Sports+) 
- · every game on DAZN NFL Game Pass\n🏟️ GEHA Field at Arrowhead Stadi
- um\, Kansas City\, MO\n⛏️ San Francisco 49ers (away) @ 🏹 Kansas Cit
- y Chiefs (home)
+ 📺 US TV: CBS\n📺 UK live: Sky Sports NFL & Main Event (part) · Chann
+ el 5 · every game on DAZN NFL Game Pass\n🏟️ GEHA Field at Arrowhead 
+ Stadium\, Kansas City\, MO\n⛏️ San Francisco 49ers (away) @ 🏹 Kansa
+ s City Chiefs (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -737,8 +737,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5ff694f-e4c1-47a0-a027-9bc335f43de6@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+DTSTAMP:20261225T050029Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261227T202000
 DTEND;TZID=America/New_York:20261227T235000
 SUMMARY:🏈 🐾 Jaguars @ Cowboys ⭐
@@ -748,9 +748,8 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 AT&T Way, Arlington, TX
  3,-97.0945
 DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Mon 28 Dec\, 01:20\n
  📺 US TV: NBC · Sunday Night Football\n📺 UK live: Sky Sports NFL & M
- ain Event · Channel 5 · every game on DAZN NFL Game Pass\n🏟️ AT&T S
- tadium\, Arlington\, TX\n🐾 Jacksonville Jaguars (away) @ ⭐ Dallas Cow
- boys (home)
+ ain Event · every game on DAZN NFL Game Pass\n🏟️ AT&T Stadium\, Arli
+ ngton\, TX\n🐾 Jacksonville Jaguars (away) @ ⭐ Dallas Cowboys (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -784,7 +783,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f02a1020-8626-4d2b-a9da-cc05f2c9db87@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261225T050029Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20261231T201500
 DTEND;TZID=America/New_York:20261231T234500
 SUMMARY:🏈 🐦‍⬛ Ravens @ Bengals 🐅
@@ -794,9 +794,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Paul Brown Stadium, Cinc
  innati, OH 45202, United States";X-APPLE-RADIUS=300;X-TITLE="Paycor Stadiu
  m":geo:39.0955,-84.5161
 DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Fri 01 Jan\, 01:15\n
- 📺 US TV: Prime Video\n🇬🇧 UK: every game on DAZN NFL Game Pass\n
- 🏟️ Paycor Stadium\, Cincinnati\, OH\n🐦‍⬛ Baltimore Ravens (awa
- y) @ 🐅 Cincinnati Bengals (home)
+ 📺 US TV: Prime Video\n📺 UK live: Sky Sports NFL & Main Event · ever
+ y game on DAZN NFL Game Pass\n🏟️ Paycor Stadium\, Cincinnati\, OH\n
+ 🐦‍⬛ Baltimore Ravens (away) @ 🐅 Cincinnati Bengals (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
