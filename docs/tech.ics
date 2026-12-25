@@ -1139,4 +1139,62 @@ DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:c5f2eeb3-a679-440b-a15d-1f64ce5c3808@claude-sports
+DTSTAMP:20261225T011505Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:💡 🎬 12 12 12 · finale (episode 8)
+DESCRIPTION:🎬 Last episode of the heist drama with Anthony Mackie and Ja
+ mie Dornan\n📺 Apple TV · all 8 episodes out\n⏭️ Season 2: not anno
+ unced\n🔗 apple.com/tv-pr
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c4339d2-86df-48b3-b1d6-3041c1aeb9b4@claude-sports
+DTSTAMP:20261225T011505Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:💡 🎬 🔮 EST: The Day of the Jackal S2 (March\, day TBC)
+DESCRIPTION:🔮 ESTIMATE of the day only · March 2027 is confirmed\, exac
+ t date not announced\n🎬 Season 2 with Eddie Redmayne\n📺 UK: Sky and 
+ NOW · US: Peacock\n📅 Teaser released 19 Nov 2026\n🙋 Ian asked for T
+ V series dates on 25 Dec 2026: move this to the real date once announced\n
+ 🔗 redreactions.com\, tbreak.com (20 Nov 2026)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:259e9f8e-973b-42d7-be33-d3c4b52fad09@claude-sports
+DTSTAMP:20261225T011505Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+SUMMARY:💡 🎬 🔮 EST: Severance S3
+DESCRIPTION:🔮 ESTIMATE · Apple has not announced a date · autumn 2027 
+ looks most likely\n🎬 Season 3 · filming began late July 2026 and is re
+ ported finished (Collider\, 19 Dec 2026)\n📅 Forbes estimated September 
+ 2027\n📺 Apple TV\n🙋 Ian asked for TV series dates on 25 Dec 2026: mo
+ ve this to the real date once announced\n🔗 collider.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c485003c-ed5d-46cf-8cdd-aea2c2285172@claude-sports
+DTSTAMP:20261225T011505Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:💡 🎬 🔮 EST: Pluribus S2
+DESCRIPTION:🔮 ROUGH ESTIMATE · Apple has not announced a date · guesse
+ s run from Nov 2027 to some time in 2028\n🎬 Season 2 · 10 episodes (Rh
+ ea Seehorn\, 15 Dec 2026) · filming reported from 1 Nov 2026 to 14 Jun 20
+ 27\n📺 Apple TV\n🙋 Ian asked for TV series dates on 25 Dec 2026: move
+  this to the real date once announced\n🔗 nacionale.com\, readdork.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
