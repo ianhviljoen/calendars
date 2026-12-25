@@ -1198,4 +1198,85 @@ DESCRIPTION:🔮 ROUGH ESTIMATE · Apple has not announced a date · guesse
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:d5035f8b-17ed-4883-8dde-84afd6fc81fc@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:💡 🚗 🔮 EST: Tesla FSD v15.2 rollout
+DESCRIPTION:🔮 ESTIMATE · Tesla said "rolling out shortly" on 24 Dec\, n
+ o date given\n🚗 Adds tap-to-go: tap a spot in Reality View and the car 
+ drives there or parks\nℹ️ US and Canada\, newer cars with AI4 hardware
+  · latest version so far: v15.1.6 · Musk promised a wide v15 release in 
+ December\n🔄 The daily check moves this to the real date once it's confi
+ rmed\n🔗 autopilotreview.com/full-self-driving-update
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7010392-48e0-4611-a5cd-537144a62be8@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:💡 🚗 🔮 EST: EU decision on Tesla FSD
+DESCRIPTION:🔮 ESTIMATE · the European Commission is reported to expect 
+ "roughly mid-January"\; another EU official said by the end of January\n
+ 🇪🇺 Final EU-wide sign-off for FSD (Supervised)\, sold in Europe as T
+ esla Assisted Driving\n✅ EU countries backed it on 15 Dec 2026: 22 for\,
+  0 against\, 1 abstained\n📊 Kalshi 25 Dec: ~82–89% by 1 Feb\n🇬🇧
+  This does not cover the UK\, which needs its own approval\n🔄 The daily
+  check moves this to the real date once it's confirmed\n🔗 fsd-eu-tracke
+ r.de · kalshi.com/markets/kxteslafsdeu
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c13e47f-729d-48b2-be38-f428ad1aa3e6@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:💡 🍎 🔮 EST: Apple spring launches (iPhone 18\, 18e)
+DESCRIPTION:🔮 ESTIMATE · Apple has not announced a date · reports say 
+ February or March\n📱 Expected: iPhone 18 and 18e\, entry-level iPad\, M
+ 6 MacBook Air\nℹ️ May be press releases or a hands-on\, not a keynote 
+ · the 2026 one was Wed 4 Mar\n🔄 The daily check moves this to the real
+  date once it's confirmed\n🔗 macworld.com (9 Dec) · theshortcut.com (1
+ 7 Dec)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc4cf2d-79e2-45ce-923d-81edcce084d0@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270612
+SUMMARY:💡 🍎 🔮 EST: Apple WWDC 2027
+DESCRIPTION:🔮 ESTIMATE · Apple has not announced dates · usually confi
+ rmed in late March\n🍎 Developer conference\, likely 7–11 Jun: iOS 28 
+ and other software expected\n🎤 Keynote usually Monday 18:00 UK (10am PT
+ ) · livestreamed\n📅 Past: 10 Jun 2024 · 9 Jun 2025 · 8 Jun 2026\n
+ 🔄 The daily check moves this to the real date once it's confirmed\n🔗
+  macworld.com (9 Dec) · theshortcut.com (17 Dec)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bab8da7e-7a1e-4409-baee-7fd6aacab641@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+SUMMARY:💡 🍎 🔮 EST: Apple iPhone event
+DESCRIPTION:🔮 ROUGH ESTIMATE · based only on past years · Apple usuall
+ y sends invites 1–2 weeks before\n📱 New flagship iPhones and Apple Wa
+ tches expected\n📅 Past: Mon 9 Sep 2024 · Tue 9 Sep 2025 · Wed 9 Sep 2
+ 026\n🔄 The daily check moves this to the real date once it's confirmed\
+ n🔗 macworld.com (9 Dec)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

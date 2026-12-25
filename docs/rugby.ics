@@ -1637,4 +1637,175 @@ DESCRIPTION:Kick-off in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:42d816ba-9a98-49f7-9eed-ca341687246b@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:🏉 🇰🇪 Nairobi Sevens · SVNS 2
+LOCATION:Talanta Sports Stadium\, Nairobi
+DESCRIPTION:🏆 HSBC SVNS 2 2027 · second division of rugby sevens\n🗓
+ ️ Sat 23 – Sun 24 Jan · Round 1 of 3\n👥 Men: Great Britain 🇬
+ 🇧 · Germany 🇩🇪 · Hong Kong China 🇭🇰 · Kenya 🇰🇪 · 
+ Samoa 🇼🇸 · Uruguay 🇺🇾\n📈 The top 4 after three rounds go t
+ o the World Championship\n🇬🇧 UK match times: TBC (Nairobi is 3 hours
+  ahead)\n📺 UK: TBC\n🏟️ Talanta Sports Stadium\, Nairobi\n🔗 worl
+ d.rugby · kru.co.ke
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6570cf58-bd55-4ab6-977d-89c55fccbdd5@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270201
+SUMMARY:🏉 🇸🇬 Singapore Sevens · SVNS
+LOCATION:National Stadium\, Singapore
+DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 30 – 
+ Sun 31 Jan · Round 3 of 6\n🅰️ Pool A: Argentina 🇦🇷 · France 
+ 🇫🇷 · Australia 🇦🇺 · Spain 🇪🇸\n🅱️ Pool B: South Af
+ rica 🇿🇦 · Fiji 🇫🇯 · New Zealand 🇳🇿 · USA 🇺🇸\n
+ 🔙 So far: Fiji won Dubai\, Argentina won Cape Town\n🇬🇧 UK match t
+ imes: TBC (Singapore is 8 hours ahead)\n📺 UK: TBC\n🏟️ National Sta
+ dium\, Singapore\n🔗 svns.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b595fc4-9b0d-4f32-beb6-71297b8b4dc8@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+SUMMARY:🏉 🇦🇺 Perth Sevens · SVNS
+LOCATION:HBF Park\, Perth
+DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 6 – S
+ un 7 Feb · Round 4 of 6\n👥 Men: Argentina 🇦🇷 · Australia 🇦
+ 🇺 · Fiji 🇫🇯 · France 🇫🇷 · New Zealand 🇳🇿 · South 
+ Africa 🇿🇦 · Spain 🇪🇸 · USA 🇺🇸\n🇬🇧 UK match times
+ : TBC (Perth is 8 hours ahead)\n📺 UK: TBC\n🏟️ HBF Park\, Perth\n
+ 🔗 svns.com · hbfpark.com.au
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db4879b4-7914-42ed-9f96-680bf0d50b4e@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270222
+SUMMARY:🏉 🇺🇾 Montevideo Sevens · SVNS 2
+LOCATION:Estadio Charrúa\, Montevideo
+DESCRIPTION:🏆 HSBC SVNS 2 2027 · second division of rugby sevens\n🗓
+ ️ Sat 20 – Sun 21 Feb · Round 2 of 3\n👥 Men: Great Britain 🇬
+ 🇧 · Germany 🇩🇪 · Hong Kong China 🇭🇰 · Kenya 🇰🇪 · 
+ Samoa 🇼🇸 · Uruguay 🇺🇾\n🇬🇧 UK match times: TBC (Montevid
+ eo is 3 hours behind)\n📺 UK: TBC\n🏟️ Estadio Charrúa\, Montevideo
+ \n🔗 world.rugby · kru.co.ke
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0774901-8711-44ef-905e-bdd35f370659@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270301
+SUMMARY:🏉 🇧🇷 São Paulo Sevens · SVNS 2
+LOCATION:Nicolau Alayon Stadium\, São Paulo
+DESCRIPTION:🏆 HSBC SVNS 2 2027 · second division of rugby sevens\n🗓
+ ️ Sat 27 – Sun 28 Feb · Round 3 of 3\n👥 Men: Great Britain 🇬
+ 🇧 · Germany 🇩🇪 · Hong Kong China 🇭🇰 · Kenya 🇰🇪 · 
+ Samoa 🇼🇸 · Uruguay 🇺🇾\n📈 The top 4 after this round go to 
+ the World Championship\n🇬🇧 UK match times: TBC (São Paulo is 3 hour
+ s behind)\n📺 UK: TBC\n🏟️ Nicolau Alayon Stadium\, São Paulo\n🔗
+  world.rugby · kru.co.ke
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96da3554-9383-43f6-b156-cae20f953e3e@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:🏉 🇨🇦 Vancouver Sevens · SVNS
+LOCATION:BC Place\, Vancouver
+DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 6 – S
+ un 7 Mar · Round 5 of 6\n👥 Men: Argentina 🇦🇷 · Australia 🇦
+ 🇺 · Fiji 🇫🇯 · France 🇫🇷 · New Zealand 🇳🇿 · South 
+ Africa 🇿🇦 · Spain 🇪🇸 · USA 🇺🇸\n🇬🇧 UK match times
+ : TBC (Vancouver is 8 hours behind)\n📺 UK: TBC\n🏟️ BC Place\, Vanc
+ ouver\n🔗 svns.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8cff2382-9aa0-4379-a582-26d70ec4f086@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270315
+SUMMARY:🏉 🇺🇸 New York Sevens · SVNS
+LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 13 – 
+ Sun 14 Mar · Round 6 of 6\n👥 Men: Argentina 🇦🇷 · Australia 🇦
+ 🇺 · Fiji 🇫🇯 · France 🇫🇷 · New Zealand 🇳🇿 · South 
+ Africa 🇿🇦 · Spain 🇪🇸 · USA 🇺🇸\n🇬🇧 UK match times
+ : TBC (New York is 5 hours behind on Saturday\, 4 on Sunday)\n📺 UK: TBC
+ \n🏟️ Sports Illustrated Stadium\, Harrison\, NJ\n🔗 svns.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bc4314c0-79aa-46a1-aa05-1b4a9bf1fd9a@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270412
+SUMMARY:🏉 🇭🇰 Hong Kong Sevens · SVNS World Championship
+LOCATION:Kai Tak Stadium\, Hong Kong
+DESCRIPTION:🏆 HSBC SVNS World Championship 2027 · rugby sevens\n🗓️
+  Fri 9 – Sun 11 Apr · Event 1 of 3\n👥 12 men's teams: the 8 Series t
+ eams plus the top 4 from SVNS 2\n🇬🇧 UK match times: TBC (Hong Kong i
+ s 7 hours ahead)\n📺 UK: TBC\n🏟️ Kai Tak Stadium\, Hong Kong\n🔗 
+ svns.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94908f93-d171-45e9-ae14-8f092be23453@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270524
+SUMMARY:🏉 🇪🇸 Valladolid Sevens · SVNS World Championship
+LOCATION:Estadio José Zorrilla\, Valladolid
+DESCRIPTION:🏆 HSBC SVNS World Championship 2027 · rugby sevens\n🗓️
+  Fri 21 – Sun 23 May · Event 2 of 3\n👥 12 men's teams: the 8 Series 
+ teams plus the top 4 from SVNS 2\n🇬🇧 UK match times: TBC (Spain is 1
+  hour ahead)\n📺 UK: TBC\n🏟️ Estadio José Zorrilla\, Valladolid\n
+ 🔗 svns.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:27681866-3b42-4099-a021-5c4c68e24874@claude-sports
+DTSTAMP:20261225T144000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270531
+SUMMARY:🏉 🇫🇷 Bordeaux Sevens · SVNS World Championship
+LOCATION:Stade Atlantique\, Bordeaux
+DESCRIPTION:🏆 HSBC SVNS World Championship 2027 · rugby sevens\n🗓️
+  Fri 28 – Sun 30 May · Event 3 of 3 · world champions decided\n👥 12
+  men's teams: the 8 Series teams plus the top 4 from SVNS 2\n🏅 The top 
+ 4 are reported to qualify for the LA 2028 Olympics (Kenya Rugby Union rele
+ ase)\n🇬🇧 UK match times: TBC (France is 1 hour ahead)\n📺 UK: TBC\
+ n🏟️ Stade Atlantique\, Bordeaux\n🔗 svns.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
