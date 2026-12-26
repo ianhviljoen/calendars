@@ -1038,35 +1038,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f67de6-8c7a-43ea-8e8d-ae543a44b20c@claude-sports
-DTSTAMP:20261225T050029Z
-SEQUENCE:2
+DTSTAMP:20261226T043832Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:💡 🔮 EST: xAI Grok 4.8+ release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
- on-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/Sp
- aceX\n📊 Kalshi 25 Dec: ~27–30% by 1 Jan · ~59–74% by 8 Jan (was ~5
- 5–60% by 1 Jan on 24 Dec)\n🗣️ Musk said on 17 Dec it ships "next we
- ek"\; two earlier dates passed\n🔄 I re-check the odds in the daily run 
- and move this to the real date once it's announced\n🔗 kalshi.com/market
- s/kxgrok
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
+ ion-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/
+ SpaceX\n📊 Kalshi 26 Dec: ~16–27% by 1 Jan · ~60–73% by 8 Jan\n
+ 🗣️ Musk on 24 Dec: now built on a bigger 1.8T model\, "at least a be
+ ta version" due "shortly after Christmas" · three earlier dates passed\n
+ 🔄 I re-check the odds in the daily run and move this to the real date 
+ once it's announced\n🔗 kalshi.com/markets/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
-DTSTAMP:20261225T050029Z
-SEQUENCE:2
+DTSTAMP:20261226T043832Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:💡 🔮 EST: OpenAI next model (Astra 6.4+)
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
- on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
- igher)\n📊 Kalshi: ~40–44% by 1 Feb (25 Dec) · ~80–83% by 1 Mar (24
-  Dec)\n🔄 I re-check the odds in the daily run and move this to the real
-  date once it's announced\n🔗 kalshi.com/markets/kxgpt
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
+ ion-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or
+  higher)\n📊 Kalshi: ~41–42% by 1 Feb (26 Dec) · ~80–83% by 1 Mar 
+ (24 Dec)\n🔄 I re-check the odds in the daily run and move this to the 
+ real date once it's announced\n🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1090,35 +1090,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
-DTSTAMP:20261225T050029Z
-SEQUENCE:1
+DTSTAMP:20261226T043832Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:💡 🔮 EST: Anthropic Claude Fable 5.3+ release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
- on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
- )\n📊 Kalshi: ~54–56% by 1 Feb (25 Dec) · on 22 Dec: ~13–22% by 15 
- Jan · ~24–34% by 22 Jan · ~67–77% by 1 Mar\n🔄 I re-check the odds
-  in the daily run and move this to the real date once it's announced\n🔗
-  kalshi.com/markets/kxclaude
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
+ ion-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or high
+ er)\n📊 Kalshi: ~53–54% by 1 Feb (26 Dec) · on 22 Dec: ~13–22% by 
+ 15 Jan · ~24–34% by 22 Jan · ~67–77% by 1 Mar\n🔄 I re-check the 
+ odds in the daily run and move this to the real date once it's announced\
+ n🔗 kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b77167ee-add6-4d6e-bc2c-6e823c6e901b@claude-sports
-DTSTAMP:20261222T002612Z
-SEQUENCE:0
+DTSTAMP:20261226T043832Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:💡 🔮 EST: xAI Grok 5 release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
- on-market odds pass 50%\n🤖 xAI's next big model (slipped from 2026)\n
- 📊 Kalshi 22 Dec: ~1% by 1 Jan · ~3–12% by 1 Feb · ~13–22% by 1 Ma
- r · ~25–32% by 1 Apr · ~46–54% by 1 May\n🔄 I re-check the odds in
-  the daily run and move this to the real date once it's announced\n🔗 ka
- lshi.com/markets/kxgrok
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
+ ion-market odds pass 50%\n🤖 xAI's next big model (slipped from 2026)\n
+ 📊 Kalshi 22 Dec: ~1% by 1 Jan · ~3–12% by 1 Feb · ~13–22% by 1 M
+ ar · ~25–32% by 1 Apr · ~46–54% by 1 May · 26 Dec: ~53–55% by 1 
+ May\n🔄 I re-check the odds in the daily run and move this to the real 
+ date once it's announced\n🔗 kalshi.com/markets/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1200,35 +1200,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d5035f8b-17ed-4883-8dde-84afd6fc81fc@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:💡 🚗 🔮 EST: Tesla FSD v15.2 rollout
-DESCRIPTION:🔮 ESTIMATE · Tesla said "rolling out shortly" on 24 Dec\, n
- o date given\n🚗 Adds tap-to-go: tap a spot in Reality View and the car 
- drives there or parks\nℹ️ US and Canada\, newer cars with AI4 hardware
-  · latest version so far: v15.1.6 · Musk promised a wide v15 release in 
- December\n🔄 The daily check moves this to the real date once it's confi
- rmed\n🔗 autopilotreview.com/full-self-driving-update
+DTSTAMP:20261226T043832Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:💡 🚗 Tesla FSD v15.2 starts rolling out
+DESCRIPTION:✅ Out now: first owner downloads reported on Fri 25 Dec 2026
+  (software 2026.44.25.15)\n🚗 Tap to go: tap a spot in Reality View and
+  the car drives there or parks (below 15 mph\, on roads with limits up to
+  25 mph)\n🗣️ Grok can start self-driving and change the route by voi
+ ce\nℹ️ Early stage: Tesla hasn't said who gets it when · Reality Vie
+ w needs newer cars with AI4 hardware\n🔗 teslanorth.com (25 Dec) · not
+ ateslaapp.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a7010392-48e0-4611-a5cd-537144a62be8@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+DTSTAMP:20261226T043832Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:💡 🚗 🔮 EST: EU decision on Tesla FSD
-DESCRIPTION:🔮 ESTIMATE · the European Commission is reported to expect 
- "roughly mid-January"\; another EU official said by the end of January\n
- 🇪🇺 Final EU-wide sign-off for FSD (Supervised)\, sold in Europe as T
- esla Assisted Driving\n✅ EU countries backed it on 15 Dec 2026: 22 for\,
-  0 against\, 1 abstained\n📊 Kalshi 25 Dec: ~82–89% by 1 Feb\n🇬🇧
-  This does not cover the UK\, which needs its own approval\n🔄 The daily
-  check moves this to the real date once it's confirmed\n🔗 fsd-eu-tracke
- r.de · kalshi.com/markets/kxteslafsdeu
+DESCRIPTION:🔮 ESTIMATE · the Commission says it will decide in January
+ \, no day given · the European Commission is reported to expect "roughly
+  mid-January"\; another EU official said by the end of January\n🇪🇺 
+ Final EU-wide sign-off for FSD (Supervised)\, sold in Europe as Tesla Ass
+ isted Driving\n✅ EU countries backed it on 15 Dec 2026: 22 for\, 0 agai
+ nst\, 1 abstained\n🗺️ Already allowed by 13 EU countries (Germany th
+ e latest\, 22 Dec) and by Switzerland (21 Dec)\n📊 Kalshi 25 Dec: ~82
+ –89% by 1 Feb\n🇬🇧 This does not cover the UK\, which needs its ow
+ n approval\n🔄 The daily check moves this to the real date once it's co
+ nfirmed\n🔗 fsd-eu-tracker.de · kalshi.com/markets/kxteslafsdeu
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

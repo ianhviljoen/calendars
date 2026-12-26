@@ -49,20 +49,20 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261224T043314Z
-SEQUENCE:4
+DTSTAMP:20261226T043303Z
+SEQUENCE:5
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261226T191800Z
+DTSTART:20261226T200000Z
 DTEND:20261226T231800Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sat 26 Dec\, 19:18\n🪟 Window: 19:18–23:18 UK\n
- 🕘 Local time: Sat 26 Dec\, 11:18 (Vandenberg SFB)\n✅ Go for launch\n
- 🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: u
- sually live on X (@SpaceX) and spacex.com · TBC\nℹ️ A batch of 27 sat
- ellites for the Starlink mega-constellation - SpaceX's project for space-b
- ased Internet communication system.\n🏟️ Space Launch Complex 4E\, Van
- denberg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+ 🇧 UK launch time: Sat 26 Dec\, 20:00\n🪟 Window: 19:18–23:18 UK\n
+ 🕘 Local time: Sat 26 Dec\, 12:00 (Vandenberg SFB)\n✅ Go for launch\n
+ 🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: h
+ ttps://www.youtube.com/watch?v=usLQWdGPMII\nℹ️ A batch of 27 satellite
+ s for the Starlink mega-constellation - SpaceX's project for space-based I
+ nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
+ g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM
@@ -73,8 +73,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
-DTSTAMP:20261225T045344Z
-SEQUENCE:3
+DTSTAMP:20261226T043303Z
+SEQUENCE:4
 SUMMARY:🚀 Falcon 9 · USSF-494
 DTSTART:20261230T012000Z
 DTEND:20261230T052000Z
@@ -82,7 +82,7 @@ LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
  h time: Wed 30 Dec\, 01:20\n🪟 Window: 01:20–05:20 UK\n🕘 Local time
  : Tue 29 Dec\, 17:20 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
- 82 · landing: Of Course I Still Love You\n📺 Webcast: https://www.youtu
+ 97 · landing: Of Course I Still Love You\n📺 Webcast: https://www.youtu
  be.com/watch?v=uIQvVStUl_k\nℹ️ A classified mission for the United Sta
  tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
  ne program.\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n
@@ -97,8 +97,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
-DTSTAMP:20261225T045344Z
-SEQUENCE:3
+DTSTAMP:20261226T043303Z
+SEQUENCE:4
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
 DTSTART:20270102T173800Z
 DTEND:20270102T213800Z
@@ -106,7 +106,7 @@ LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
  🇧 UK launch time: Sat 02 Jan\, 17:38\n🪟 Window: 17:38–21:38 UK\n
  🕘 Local time: Sat 02 Jan\, 09:38 (Vandenberg SFB)\n✅ Go for launch\n
- 🔁 Booster B1097 · landing: Of Course I Still Love You\n📺 Webcast: h
+ 🔁 Booster B1082 · landing: Of Course I Still Love You\n📺 Webcast: h
  ttps://www.youtube.com/watch?v=MZD8P9Wz-BY\nℹ️ A batch of 27 satellite
  s for the Starlink mega-constellation - SpaceX's project for space-based I
  nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber

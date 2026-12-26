@@ -342,16 +342,19 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be4b3d5f-df82-5584-b795-78c732bff740@claude-sports
-DTSTAMP:20261225T050029Z
-SEQUENCE:1
+DTSTAMP:20261226T043832Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:🇨🇳 🇺🇸 US–China trade truce expires
-DESCRIPTION:Tier 1: moves the whole market\nThe US–China trade truce now 
- runs to Sat 10 Jul 2027 (extended by 6 months from 10 Jan)\; a lapse would
-  revive higher tariffs.\n🔗 AP via abc7chicago.com and Al Jazeera (24 De
- c 2026)\nAnnounced by US Treasury Secretary Bessent and Trade Representati
- ve Greer on 23 Dec\; confirmed by China's commerce ministry on 24 Dec.
+DESCRIPTION:Tier 1: moves the whole market\nThe US–China trade truce now
+  runs to Sat 10 Jul 2027 (extended by 6 months from 10 Jan)\; a lapse wou
+ ld revive higher tariffs.\n🔗 AP via abc7chicago.com and Al Jazeera (24
+  Dec 2026)\nAnnounced by US Treasury Secretary Bessent and Trade Represen
+ tative Greer on 23 Dec\; confirmed by China's commerce ministry on 24 Dec
+ .\nStill waiting for the formal US notices: the 178 Section 301 tariff ex
+ clusions and the port-fee pause are only set until 9 Jan 2027\, and the e
+ xport-control (Affiliates Rule) pause until 10 Jan 2027.
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -4950,6 +4953,26 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:US tariff on Chinese chips due to rise today
 TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cfd008df-2ff3-42c8-9f19-a1c449477147@claude-sports
+DTSTAMP:20261226T043832Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20280113T064500
+DTEND;TZID=America/New_York:20280113T093000
+SUMMARY:💰 🏦 JPMorgan earnings (Q4 2027)
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+DESCRIPTION:Tier 2: often matters\nJPMorgan Q4 2027 results ~6:45am ET\, c
+ all 8:30am ET: kicks off bank earnings season. Time per JPM's 27 Oct 2026
+  notice\; may be revised nearer the date.\n🔗 jpmorganchase.com/ir\nAdd
+ ed by daily check on 26 Dec 2026
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:JPMorgan earnings (Q4 2027) in 30 minutes
+TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 END:VCALENDAR

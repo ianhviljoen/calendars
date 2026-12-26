@@ -1188,18 +1188,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fbb92be0-731f-470c-92d3-6eb166c7dcf6@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:0
+DTSTAMP:20261226T043832Z
+SEQUENCE:1
 DTSTART:20270105T233000Z
 DTEND:20270106T013000Z
 SUMMARY:🎾 🌍 🇧🇪 Blockx vs Jódar 🇪🇸 · United Cup
 LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
-DESCRIPTION:🏆 United Cup · Group F · Belgium 🇧🇪 v Spain 🇪🇸
- \n🎾 Men's singles: Alexander Blockx 🇧🇪 vs Rafael Jódar 🇪🇸 
- (named line-ups\; nations can change players)\n🇬🇧 Session starts Tue
-  05 Jan\, 23:30 (10:30am Sydney) · match order TBC\n🔁 Each tie: one me
- n's singles\, one women's singles and a mixed doubles\n📺 UK: TBC\n🏟
- ️ Ken Rosewall Arena\, Sydney
+DESCRIPTION:🏆 United Cup · Group F · Belgium 🇧🇪 v Spain 🇪
+ 🇸\n🎾 Men's singles: Alexander Blockx 🇧🇪 vs Rafael Jódar 🇪
+ 🇸 (named line-ups\; nations can change players)\n🇬🇧 Session star
+ ts Tue 05 Jan\, 23:30 (10:30am Sydney) · men's singles is the 2nd match\
+ , after the women's singles (start within the session TBC)\n🔁 Each tie
+ : one men's singles\, one women's singles and a mixed doubles\n📺 UK: T
+ BC\n🏟️ Ken Rosewall Arena\, Sydney
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1291,17 +1292,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c150c1a9-f22b-4e85-83b5-18621cb67770@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:0
+DTSTAMP:20261226T043832Z
+SEQUENCE:1
 DTSTART:20270108T233000Z
 DTEND:20270109T013000Z
 SUMMARY:🎾 🌍 United Cup – Semi-final 1
 LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
-DESCRIPTION:🏆 United Cup · Semi-final 1\n👥 Winner QF2 vs winner QF3 
- · day/night split TBC\n🇬🇧 Session starts Fri 08 Jan\, 23:30 (10:30a
- m Sydney) · order of matches TBC\n🔁 Each tie: one men's singles\, one 
- women's singles and a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Ar
- ena\, Sydney
+DESCRIPTION:🏆 United Cup · Semi-final 1\n👥 Winner QF2 vs winner QF3
+ \n🇬🇧 Session starts Fri 08 Jan\, 23:30 (10:30am Sydney) · order of
+  matches TBC\n🔁 Each tie: one men's singles\, one women's singles and 
+ a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1312,17 +1312,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a56dc82d-3c15-4bd1-9762-5e889861416d@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:0
+DTSTAMP:20261226T043832Z
+SEQUENCE:1
 DTSTART:20270109T063000Z
 DTEND:20270109T083000Z
 SUMMARY:🎾 🌍 United Cup – Semi-final 2
 LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
-DESCRIPTION:🏆 United Cup · Semi-final 2\n👥 Winner QF1 vs winner QF4 
- · day/night split TBC\n🇬🇧 Session starts Sat 09 Jan\, 06:30 (5:30pm
-  Sydney) · order of matches TBC\n🔁 Each tie: one men's singles\, one w
- omen's singles and a mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Are
- na\, Sydney
+DESCRIPTION:🏆 United Cup · Semi-final 2\n👥 Winner QF1 vs winner QF4
+ \n🇬🇧 Session starts Sat 09 Jan\, 06:30 (5:30pm Sydney) · order of 
+ matches TBC\n🔁 Each tie: one men's singles\, one women's singles and a
+  mixed doubles\n📺 UK: TBC\n🏟️ Ken Rosewall Arena\, Sydney
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

@@ -500,20 +500,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a673d347-5439-4f7d-80e6-63b00600aa75@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+DTSTAMP:20261226T043832Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261226T163000
 DTEND;TZID=America/New_York:20261226T200000
 SUMMARY:🏈 🐅 Bengals @ Colts 🐎
-LOCATION:Lucas Oil Stadium\n500 S Capitol Ave\, Indianapolis\, IN 46225\, U
- nited States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="500 S Capitol Ave, Indiana
- polis, IN 46225, United States";X-APPLE-RADIUS=300;X-TITLE="Lucas Oil Stad
- ium":geo:39.7601,-86.1639
-DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sat 26 Dec\, 21:30\n
- 📺 US TV: NFL Network\n📺 UK live: Sky Sports NFL & Main Event (part) 
- · every game on DAZN NFL Game Pass\n🏟️ Lucas Oil Stadium\, Indianapo
- lis\, IN\n🐅 Cincinnati Bengals (away) @ 🐎 Indianapolis Colts (home)
+LOCATION:Lucas Oil Stadium\n500 S Capitol Ave\, Indianapolis\, IN 46225\, 
+ United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="500 S Capitol Ave, Indian
+ apolis, IN 46225, United States";X-APPLE-RADIUS=300;X-TITLE="Lucas Oil St
+ adium":geo:39.7601,-86.1639
+DESCRIPTION:🏆 NFL · Week 16\n🇬🇧 UK kick-off: Sat 26 Dec\, 21:30\
+ n📺 US TV: NFL Network\n📺 UK live: Sky Sports NFL\, Sky Sports+ & Ma
+ in Event (part) · every game on DAZN NFL Game Pass\n🏟️ Lucas Oil St
+ adium\, Indianapolis\, IN\n🐅 Cincinnati Bengals (away) @ 🐎 Indianap
+ olis Colts (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
