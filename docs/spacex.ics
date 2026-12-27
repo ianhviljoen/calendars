@@ -49,27 +49,23 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261226T211055Z
-SEQUENCE:6
+DTSTAMP:20261227T043308Z
+SEQUENCE:7
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
-DTSTART:20261226T221309Z
+DTSTART:20261226T222802Z
 DTEND:20261226T231800Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sat 26 Dec\, 22:13\n🪟 Window: 19:18–23:18 UK\n
- 🕘 Local time: Sat 26 Dec\, 14:13 (Vandenberg SFB)\n✅ Go for launch\n
- 🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Webcast: h
- ttps://www.youtube.com/watch?v=usLQWdGPMII\nℹ️ A batch of 27 satellite
- s for the Starlink mega-constellation - SpaceX's project for space-based I
- nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
- g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+ 🇧 UK launch time: Sat 26 Dec\, 22:28 (TBC)\n🪟 Window: 19:18–23:18 
+ UK\n🕘 Local time: Sat 26 Dec\, 14:28 (Vandenberg SFB)\nℹ️ Status: L
+ aunch Successful\n🔁 Booster B1095 · landing: Of Course I Still Love Yo
+ u\n📺 Webcast: https://www.youtube.com/watch?v=usLQWdGPMII\nℹ️ A bat
+ ch of 27 satellites for the Starlink mega-constellation - SpaceX's project
+  for space-based Internet communication system.\n🏟️ Space Launch Comp
+ lex 4E\, Vandenberg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Lib
+ rary
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Launch in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports

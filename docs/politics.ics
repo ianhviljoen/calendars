@@ -9,17 +9,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:16df7669-b315-56f3-ad85-d1d4680a3458@claude-sports
-DTSTAMP:20261222T001831Z
-SEQUENCE:0
+DTSTAMP:20261227T043945Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎙️ 🇺🇸 NatCon 6 · National Conservatism Conference
 LOCATION:Capital Hilton\n1001 16th St NW\, Washington\, DC 20036
 DESCRIPTION:🎙️ Edmund Burke Foundation's National Conservatism confere
- nce · 11–13 Jan\n🗣️ Speakers include Sen. Jim Banks\, Sen. Mike Le
- e\, Sen. Eric Schmitt\, Rep. Jim Jordan\, Brendan Carr\, Elbridge Colby\, 
- Joe Lonsdale\n🇬🇧 Washington is 5 hours behind the UK\n📡 Talks usu
- ally posted on NatCon's YouTube\n🔗 nationalconservatism.org
+ nce · 11–13 Jan\n🗣️ Speakers include Michael Knowles\, Jack Posobi
+ ec\, Kevin Roberts\, Doug Wilson\, Sen. Jim Banks\, Sen. Mike Lee\, Sen. E
+ ric Schmitt\, Rep. Jim Jordan\, Brendan Carr\, Elbridge Colby\, Joe Lonsda
+ le\n🇬🇧 UK times: Mon 11 Jan opening remarks 14:00\, dinner Tue 00:00
+  · Tue 12 Jan from 14:00\, evening public event Wed 01:00 · Wed 13 Jan 1
+ 4:00–23:00 (Washington is 5 hours behind)\n📡 Talks usually posted on 
+ NatCon's YouTube\n🔗 nationalconservatism.org
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

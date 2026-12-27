@@ -1038,35 +1038,35 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f67de6-8c7a-43ea-8e8d-ae543a44b20c@claude-sports
-DTSTAMP:20261226T043832Z
-SEQUENCE:3
+DTSTAMP:20261227T043945Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:💡 🔮 EST: xAI Grok 4.8+ release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/
- SpaceX\n📊 Kalshi 26 Dec: ~16–27% by 1 Jan · ~60–73% by 8 Jan\n
- 🗣️ Musk on 24 Dec: now built on a bigger 1.8T model\, "at least a be
- ta version" due "shortly after Christmas" · three earlier dates passed\n
- 🔄 I re-check the odds in the daily run and move this to the real date 
- once it's announced\n🔗 kalshi.com/markets/kxgrok
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/Sp
+ aceX\n📊 Kalshi 27 Dec: ~17–20% by 1 Jan · ~63–66% by 8 Jan\n🗣
+ ️ Musk on 24 Dec: now built on a bigger 1.8T model\, "at least a beta ve
+ rsion" due "shortly after Christmas" · three earlier dates passed\n🔄 I
+  re-check the odds in the daily run and move this to the real date once it
+ 's announced\n🔗 kalshi.com/markets/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
-DTSTAMP:20261226T043832Z
-SEQUENCE:3
+DTSTAMP:20261227T043945Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:💡 🔮 EST: OpenAI next model (Astra 6.4+)
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or
-  higher)\n📊 Kalshi: ~41–42% by 1 Feb (26 Dec) · ~80–83% by 1 Mar 
- (24 Dec)\n🔄 I re-check the odds in the daily run and move this to the 
- real date once it's announced\n🔗 kalshi.com/markets/kxgpt
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
+ igher)\n📊 Kalshi: ~40–41% by 1 Feb (27 Dec) · ~80–83% by 1 Mar (24
+  Dec)\n🔄 I re-check the odds in the daily run and move this to the real
+  date once it's announced\n🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1090,49 +1090,49 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
-DTSTAMP:20261226T043832Z
-SEQUENCE:2
+DTSTAMP:20261227T043945Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:💡 🔮 EST: Anthropic Claude Fable 5.3+ release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or high
- er)\n📊 Kalshi: ~53–54% by 1 Feb (26 Dec) · on 22 Dec: ~13–22% by 
- 15 Jan · ~24–34% by 22 Jan · ~67–77% by 1 Mar\n🔄 I re-check the 
- odds in the daily run and move this to the real date once it's announced\
- n🔗 kalshi.com/markets/kxclaude
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
+ )\n📊 Kalshi: ~55–63% by 1 Feb (27 Dec) · on 22 Dec: ~13–22% by 15 
+ Jan · ~24–34% by 22 Jan · ~67–77% by 1 Mar\n🔄 I re-check the odds
+  in the daily run and move this to the real date once it's announced\n🔗
+  kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b77167ee-add6-4d6e-bc2c-6e823c6e901b@claude-sports
-DTSTAMP:20261226T043832Z
-SEQUENCE:1
+DTSTAMP:20261227T043945Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:💡 🔮 EST: xAI Grok 5 release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 xAI's next big model (slipped from 2026)\n
- 📊 Kalshi 22 Dec: ~1% by 1 Jan · ~3–12% by 1 Feb · ~13–22% by 1 M
- ar · ~25–32% by 1 Apr · ~46–54% by 1 May · 26 Dec: ~53–55% by 1 
- May\n🔄 I re-check the odds in the daily run and move this to the real 
- date once it's announced\n🔗 kalshi.com/markets/kxgrok
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 xAI's next big model (slipped from 2026)\n
+ 📊 Kalshi 22 Dec: ~1% by 1 Jan · ~3–12% by 1 Feb · ~13–22% by 1 Ma
+ r · ~25–32% by 1 Apr · ~46–54% by 1 May · 27 Dec: ~53–55% by 1 Ma
+ y\n🔄 I re-check the odds in the daily run and move this to the real dat
+ e once it's announced\n🔗 kalshi.com/markets/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:435b81a5-fb87-43c7-8f7a-1434da044796@claude-sports
-DTSTAMP:20261225T050029Z
-SEQUENCE:1
+DTSTAMP:20261227T043945Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:💡 🔮 EST: Anthropic Claude 6 / Opus 6 release
 LOCATION:
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 First Claude 6-generation model (any family\
- , e.g. Opus 6)\n📊 Kalshi · Claude 6: ~73–74% by 30 Jun (25 Dec) · o
+ , e.g. Opus 6)\n📊 Kalshi · Claude 6: ~72–73% by 30 Jun (27 Dec) · o
  n 22 Dec: ~34–36% by 31 Mar · ~92–93% by 30 Sep\n📊 Opus 6 specific
  ally: ~14–16% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Apr\n🔄
   I re-check the odds in the daily run and move this to the real date once 

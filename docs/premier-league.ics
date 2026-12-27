@@ -389,7 +389,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b6edc21-86bd-4d19-8170-fe10431e23ad@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261227T140000
 DTEND;TZID=Europe/London:20261227T160000
 SUMMARY:⚽ 🐘 Coventry City vs Chelsea 🔵
@@ -398,9 +399,9 @@ LOCATION:Coventry Building Society Arena\nJudds Ln\, Coventry CV6 6GE\, Uni
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Judds Ln, Coventry CV6 6GE
  , United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Coventry Building Society Ar
  ena":geo:52.4481,-1.4956
-DESCRIPTION:🏆 Premier League · Matchweek 17\n📺 Sky Sports\n🏟️ C
- oventry Building Society Arena\, Coventry\n🐘 Coventry City (home) · 
- 🔵 Chelsea (away)
+DESCRIPTION:🏆 Premier League · Matchweek 17\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Coventry Building Society Arena\, Coventry\n
+ 🐘 Coventry City (home) · 🔵 Chelsea (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -411,7 +412,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b5566f0-4d06-43bf-8871-030dba57aadd@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261227T163000
 DTEND;TZID=Europe/London:20261227T183000
 SUMMARY:⚽ 😈 Manchester United vs Nottingham Forest 🌳
@@ -420,9 +422,9 @@ LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
  ster M16 0RA, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Old Trafford":ge
  o:53.4631,-2.2913
-DESCRIPTION:🏆 Premier League · Matchweek 17\n📺 Sky Sports\n🏟️ O
- ld Trafford\, Manchester\n😈 Manchester United (home) · 🌳 Nottingham
-  Forest (away)
+DESCRIPTION:🏆 Premier League · Matchweek 17\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Old Trafford\, Manchester\n😈 Manchester Unit
+ ed (home) · 🌳 Nottingham Forest (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -433,7 +435,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe5877fa-9277-48da-b23d-43f22ed64ad7@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261227T190000
 DTEND;TZID=Europe/London:20261227T210000
 SUMMARY:⚽ 🦅 Crystal Palace vs Arsenal 🔫
@@ -441,8 +444,9 @@ LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
   6PU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Selhurst Park":geo:51.39
  83,-0.0855
-DESCRIPTION:🏆 Premier League · Matchweek 17\n📺 Sky Sports\n🏟️ S
- elhurst Park\, London\n🦅 Crystal Palace (home) · 🔫 Arsenal (away)
+DESCRIPTION:🏆 Premier League · Matchweek 17\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Selhurst Park\, London\n🦅 Crystal Palace (ho
+ me) · 🔫 Arsenal (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -453,7 +457,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea8633c1-be74-49aa-9835-3e61ecd0f7e2@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261229T193000
 DTEND;TZID=Europe/London:20261229T213000
 SUMMARY:⚽ 🐯 Hull City vs Leeds United 🦚
@@ -461,8 +466,8 @@ LOCATION:MKM Stadium\nWalton St\, Hull HU3 6HU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Walton St, Hull HU3 6HU, U
  nited Kingdom";X-APPLE-RADIUS=150;X-TITLE="MKM Stadium":geo:53.7465,-0.367
  8
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ M
- KM Stadium\, Hull\n🐯 Hull City (home) · 🦚 Leeds United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports+\n🏟️ 
+ MKM Stadium\, Hull\n🐯 Hull City (home) · 🦚 Leeds United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -473,7 +478,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c665c2a1-3dd5-4068-953d-06523e8dab82@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261229T193000
 DTEND;TZID=Europe/London:20261229T213000
 SUMMARY:⚽ 🐓 Tottenham Hotspur vs Brighton 🕊️
@@ -482,9 +488,9 @@ LOCATION:Tottenham Hotspur Stadium\n782 High Rd\, London N17 0BX\, United K
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="782 High Rd, London N17 0B
  X, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Tottenham Hotspur Stadium":
  geo:51.6043,-0.0664
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ T
- ottenham Hotspur Stadium\, London\n🐓 Tottenham Hotspur (home) · 🕊
- ️ Brighton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Main Event
+ \n🏟️ Tottenham Hotspur Stadium\, London\n🐓 Tottenham Hotspur (home
+ ) · 🕊️ Brighton (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -495,7 +501,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b99f88f-5f61-431a-8939-047f01590f56@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261229T201500
 DTEND;TZID=Europe/London:20261229T221500
 SUMMARY:⚽ 🍬 Everton vs Manchester City 🩵
@@ -504,9 +511,9 @@ LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
  ool L5 9SR, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Hill Dickinson Sta
  dium":geo:53.425,-3.003
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ H
- ill Dickinson Stadium\, Liverpool\n🍬 Everton (home) · 🩵 Manchester 
- City (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Premier Le
+ ague\n🏟️ Hill Dickinson Stadium\, Liverpool\n🍬 Everton (home) · 
+ 🩵 Manchester City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -517,7 +524,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a827018d-af68-446c-a8b7-2852057ae7e7@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T193000
 DTEND;TZID=Europe/London:20261230T213000
 SUMMARY:⚽ 🐘 Coventry City vs Brentford 🐝
@@ -526,9 +534,9 @@ LOCATION:Coventry Building Society Arena\nJudds Ln\, Coventry CV6 6GE\, Uni
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Judds Ln, Coventry CV6 6GE
  , United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Coventry Building Society Ar
  ena":geo:52.4481,-1.4956
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ C
- oventry Building Society Arena\, Coventry\n🐘 Coventry City (home) · 
- 🐝 Brentford (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Tennis\n
+ 🏟️ Coventry Building Society Arena\, Coventry\n🐘 Coventry City (ho
+ me) · 🐝 Brentford (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -539,7 +547,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb14ca5c-fa35-412c-b8b0-a064c72d72c9@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T193000
 DTEND;TZID=Europe/London:20261230T213000
 SUMMARY:⚽ 🦅 Crystal Palace vs Bournemouth 🍒
@@ -547,9 +556,9 @@ LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
   6PU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Selhurst Park":geo:51.39
  83,-0.0855
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ S
- elhurst Park\, London\n🦅 Crystal Palace (home) · 🍒 Bournemouth (awa
- y)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Golf\n🏟
+ ️ Selhurst Park\, London\n🦅 Crystal Palace (home) · 🍒 Bournemouth
+  (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -560,7 +569,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc6230c-c002-4300-bdef-900b00d49b75@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T193000
 DTEND;TZID=Europe/London:20261230T213000
 SUMMARY:⚽ 🏡 Fulham vs Arsenal 🔫
@@ -568,8 +578,8 @@ LOCATION:Craven Cottage\nStevenage Rd\, London SW6 6HH\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Stevenage Rd, London SW6 6
  HH, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Craven Cottage":geo:51.474
  9,-0.2217
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ C
- raven Cottage\, London\n🏡 Fulham (home) · 🔫 Arsenal (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Football\n
+ 🏟️ Craven Cottage\, London\n🏡 Fulham (home) · 🔫 Arsenal (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -580,7 +590,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8a88c44a-a7eb-4bb7-b8bb-e89f32dea2c3@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T193000
 DTEND;TZID=Europe/London:20261230T213000
 SUMMARY:⚽ 😈 Manchester United vs Sunderland 🐈‍⬛
@@ -589,9 +600,9 @@ LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
  ster M16 0RA, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Old Trafford":ge
  o:53.4631,-2.2913
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ O
- ld Trafford\, Manchester\n😈 Manchester United (home) · 🐈‍⬛ Sund
- erland (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Main Event
+ \n🏟️ Old Trafford\, Manchester\n😈 Manchester United (home) · 🐈
+ ‍⬛ Sunderland (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -602,7 +613,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:68305afe-bbac-442f-9741-aa2651a693a5@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T193000
 DTEND;TZID=Europe/London:20261230T213000
 SUMMARY:⚽ 🐦‍⬛ Newcastle United vs Nottingham Forest 🌳
@@ -611,9 +623,9 @@ LOCATION:St James' Park\nBarrack Rd\, Newcastle upon Tyne NE1 4ST\, United
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Barrack Rd, Newcastle upon
   Tyne NE1 4ST, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="St James' Park"
  :geo:54.9756,-1.6217
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ S
- t James' Park\, Newcastle upon Tyne\n🐦‍⬛ Newcastle United (home) ·
-  🌳 Nottingham Forest (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports+\n🏟️ 
+ St James' Park\, Newcastle upon Tyne\n🐦‍⬛ Newcastle United (home) 
+ · 🌳 Nottingham Forest (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -624,7 +636,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:17972ce8-dae0-4816-bc6b-0c424c8866f7@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T201500
 DTEND;TZID=Europe/London:20261230T221500
 SUMMARY:⚽ 🦁 Aston Villa vs Liverpool 🔴
@@ -632,8 +645,9 @@ LOCATION:Villa Park\nTrinity Rd\, Birmingham B6 6HE\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Trinity Rd, Birmingham B6 
  6HE, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Villa Park":geo:52.5092,-
  1.8848
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ V
- illa Park\, Birmingham\n🦁 Aston Villa (home) · 🔴 Liverpool (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Premier Le
+ ague\n🏟️ Villa Park\, Birmingham\n🦁 Aston Villa (home) · 🔴 Liv
+ erpool (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -644,7 +658,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:18ed71d7-d1b2-4f7a-b8a8-b846a46108a7@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20261230T201500
 DTEND;TZID=Europe/London:20261230T221500
 SUMMARY:⚽ 🚜 Ipswich Town vs Chelsea 🔵
@@ -652,8 +667,9 @@ LOCATION:Portman Road\nPortman Rd\, Ipswich IP1 2DA\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Portman Rd, Ipswich IP1 2D
  A, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Portman Road":geo:52.055,1.
  1449
-DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports\n🏟️ P
- ortman Road\, Ipswich\n🚜 Ipswich Town (home) · 🔵 Chelsea (away)
+DESCRIPTION:🏆 Premier League · Matchweek 18\n📺 Sky Sports Cricket\n
+ 🏟️ Portman Road\, Ipswich\n🚜 Ipswich Town (home) · 🔵 Chelsea (
+ away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -664,7 +680,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5531316-9d8f-451e-910f-27c1bdb7d59f@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270101T200000
 DTEND;TZID=Europe/London:20270101T220000
 SUMMARY:⚽ 🦚 Leeds United vs Everton 🍬
@@ -672,8 +689,9 @@ LOCATION:Elland Road\nElland Rd\, Leeds LS11 0ES\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Elland Rd, Leeds LS11 0ES,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Elland Road":geo:53.7778,-1.5
  722
-DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports\n🏟️ E
- lland Road\, Leeds\n🦚 Leeds United (home) · 🍬 Everton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Elland Road\, Leeds\n🦚 Leeds United (home) 
+ · 🍬 Everton (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -684,7 +702,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3721317-305b-4335-870c-5b8422b0b03a@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270102T123000
 DTEND;TZID=Europe/London:20270102T143000
 SUMMARY:⚽ 🕊️ Brighton vs Manchester United 😈
@@ -692,9 +711,9 @@ LOCATION:Amex Stadium\nVillage Way\, Brighton BN1 9BL\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Village Way, Brighton BN1 
  9BL, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Amex Stadium":geo:50.8616
  ,-0.0837
-DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 TNT Sports\n🏟️ A
- mex Stadium\, Brighton\n🕊️ Brighton (home) · 😈 Manchester United 
- (away)
+DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 TNT Sports 1 · HBO M
+ ax\n🏟️ Amex Stadium\, Brighton\n🕊️ Brighton (home) · 😈 Manch
+ ester United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -812,7 +831,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c92d3f24-74c9-45b3-9551-86d63933c32f@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270102T173000
 DTEND;TZID=Europe/London:20270102T193000
 SUMMARY:⚽ 🍒 Bournemouth vs Aston Villa 🦁
@@ -821,9 +841,9 @@ LOCATION:Vitality Stadium\nKings Park Dr\, Bournemouth BH7 7AF\, United Kin
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kings Park Dr, Bournemouth
   BH7 7AF, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Vitality Stadium":ge
  o:50.7352,-1.8384
-DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports\n🏟️ V
- itality Stadium\, Bournemouth\n🍒 Bournemouth (home) · 🦁 Aston Villa
-  (away)
+DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Vitality Stadium\, Bournemouth\n🍒 Bournemout
+ h (home) · 🦁 Aston Villa (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -834,7 +854,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0fc13854-8f3a-4727-9c15-176b62f439aa@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270103T140000
 DTEND;TZID=Europe/London:20270103T160000
 SUMMARY:⚽ 🔵 Chelsea vs Newcastle United 🐦‍⬛
@@ -842,9 +863,9 @@ LOCATION:Stamford Bridge\nFulham Rd\, London SW6 1HS\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Fulham Rd, London SW6 1HS,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Stamford Bridge":geo:51.4817,
  -0.191
-DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports\n🏟️ S
- tamford Bridge\, London\n🔵 Chelsea (home) · 🐦‍⬛ Newcastle Unite
- d (away)
+DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Stamford Bridge\, London\n🔵 Chelsea (home) 
+ · 🐦‍⬛ Newcastle United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -855,7 +876,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1dded76b-33d1-462f-9e9e-ec47f514c23e@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270103T163000
 DTEND;TZID=Europe/London:20270103T183000
 SUMMARY:⚽ 🩵 Manchester City vs Tottenham Hotspur 🐓
@@ -864,9 +886,9 @@ LOCATION:Etihad Stadium\nAshton New Rd\, Manchester M11 3FF\, United Kingdo
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Ashton New Rd, Manchester 
  M11 3FF, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Etihad Stadium":geo:5
  3.4831,-2.2004
-DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports\n🏟️ E
- tihad Stadium\, Manchester\n🩵 Manchester City (home) · 🐓 Tottenham 
- Hotspur (away)
+DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Etihad Stadium\, Manchester\n🩵 Manchester Ci
+ ty (home) · 🐓 Tottenham Hotspur (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -877,7 +899,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cbb7fb07-5645-4ca8-9901-a5585bab61d7@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270105T193000
 DTEND;TZID=Europe/London:20270105T213000
 SUMMARY:⚽ 🔫 Arsenal vs Brentford 🐝
@@ -885,49 +908,8 @@ LOCATION:Emirates Stadium\nHornsey Rd\, London N7 7AJ\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Hornsey Rd, London N7 7AJ,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Emirates Stadium":geo:51.5549
  ,-0.1084
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ E
- mirates Stadium\, London\n🔫 Arsenal (home) · 🐝 Brentford (away)
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kick-off in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:26194522-7d3e-4f5d-a464-eb313ff83185@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270105T193000
-DTEND;TZID=Europe/London:20270105T213000
-SUMMARY:⚽ 🕊️ Brighton vs Bournemouth 🍒
-LOCATION:Amex Stadium\nVillage Way\, Brighton BN1 9BL\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Village Way, Brighton BN1 
- 9BL, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Amex Stadium":geo:50.8616
- ,-0.0837
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ A
- mex Stadium\, Brighton\n🕊️ Brighton (home) · 🍒 Bournemouth (away)
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Kick-off in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ddc2b71b-897c-4864-8668-6cc9c752c499@claude-sports
-DTSTAMP:20261215T051354Z
-DTSTART;TZID=Europe/London:20270105T193000
-DTEND;TZID=Europe/London:20270105T213000
-SUMMARY:⚽ 🍬 Everton vs Aston Villa 🦁
-LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
- ited Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
- ool L5 9SR, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Hill Dickinson Sta
- dium":geo:53.425,-3.003
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ H
- ill Dickinson Stadium\, Liverpool\n🍬 Everton (home) · 🦁 Aston Villa
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Main Event
+ \n🏟️ Emirates Stadium\, London\n🔫 Arsenal (home) · 🐝 Brentford
   (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
@@ -938,8 +920,54 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:26194522-7d3e-4f5d-a464-eb313ff83185@claude-sports
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
+DTSTART;TZID=Europe/London:20270105T193000
+DTEND;TZID=Europe/London:20270105T213000
+SUMMARY:⚽ 🕊️ Brighton vs Bournemouth 🍒
+LOCATION:Amex Stadium\nVillage Way\, Brighton BN1 9BL\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Village Way, Brighton BN1 
+ 9BL, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Amex Stadium":geo:50.8616
+ ,-0.0837
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports+\n🏟️ 
+ Amex Stadium\, Brighton\n🕊️ Brighton (home) · 🍒 Bournemouth (away
+ )
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ddc2b71b-897c-4864-8668-6cc9c752c499@claude-sports
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
+DTSTART;TZID=Europe/London:20270105T193000
+DTEND;TZID=Europe/London:20270105T213000
+SUMMARY:⚽ 🍬 Everton vs Aston Villa 🦁
+LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
+ ited Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
+ ool L5 9SR, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Hill Dickinson Sta
+ dium":geo:53.425,-3.003
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Football\n
+ 🏟️ Hill Dickinson Stadium\, Liverpool\n🍬 Everton (home) · 🦁 As
+ ton Villa (away)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:d7361e81-326e-4ab6-b33b-9b5f68ea606f@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270105T193000
 DTEND;TZID=Europe/London:20270105T213000
 SUMMARY:⚽ 🌳 Nottingham Forest vs Hull City 🐯
@@ -947,9 +975,9 @@ LOCATION:City Ground\nPavilion Rd\, Nottingham NG2 5FJ\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Pavilion Rd, Nottingham NG
  2 5FJ, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="City Ground":geo:52.94,
  -1.1328
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ C
- ity Ground\, Nottingham\n🌳 Nottingham Forest (home) · 🐯 Hull City (
- away)
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Cricket\n
+ 🏟️ City Ground\, Nottingham\n🌳 Nottingham Forest (home) · 🐯 Hu
+ ll City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -960,7 +988,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e07edc8-b464-4c69-8a0e-5c8cbab1702c@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270105T201500
 DTEND;TZID=Europe/London:20270105T221500
 SUMMARY:⚽ 🐈‍⬛ Sunderland vs Liverpool 🔴
@@ -969,9 +998,9 @@ LOCATION:Stadium of Light\nVaux Brewery Way\, Sunderland SR5 1SU\, United K
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vaux Brewery Way, Sunderla
  nd SR5 1SU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Stadium of Light":
  geo:54.9146,-1.3884
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ S
- tadium of Light\, Sunderland\n🐈‍⬛ Sunderland (home) · 🔴 Liverpo
- ol (away)
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Premier Le
+ ague\n🏟️ Stadium of Light\, Sunderland\n🐈‍⬛ Sunderland (home) 
+ · 🔴 Liverpool (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -982,7 +1011,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f57d4950-d1bf-4cf7-ae29-57382a454408@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270106T193000
 DTEND;TZID=Europe/London:20270106T213000
 SUMMARY:⚽ 🦅 Crystal Palace vs Chelsea 🔵
@@ -990,8 +1020,9 @@ LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
   6PU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Selhurst Park":geo:51.39
  83,-0.0855
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ S
- elhurst Park\, London\n🦅 Crystal Palace (home) · 🔵 Chelsea (away)
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Main Event
+ \n🏟️ Selhurst Park\, London\n🦅 Crystal Palace (home) · 🔵 Chels
+ ea (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1002,7 +1033,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d20f5e7-dde0-4bdc-bc27-e712e0731de8@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270106T193000
 DTEND;TZID=Europe/London:20270106T213000
 SUMMARY:⚽ 🏡 Fulham vs Tottenham Hotspur 🐓
@@ -1010,9 +1042,9 @@ LOCATION:Craven Cottage\nStevenage Rd\, London SW6 6HH\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Stevenage Rd, London SW6 6
  HH, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Craven Cottage":geo:51.474
  9,-0.2217
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ C
- raven Cottage\, London\n🏡 Fulham (home) · 🐓 Tottenham Hotspur (away
- )
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Football\n
+ 🏟️ Craven Cottage\, London\n🏡 Fulham (home) · 🐓 Tottenham Hots
+ pur (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1023,7 +1055,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07ccb076-72c5-4bc2-a19e-d794f175d641@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270106T193000
 DTEND;TZID=Europe/London:20270106T213000
 SUMMARY:⚽ 🚜 Ipswich Town vs Coventry City 🐘
@@ -1031,9 +1064,9 @@ LOCATION:Portman Road\nPortman Rd\, Ipswich IP1 2DA\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Portman Rd, Ipswich IP1 2D
  A, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Portman Road":geo:52.055,1.
  1449
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ P
- ortman Road\, Ipswich\n🚜 Ipswich Town (home) · 🐘 Coventry City (awa
- y)
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports+\n🏟️ 
+ Portman Road\, Ipswich\n🚜 Ipswich Town (home) · 🐘 Coventry City (aw
+ ay)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1044,7 +1077,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c4810fbf-cafb-4aad-80da-c7441e8eee50@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270106T201500
 DTEND;TZID=Europe/London:20270106T221500
 SUMMARY:⚽ 🦚 Leeds United vs Manchester City 🩵
@@ -1052,9 +1086,9 @@ LOCATION:Elland Road\nElland Rd\, Leeds LS11 0ES\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Elland Rd, Leeds LS11 0ES,
   United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Elland Road":geo:53.7778,-1.5
  722
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ E
- lland Road\, Leeds\n🦚 Leeds United (home) · 🩵 Manchester City (away
- )
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Premier Le
+ ague\n🏟️ Elland Road\, Leeds\n🦚 Leeds United (home) · 🩵 Manche
+ ster City (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1065,7 +1099,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8c9b52ee-1ecd-4ba7-b1aa-c4a1221a9dfc@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270107T200000
 DTEND;TZID=Europe/London:20270107T220000
 SUMMARY:⚽ 😈 Manchester United vs Newcastle United 🐦‍⬛
@@ -1074,9 +1109,9 @@ LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
  ster M16 0RA, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Old Trafford":ge
  o:53.4631,-2.2913
-DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports\n🏟️ O
- ld Trafford\, Manchester\n😈 Manchester United (home) · 🐦‍⬛ Newc
- astle United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 20\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Old Trafford\, Manchester\n😈 Manchester Unit
+ ed (home) · 🐦‍⬛ Newcastle United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1087,7 +1122,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d6395c3-95dd-4a63-bd99-ff2400f02d87@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270116T123000
 DTEND;TZID=Europe/London:20270116T143000
 SUMMARY:⚽ 🐘 Coventry City vs Everton 🍬
@@ -1096,9 +1132,9 @@ LOCATION:Coventry Building Society Arena\nJudds Ln\, Coventry CV6 6GE\, Uni
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Judds Ln, Coventry CV6 6GE
  , United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Coventry Building Society Ar
  ena":geo:52.4481,-1.4956
-DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 TNT Sports\n🏟️ C
- oventry Building Society Arena\, Coventry\n🐘 Coventry City (home) · 
- 🍬 Everton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 TNT Sports 1 · HBO M
+ ax\n🏟️ Coventry Building Society Arena\, Coventry\n🐘 Coventry City
+  (home) · 🍬 Everton (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1216,7 +1252,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:975def84-95d6-4193-8719-cec2799846dc@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270116T173000
 DTEND;TZID=Europe/London:20270116T193000
 SUMMARY:⚽ 🦁 Aston Villa vs Manchester United 😈
@@ -1224,9 +1261,9 @@ LOCATION:Villa Park\nTrinity Rd\, Birmingham B6 6HE\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Trinity Rd, Birmingham B6 
  6HE, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Villa Park":geo:52.5092,-
  1.8848
-DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports\n🏟️ V
- illa Park\, Birmingham\n🦁 Aston Villa (home) · 😈 Manchester United 
- (away)
+DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Villa Park\, Birmingham\n🦁 Aston Villa (home
+ ) · 😈 Manchester United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1237,7 +1274,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11c4be09-4758-4076-bcfc-ef18b95b4510@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270117T140000
 DTEND;TZID=Europe/London:20270117T160000
 SUMMARY:⚽ 🍒 Bournemouth vs Ipswich Town 🚜
@@ -1246,9 +1284,9 @@ LOCATION:Vitality Stadium\nKings Park Dr\, Bournemouth BH7 7AF\, United Kin
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kings Park Dr, Bournemouth
   BH7 7AF, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Vitality Stadium":ge
  o:50.7352,-1.8384
-DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports\n🏟️ V
- itality Stadium\, Bournemouth\n🍒 Bournemouth (home) · 🚜 Ipswich Tow
- n (away)
+DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Vitality Stadium\, Bournemouth\n🍒 Bournemout
+ h (home) · 🚜 Ipswich Town (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1259,7 +1297,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b048f83-3b53-4396-8150-02623799c017@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270117T163000
 DTEND;TZID=Europe/London:20270117T183000
 SUMMARY:⚽ 🐓 Tottenham Hotspur vs Leeds United 🦚
@@ -1268,9 +1307,9 @@ LOCATION:Tottenham Hotspur Stadium\n782 High Rd\, London N17 0BX\, United K
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="782 High Rd, London N17 0B
  X, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Tottenham Hotspur Stadium":
  geo:51.6043,-0.0664
-DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports\n🏟️ T
- ottenham Hotspur Stadium\, London\n🐓 Tottenham Hotspur (home) · 🦚 L
- eeds United (away)
+DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Tottenham Hotspur Stadium\, London\n🐓 Totten
+ ham Hotspur (home) · 🦚 Leeds United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1281,7 +1320,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee72882-aecf-4628-be6d-649b93610889@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20261227T043945Z
 DTSTART;TZID=Europe/London:20270118T200000
 DTEND;TZID=Europe/London:20270118T220000
 SUMMARY:⚽ 🐝 Brentford vs Brighton 🕊️
@@ -1290,9 +1330,9 @@ LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
   0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
  :geo:51.4882,-0.2886
-DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports\n🏟️ G
- tech Community Stadium\, Brentford\n🐝 Brentford (home) · 🕊️ Brigh
- ton (away)
+DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Brent
+ ford (home) · 🕊️ Brighton (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

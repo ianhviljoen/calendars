@@ -4975,4 +4975,47 @@ DESCRIPTION:JPMorgan earnings (Q4 2027) in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:1604dac8-2265-4520-ba79-9b7969447147@claude-sports
+DTSTAMP:20261227T043945Z
+SEQUENCE:0
+DTSTART;TZID=America/New_York:20270114T010000
+DTEND;TZID=America/New_York:20270114T023000
+SUMMARY:💰 🧩 TSMC earnings (Q4 2026)
+LOCATION:TSMC\nMandarin Oriental\, Taipei
+DESCRIPTION:Tier 2: often matters\nTSMC Q4 2026 results conference\, 1:00am
+  ET (06:00 UK\, 2pm Taipei): makes the chips for Nvidia\, Apple and AMD\, 
+ so its sales and spending outlook moves AI and chip stocks.\n🔗 investor
+ .tsmc.com\nAdded by daily check on 27 Dec 2026
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:TSMC earnings (Q4 2026) in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:315ae138-af25-4a70-ab08-a05e0a487986@claude-sports
+DTSTAMP:20261227T043945Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🧩 🇺🇸 Deadline: Trump to sign chip-export bill
+DESCRIPTION:Tier 2: often matters\nLast day for Trump to sign or veto the E
+ xport Controls Modernization Act (S. 6088): tighter limits on AI chips and
+  chipmaking tools for China\, so it can move Nvidia\, AMD\, ASML\, Applied
+  Materials and Lam. He said on 24 Dec that he will sign it\, so it may be 
+ done earlier.\nPassed the House 331–0 and sent to him on 21 Dec\; 10 day
+ s\, not counting Sundays\, ends 1 Jan (some reports say 2 Jan). US markets
+  are closed that day.\n🔗 govinfo.gov (S. 6088 bill status)\nAdded by da
+ ily check on 27 Dec 2026
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chip-export bill: last day for Trump to sign
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
 END:VCALENDAR
