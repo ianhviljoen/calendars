@@ -132,16 +132,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5ca0f005-6ce5-4b41-898e-7027a0be8a18@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+DTSTAMP:20261228T044500Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:🏦 🇺🇸 FOMC minutes (8–9 Dec meeting)
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
-DESCRIPTION:Tier 2: often matters\nMinutes of the 8–9 Dec 2026 meeting\, 
- 2:00pm ET: detail on how split the Fed is and what it may do next.\n🔗 f
- ederalreserve.gov/newsevents/2026-december.htm
+LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution A
+ ve NW\, Washington\, DC 20551
+DESCRIPTION:Tier 2: often matters\nMinutes of the 8–9 Dec 2026 meeting\,
+  2:00pm ET: the Fed raised rates by 0.25 points to 4.00–4.25% (unanimou
+ s) and signalled more rises in 2027\, so look for how many and how soon.\
+ n🔗 federalreserve.gov/newsevents/2026-december.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

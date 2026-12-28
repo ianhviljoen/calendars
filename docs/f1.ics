@@ -2238,4 +2238,21 @@ DESCRIPTION:Starts in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:b2d52a86-deb4-46e1-8f16-85611650eff6@claude-sports
+DTSTAMP:20261228T044500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:🏎️ 🇧🇭 F1 pre-season testing · Bahrain
+LOCATION:Bahrain International Circuit\nSakhir\, Bahrain
+DESCRIPTION:🏁 Formula 1 · the only pre-season test of 2027 (4 days)\n
+ 🗓️ Wed 24 – Sat 27 Feb\n🕐 Session times: TBC\n📺 UK: Sky Spor
+ ts F1 (TBC)\n🏟️ Bahrain International Circuit\nℹ️ F1 could still
+  move the test and the opening race because of the Middle East situation\
+ ; a decision was reported due by the end of 2026\n🔗 bahraingp.com · r
+ acingnews365.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

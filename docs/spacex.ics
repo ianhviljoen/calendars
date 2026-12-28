@@ -9,61 +9,60 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@claude-sports
-DTSTAMP:20261221T135138Z
-SEQUENCE:3
-SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04)
+DTSTAMP:20261228T043255Z
+SEQUENCE:4
+SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04) ✅
 DTSTART:20261219T111800Z
 DTEND:20261219T114800Z
 LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
 DESCRIPTION:🛰️ Mission: Amazon Leo (LF-04) · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sat 19 Dec\, 11:18 (TBC)\n🪟 Window: 08:54–11:18 
- UK\n🕘 Local time: Sat 19 Dec\, 06:18 (Cape Canaveral SFS)\nℹ️ Statu
- s: Launch Successful\n🔁 Booster B1080 · landing: A Shortfall of Gravit
- as\n📺 Webcast: https://www.youtube.com/watch?v=8aPGY741lMg\nℹ️ Amaz
- on Leo\, formerly known as Project Kuiper\, is a mega constellation of sat
- ellites in Low Earth Orbit designed to offer broadband internet access man
- aged by Kuiper Systems LLC\, a subsidiary of Ama…\n🏟️ Space Launch 
- Complex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space Devs La
- unch Library
+ 🇧 UK launch time: Sat 19 Dec\, 11:18\n🪟 Window: 08:54–11:18 UK\n
+ 🕘 Local time: Sat 19 Dec\, 06:18 (Cape Canaveral SFS)\n✅ Launched suc
+ cessfully\n🔁 Booster B1080 · landing: A Shortfall of Gravitas\n📺 We
+ bcast: https://www.youtube.com/watch?v=8aPGY741lMg\nℹ️ Amazon Leo\, fo
+ rmerly known as Project Kuiper\, is a mega constellation of satellites in 
+ Low Earth Orbit designed to offer broadband internet access managed by Kui
+ per Systems LLC\, a subsidiary of Ama…\n🏟️ Space Launch Complex 40\
+ , Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space Devs Launch Librar
+ y
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@claude-sports
-DTSTAMP:20261224T043314Z
-SEQUENCE:2
-SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16)
+DTSTAMP:20261228T043255Z
+SEQUENCE:3
+SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16) ✅
 DTSTART:20261221T211357Z
 DTEND:20261221T221500Z
 LOCATION:Orbital Launch Pad 2\nSpaceX Starbase\, TX\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 31-3 (Starship Flight 16) · Lo
- w Earth Orbit\n🇬🇧 UK launch time: Mon 21 Dec\, 21:13 (TBC)\n🪟 Win
- dow: 21:00–22:15 UK\n🕘 Local time: Mon 21 Dec\, 15:13 (SpaceX Starbas
- e)\nℹ️ Status: Launch Successful\n🔁 Booster 23 · landing: Orbital 
- Launch Mount B\n📺 Webcast: https://www.youtube.com/watch?v=sZ1Q-9AcoAs\
- nℹ️ 16th test flight of the two-stage Starship launch vehicle and 5th 
- flight of Starship V3.\n🏟️ Orbital Launch Pad 2\, SpaceX Starbase\, T
- X\, USA\n🔗 Source: The Space Devs Launch Library
+ w Earth Orbit\n🇬🇧 UK launch time: Mon 21 Dec\, 21:13\n🪟 Window: 2
+ 1:00–22:15 UK\n🕘 Local time: Mon 21 Dec\, 15:13 (SpaceX Starbase)\n
+ ✅ Launched successfully\n🔁 Booster 23 · landing: Orbital Launch Moun
+ t B\n📺 Webcast: https://www.youtube.com/watch?v=sZ1Q-9AcoAs\nℹ️ 16t
+ h test flight of the two-stage Starship launch vehicle and 5th flight of S
+ tarship V3.\n🏟️ Orbital Launch Pad 2\, SpaceX Starbase\, TX\, USA\n
+ 🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261227T043308Z
-SEQUENCE:7
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-21
+DTSTAMP:20261228T043255Z
+SEQUENCE:8
+SUMMARY:🚀 Falcon 9 · Starlink Group 15-21 ✅
 DTSTART:20261226T222802Z
 DTEND:20261226T231800Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sat 26 Dec\, 22:28 (TBC)\n🪟 Window: 19:18–23:18 
- UK\n🕘 Local time: Sat 26 Dec\, 14:28 (Vandenberg SFB)\nℹ️ Status: L
- aunch Successful\n🔁 Booster B1095 · landing: Of Course I Still Love Yo
- u\n📺 Webcast: https://www.youtube.com/watch?v=usLQWdGPMII\nℹ️ A bat
- ch of 27 satellites for the Starlink mega-constellation - SpaceX's project
-  for space-based Internet communication system.\n🏟️ Space Launch Comp
- lex 4E\, Vandenberg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Lib
- rary
+ 🇧 UK launch time: Sat 26 Dec\, 22:28\n🪟 Window: 19:18–23:18 UK\n
+ 🕘 Local time: Sat 26 Dec\, 14:28 (Vandenberg SFB)\n✅ Launched success
+ fully\n🔁 Booster B1095 · landing: Of Course I Still Love You\n📺 Web
+ cast: https://www.youtube.com/watch?v=usLQWdGPMII\nℹ️ A batch of 27 sa
+ tellites for the Starlink mega-constellation - SpaceX's project for space-
+ based Internet communication system.\n🏟️ Space Launch Complex 4E\, Va
+ ndenberg SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT

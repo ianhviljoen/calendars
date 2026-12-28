@@ -26,16 +26,25 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cef47307-4ed6-4bc4-b8a5-567e7a05a566@claude-sports
-DTSTAMP:20261215T052725Z
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:⛳ 🇦🇪 Team Cup · DPWT
 LOCATION:Abu Dhabi Golf Club\nAbu Dhabi\, United Arab Emirates
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Abu Dhabi, United Arab Emi
- rates";X-APPLE-RADIUS=800;X-TITLE="Abu Dhabi Golf Club":geo:24.418,54.537
-DESCRIPTION:🏌️ DP World Tour · GB&I vs Continental Europe team event\
- n🗓️ Fri 15 Jan – Sun 17 Jan\n📺 UK: Sky Sports Golf\n⛳ Abu Dhab
- i Golf Club
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Abu Dhabi, United Arab Em
+ irates";X-APPLE-RADIUS=800;X-TITLE="Abu Dhabi Golf Club":geo:24.418,54.53
+ 7
+DESCRIPTION:🏌️ DP World Tour · GB&I vs Continental Europe · match p
+ lay\, Ryder Cup-style\n🗓️ Fri 15 Jan – Sun 17 Jan\n🇬🇧🇮
+ 🇪 GB&I: Shane Lowry (captain) · Tyrrell Hatton · Aaron Rai · Andy S
+ ullivan · Joe Dean · Laurie Canter · Tommy Fleetwood · Harry Hall · 
+ Tom McKibbin · Matt Wallace\n🇪🇺 Europe: Francesco Molinari (captai
+ n) · Eugenio Chacarra · Jacob Skov Olesen · Nacho Elvira · Bernd Wies
+ berger · Nicolai Højgaard · Viktor Hovland · Alex Noren · David Puig
+  · Kristoffer Reitan\n📋 Fri and Sat: 4 foursomes and 4 fourballs each
+  day · Sun: 10 singles\n📺 UK: Sky Sports Golf\n⛳ Abu Dhabi Golf Clu
+ b
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1350,20 +1359,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:092417ed-1a36-4387-b1a9-73409cdb141a@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+DTSTAMP:20261228T044500Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270322T210000
 DTEND;TZID=America/New_York:20270322T230000
 SUMMARY:⛳ 🖥️ 🏆 TGL Finals – SoFi Cup · Match 1
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
- Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
-DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Matc
- h 1\n🇬🇧 UK start: Tue 23 Mar\, 01:00\n🕘 US: Mon 22 Mar\, 9pm ET\n
- 👥 Teams TBC (decided by the semi-finals on 16 Mar)\n📺 UK: Sky Sports
-  Golf (TBC) · US TV: TBC\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
+ ed States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach
+  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Cente
+ r":geo:26.841,-80.106
+DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Mat
+ ch 1\n🇬🇧 UK start: Tue 23 Mar\, 01:00\n🕘 US: Mon 22 Mar\, 9pm ET
+ \n👥 Teams TBC (decided by the semi-finals on 16 Mar)\n📺 UK: Sky Spo
+ rts Golf (TBC) · US TV: ESPN2 (Sporting News)\n⛳ SoFi Center\, Palm Be
+ ach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1419,17 +1429,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c390faf5-d866-4953-8b6c-87abf7fa38d9@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T210000
 SUMMARY:⛳ 🖥️ 🏆 TGL Finals – SoFi Cup · Match 2
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Matc
- h 2\n🇬🇧 UK start: Tue 23 Mar\, 23:00\n🕘 US: Tue 23 Mar\, 7pm ET\n
- 👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) · US TV: TBC\n⛳ SoFi Cen
- ter\, Palm Beach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
+ ed States
+DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Mat
+ ch 2\n🇬🇧 UK start: Tue 23 Mar\, 23:00\n🕘 US: Tue 23 Mar\, 7pm ET
+ \n👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) · US TV: ESPN (Sporting
+  News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1440,17 +1450,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:10e57af3-56ab-4955-be30-cb46f0c13858@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270323T210000
 DTEND;TZID=America/New_York:20270323T230000
 SUMMARY:⛳ 🖥️ 🏆 TGL Finals – SoFi Cup · Match 3 (if needed)
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Matc
- h 3\, only if the series is 1-1\n🇬🇧 UK start: Wed 24 Mar\, 01:00\n
- 🕘 US: Tue 23 Mar\, 9pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (TB
- C) · US TV: TBC\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
+ ed States
+DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Mat
+ ch 3\, only if the series is 1-1\n🇬🇧 UK start: Wed 24 Mar\, 01:00\n
+ 🕘 US: Tue 23 Mar\, 9pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (T
+ BC) · US TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\
+ , FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1461,17 +1472,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c757fdd9-d184-4b60-a8a5-6797536cae1e@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270301T190000
 DTEND;TZID=America/New_York:20270301T210000
 SUMMARY:⛳ 🖥️ TGL Play-in · 4th vs 5th
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
-DESCRIPTION:🏌️ TGL presented by SoFi · Postseason play-in (4th vs 5th
-  in the SoFi Cup standings)\n🇬🇧 UK start: Tue 2 Mar\, 00:00\n🕘 US
- : Mon 1 Mar\, 7pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) · US
-  TV: TBC\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
+ ed States
+DESCRIPTION:🏌️ TGL presented by SoFi · Postseason play-in (4th vs 5t
+ h in the SoFi Cup standings)\n🇬🇧 UK start: Tue 2 Mar\, 00:00\n🕘 
+ US: Mon 1 Mar\, 7pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) ·
+  US TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1482,17 +1493,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6491863-9641-4d3a-965b-986444fbcc72@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270316T190000
 DTEND;TZID=America/New_York:20270316T210000
 SUMMARY:⛳ 🖥️ TGL Semi-final 1
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
+ ed States
 DESCRIPTION:🏌️ TGL presented by SoFi · Postseason semi-final\n🇬
- 🇧 UK start: Tue 16 Mar\, 23:00\n🕘 US: Tue 16 Mar\, 7pm ET\n👥 Team
- s TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US T
- V: TBC\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+ 🇧 UK start: Tue 16 Mar\, 23:00\n🕘 US: Tue 16 Mar\, 7pm ET\n👥 Tea
+ ms TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US
+  TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1503,17 +1514,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6d221553-f680-4df1-b992-047cd2ea8303@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:0
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270316T210000
 DTEND;TZID=America/New_York:20270316T230000
 SUMMARY:⛳ 🖥️ TGL Semi-final 2
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
- d States
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
+ ed States
 DESCRIPTION:🏌️ TGL presented by SoFi · Postseason semi-final\n🇬
- 🇧 UK start: Wed 17 Mar\, 01:00\n🕘 US: Tue 16 Mar\, 9pm ET\n👥 Team
- s TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US T
- V: TBC\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+ 🇧 UK start: Wed 17 Mar\, 01:00\n🕘 US: Tue 16 Mar\, 9pm ET\n👥 Tea
+ ms TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US
+  TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

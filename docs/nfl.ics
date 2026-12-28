@@ -878,18 +878,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46457653-7ef3-4a1a-bc28-b4036c987aba@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T163000
 SUMMARY:🏈 🗽 Giants @ Cowboys ⭐
 LOCATION:AT&T Stadium\n1 AT&T Way\, Arlington\, TX 76011\, United States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 AT&T Way, Arlington, TX 
- 76011, United States";X-APPLE-RADIUS=300;X-TITLE="AT&T Stadium":geo:32.747
- 3,-97.0945
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 18:00\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ AT
- &T Stadium\, Arlington\, TX\n🗽 New York Giants (away) @ ⭐ Dallas Cowb
- oys (home)
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 AT&T Way, Arlington, TX
+  76011, United States";X-APPLE-RADIUS=300;X-TITLE="AT&T Stadium":geo:32.7
+ 473,-97.0945
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 18:00\
+ n📺 US TV: FOX\n📺 UK live: 5 Action (Channel 5) · every game on DAZ
+ N NFL Game Pass\n🏟️ AT&T Stadium\, Arlington\, TX\n🗽 New York Gia
+ nts (away) @ ⭐ Dallas Cowboys (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -992,19 +993,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8abd3c69-8729-4216-93aa-931890944dab@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270103T162500
 DTEND;TZID=America/New_York:20270103T195500
 SUMMARY:🏈 🦁 Lions @ Bears 🐻
-LOCATION:Soldier Field\n1410 Special Olympics Dr\, Chicago\, IL 60605\, Uni
- ted States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1410 Special Olympics Dr, 
- Chicago, IL 60605, United States";X-APPLE-RADIUS=300;X-TITLE="Soldier Fiel
- d":geo:41.8623,-87.6167
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ So
- ldier Field\, Chicago\, IL\n🦁 Detroit Lions (away) @ 🐻 Chicago Bears
-  (home)
+LOCATION:Soldier Field\n1410 Special Olympics Dr\, Chicago\, IL 60605\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1410 Special Olympics Dr,
+  Chicago, IL 60605, United States";X-APPLE-RADIUS=300;X-TITLE="Soldier Fi
+ eld":geo:41.8623,-87.6167
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\
+ n📺 US TV: FOX\n📺 UK live: Channel 5 · every game on DAZN NFL Game 
+ Pass\n🏟️ Soldier Field\, Chicago\, IL\n🦁 Detroit Lions (away) @ 
+ 🐻 Chicago Bears (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1015,20 +1017,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2710a37-ec8a-46eb-b356-25c7aa9741bb@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+DTSTAMP:20261228T044500Z
+SEQUENCE:2
 DTSTART;TZID=America/New_York:20270103T162500
 DTEND;TZID=America/New_York:20270103T195500
 SUMMARY:🏈 🦅 Eagles @ 49ers ⛏️
-LOCATION:Levi's Stadium\n4900 Marie P DeBartolo Way\, Santa Clara\, CA 9505
- 4\, United States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4900 Marie P DeBartolo Way
- , Santa Clara, CA 95054, United States";X-APPLE-RADIUS=300;X-TITLE="Levi's
-  Stadium":geo:37.403,-121.97
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\n
- 📺 US TV: FOX\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Le
- vi's Stadium\, Santa Clara\, CA\n🦅 Philadelphia Eagles (away) @ ⛏️ 
- San Francisco 49ers (home)
+LOCATION:Levi's Stadium\n4900 Marie P DeBartolo Way\, Santa Clara\, CA 950
+ 54\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4900 Marie P DeBartolo Wa
+ y, Santa Clara, CA 95054, United States";X-APPLE-RADIUS=300;X-TITLE="Levi
+ 's Stadium":geo:37.403,-121.97
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\
+ n📺 US TV: FOX\n📺 UK live: Sky Sports NFL (TBC\, listings disagree) 
+ · every game on DAZN NFL Game Pass\n🏟️ Levi's Stadium\, Santa Clara
+ \, CA\n🦅 Philadelphia Eagles (away) @ ⛏️ San Francisco 49ers (home
+ )
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1039,19 +1042,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:262e92c7-629a-43f1-a384-49e3b89f6144@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20261228T044500Z
+SEQUENCE:1
 DTSTART;TZID=America/New_York:20270104T201500
 DTEND;TZID=America/New_York:20270104T234500
 SUMMARY:🏈 🤠 Texans @ Packers 🧀
-LOCATION:Lambeau Field\n1265 Lombardi Ave\, Green Bay\, WI 54304\, United S
- tates
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1265 Lombardi Ave, Green B
- ay, WI 54304, United States";X-APPLE-RADIUS=300;X-TITLE="Lambeau Field":ge
- o:44.5013,-88.0622
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Tue 05 Jan\, 01:15\n
- 📺 US TV: ESPN · Monday Night Football\n🇬🇧 UK: every game on DAZN
-  NFL Game Pass\n🏟️ Lambeau Field\, Green Bay\, WI\n🤠 Houston Texan
- s (away) @ 🧀 Green Bay Packers (home)
+LOCATION:Lambeau Field\n1265 Lombardi Ave\, Green Bay\, WI 54304\, United 
+ States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1265 Lombardi Ave, Green 
+ Bay, WI 54304, United States";X-APPLE-RADIUS=300;X-TITLE="Lambeau Field":
+ geo:44.5013,-88.0622
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Tue 05 Jan\, 01:15\
+ n📺 US TV: ESPN · Monday Night Football\n📺 UK live: Sky Sports NFL 
+ & Main Event · every game on DAZN NFL Game Pass\n🏟️ Lambeau Field\,
+  Green Bay\, WI\n🤠 Houston Texans (away) @ 🧀 Green Bay Packers (hom
+ e)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1062,20 +1067,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fa2833-9de2-40bf-9b19-1930414b34b7@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:2
+DTSTAMP:20261228T044500Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T200000
 SUMMARY:🏈 🎖️ Commanders @ Jaguars 🐾
-LOCATION:EverBank Stadium\n1 EverBank Stadium Dr\, Jacksonville\, FL 32202\
- , United States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 EverBank Stadium Dr, Jac
- ksonville, FL 32202, United States";X-APPLE-RADIUS=300;X-TITLE="EverBank S
- tadium":geo:30.3239,-81.6373
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sat 02 Jan\, 21:30\n
- 📺 US TV: NBC\n🇬🇧 UK: every game on DAZN NFL Game Pass\n🏟️ Ev
- erBank Stadium\, Jacksonville\, FL\n🎖️ Washington Commanders (away) @
-  🐾 Jacksonville Jaguars (home)
+LOCATION:EverBank Stadium\n1 EverBank Stadium Dr\, Jacksonville\, FL 32202
+ \, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 EverBank Stadium Dr, Ja
+ cksonville, FL 32202, United States";X-APPLE-RADIUS=300;X-TITLE="EverBank
+  Stadium":geo:30.3239,-81.6373
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sat 02 Jan\, 21:30\
+ n📺 US TV: NBC\n📺 UK live: Sky Sports NFL (TBC\, listings disagree) 
+ · every game on DAZN NFL Game Pass\n🏟️ EverBank Stadium\, Jacksonvi
+ lle\, FL\n🎖️ Washington Commanders (away) @ 🐾 Jacksonville Jaguar
+ s (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1110,20 +1116,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:202bb06d-83e7-49dd-8d71-4468b96a8651@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:2
+DTSTAMP:20261228T044500Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20270103T202000
 DTEND;TZID=America/New_York:20270103T235000
 SUMMARY:🏈 🐴 Broncos @ Patriots 🇺🇸
-LOCATION:Gillette Stadium\n1 Patriot Pl\, Foxborough\, MA 02035\, United St
- ates
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Patriot Pl, Foxborough, 
- MA 02035, United States";X-APPLE-RADIUS=300;X-TITLE="Gillette Stadium":geo
- :42.0909,-71.2643
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Mon 04 Jan\, 01:20\n
- 📺 US TV: NBC · Sunday Night Football\n🇬🇧 UK: every game on DAZN 
- NFL Game Pass\n🏟️ Gillette Stadium\, Foxborough\, MA\n🐴 Denver Bro
- ncos (away) @ 🇺🇸 New England Patriots (home)
+LOCATION:Gillette Stadium\n1 Patriot Pl\, Foxborough\, MA 02035\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Patriot Pl, Foxborough,
+  MA 02035, United States";X-APPLE-RADIUS=300;X-TITLE="Gillette Stadium":g
+ eo:42.0909,-71.2643
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Mon 04 Jan\, 01:20\
+ n📺 US TV: NBC · Sunday Night Football\n📺 UK live: Sky Sports NFL &
+  Main Event · every game on DAZN NFL Game Pass\n🏟️ Gillette Stadium
+ \, Foxborough\, MA\n🐴 Denver Broncos (away) @ 🇺🇸 New England Pat
+ riots (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
