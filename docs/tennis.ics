@@ -51,21 +51,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94BFCF6F-8B47-4ECD-930F-812B9BA1CB8E
-DTSTAMP:20261228T044500Z
-SEQUENCE:4
+DTSTAMP:20261229T044541Z
+SEQUENCE:5
 DTSTART:20261228T163000Z
 DTEND:20261228T180000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇪🇸 Alcaraz vs Musetti 
  🇮🇹
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, 
- first match\n🇬🇧 UK start: Mon 28 Dec\, 16:30 (7:30pm Riyadh)\n🎾 
- Carlos Alcaraz 🇪🇸 vs Lorenzo Musetti 🇮🇹 (beat Medvedev 7-5 6-
- 3)\n⏭️ Next: Djokovic vs Zverev\, not before 18:00 UK\n👑 Field: Ca
- rlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩
- 🇪 · Daniil Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮
- 🇹\n🗓️ Tue 29 Dec: rest day\n📺 UK: Netflix\n🏟️ ANB Arena\,
-  Riyadh
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, f
+ irst match\n🇬🇧 UK start: Mon 28 Dec\, 16:30 (7:30pm Riyadh)\n🎾 Ca
+ rlos Alcaraz 🇪🇸 vs Lorenzo Musetti 🇮🇹 (beat Medvedev 7-5 6-3)\
+ n✅ Result: Musetti won 6-4 7-5 and plays Djokovic in the final\n👑 Fie
+ ld: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev
+  🇩🇪 · Daniil Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 
+ 🇮🇹\n🗓️ Tue 29 Dec: rest day\n📺 UK: Netflix\n🏟️ ANB Aren
+ a\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -76,19 +76,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14BC18A2-E6D6-487C-BFC1-3B90A5521401
-DTSTAMP:20261228T044500Z
-SEQUENCE:4
+DTSTAMP:20261229T044541Z
+SEQUENCE:5
 DTSTART:20261230T163000Z
 DTEND:20261230T180000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – 3rd-place match 🥉
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam 3rd place 🥉: 🇪🇸 Alcaraz v
+ s Zverev 🇩🇪
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\, first matc
- h\n🇬🇧 UK start: Wed 30 Dec\, 16:30 (7:30pm Riyadh)\n🥉 The losers
-  of Alcaraz vs Musetti and Djokovic vs Zverev\n⏭️ Next: the Final\, n
- ot before 18:00 UK\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djokovic
-  🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casper Ruud 
- 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Arena
- \, Riyadh
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\, first match
+ \n🇬🇧 UK start: Wed 30 Dec\, 16:30 (7:30pm Riyadh)\n🥉 Carlos Alcar
+ az 🇪🇸 (lost to Musetti 4-6 5-7) vs Alexander Zverev 🇩🇪 (lost t
+ o Djokovic 3-6 4-6)\n⏭️ Next: the Final\, Musetti vs Djokovic\, not be
+ fore 18:00 UK\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷
+ 🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casper Ruud 🇳
+ 🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Arena\, Ri
+ yadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -482,20 +484,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b60ec6a3-1a7e-46c1-bf2c-9dc49a06787e@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:2
+DTSTAMP:20261229T044541Z
+SEQUENCE:3
 DTSTART:20261228T180000Z
 DTEND:20261228T193000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇷🇸 Djokovic vs Zverev 
  🇩🇪
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, 
- second match\n🇬🇧 UK start: Mon 28 Dec\, not before 18:00 (9pm Riyad
- h) · after the Alcaraz semi-final\n🎾 Novak Djokovic 🇷🇸 vs Alexa
- nder Zverev 🇩🇪 (beat Ruud 7-6 6-3)\n👑 Field: Carlos Alcaraz 🇪
- 🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Me
- dvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netf
- lix\n🏟️ ANB Arena\, Riyadh
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, s
+ econd match\n🇬🇧 UK start: Mon 28 Dec\, not before 18:00 (9pm Riyadh)
+  · after the Alcaraz semi-final\n🎾 Novak Djokovic 🇷🇸 vs Alexande
+ r Zverev 🇩🇪 (beat Ruud 7-6 6-3)\n✅ Result: Djokovic won 6-3 6-4 an
+ d plays Musetti in the final\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak
+  Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casp
+ er Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ AN
+ B Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -506,19 +509,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97d62b8e-504c-4753-9919-291a7a92b31f@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:2
+DTSTAMP:20261229T044541Z
+SEQUENCE:3
 DTSTART:20261230T180000Z
 DTEND:20261230T200000Z
-SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam – Final 🏆
+SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam Final 🏆: 🇮🇹 Musetti vs Dj
+ okovic 🇷🇸
 LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
-DESCRIPTION:🏆 Exhibition · 🟦 Hard court · the Final\n🇬🇧 UK s
- tart: Wed 30 Dec\, not before 18:00 (9pm Riyadh) · after the 3rd-place m
- atch\n🏆 The winners of Alcaraz vs Musetti and Djokovic vs Zverev\n💰
-  $6 million to the winner · 🆕 a new champion is guaranteed\n👑 Fiel
- d: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev
-  🇩🇪 · Daniil Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 
- 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
+DESCRIPTION:🏆 Exhibition · 🟦 Hard court · the Final\n🇬🇧 UK st
+ art: Wed 30 Dec\, not before 18:00 (9pm Riyadh) · after the 3rd-place mat
+ ch\n🏆 Lorenzo Musetti 🇮🇹 (beat Medvedev and Alcaraz) vs Novak Djo
+ kovic 🇷🇸 (beat Zverev)\n💰 $6 million to the winner · 🆕 a new 
+ champion is guaranteed\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djoko
+ vic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casper Ruu
+ d 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Aren
+ a\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

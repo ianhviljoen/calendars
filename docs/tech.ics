@@ -50,25 +50,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5eba551-39bd-59c9-a445-acb8287b7b8a@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:3
+DTSTAMP:20261229T044541Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:💡 🎰 CES 2027 · Las Vegas
-LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 89
- 109
-DESCRIPTION:🎰 The world's biggest consumer-tech show · show floor 6–
- 9 Jan\n🗓️ Media days 4–5 Jan: CES Unveiled (Mon 4 Jan\, 00:00–03
- :00 UK Tue) · AMD\, LG\, Samsung press events\n📺 Also (UK time): Hise
- nse press event Tue 5 Jan 23:00 · ASUS online launch Tue 23:00 · ASUS R
- OG online Wed 6 Jan 03:00 · Kia Tue 21:00 · BMW M3 premiere Wed 15:15 
- · Sony is not there this year\n🎤 Keynotes (UK time): Waymo Wed 6 Jan 
- 02:30 · CTA + Warner Music Wed 16:30 · Qualcomm Wed 18:40 · Nvidia fir
- eside (Ian Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 01:00 · Tak
- e-Two (Strauss Zelnick) Thu 18:00\n🟩 Jensen Huang: invitation-only tal
- k reported for Tue 5 Jan 20:00–21:00 UK (noon PT\; The Information via 
- BigGo\, not confirmed by Nvidia)\n📡 Selected sessions: live.ces.tech\n
- 🔗 ces.tech
+LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
+ 09
+DESCRIPTION:🎰 The world's biggest consumer-tech show · show floor 6–9
+  Jan\n🗓️ Media days 4–5 Jan: CES Unveiled (Mon 4 Jan\, 00:00–03:0
+ 0 UK Tue) · AMD\, LG\, Samsung press events\n📺 Also (UK time): Hisense
+  press event Tue 5 Jan 23:00 · ASUS online launch Tue 23:00 · ASUS ROG o
+ nline Wed 6 Jan 03:00 · Kia Tue 21:00 · BMW M3 premiere Wed 15:15 · Son
+ y is not there this year\n🎤 Keynotes (UK time): Waymo Wed 6 Jan 02:30 
+ · CTA + Warner Music Wed 16:30 · Qualcomm Wed 18:40 · Nvidia fireside (
+ Ian Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 01:00 · Take-Two (S
+ trauss Zelnick) Thu 18:00\n➕ WPP (Cindy Rose) Wed 19:00\n🟩 Jensen Hua
+ ng: invitation-only talk reported for Tue 5 Jan 20:00–21:00 UK (noon PT\
+ ; The Information via BigGo\, not confirmed by Nvidia)\n📡 Selected sess
+ ions: live.ces.tech\n🔗 ces.tech
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -93,16 +93,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fb585ef-916d-5bfa-963b-2e2d6a0d15ff@claude-sports
-DTSTAMP:20261224T044518Z
-SEQUENCE:1
+DTSTAMP:20261229T044541Z
+SEQUENCE:2
 DTSTART:20270107T010000Z
 DTEND:20270107T023000Z
 SUMMARY:💡 💻 Lenovo Tech World at the Sphere (with Nvidia)
 LOCATION:Sphere\n255 Sands Ave\, Las Vegas\, NV 89169
-DESCRIPTION:💻 Lenovo CEO Yang Yuanqing's CES keynote\, with an Nvidia sp
- eaker · also Lisa Su (AMD)\, Lip-Bu Tan (Intel)\, Yann LeCun\, David Beck
- ham\n🇬🇧 UK: Thu 7 Jan\, 01:00 · 🇺🇸 Wed 6 Jan\, 5pm PT\n📡 L
- ivestream: live.ces.tech\, YouTube (likely)\n🔗 ces.tech/keynote
+DESCRIPTION:💻 Lenovo CEO Yang Yuanqing's CES keynote\, with Nvidia's Nic
+ k Parker · also Lisa Su (AMD)\, Lip-Bu Tan (Intel)\, Yann LeCun\, David B
+ eckham\n🇬🇧 UK: Thu 7 Jan\, 01:00 · 🇺🇸 Wed 6 Jan\, 5pm PT\n
+ 📡 Livestream: live.ces.tech\, YouTube (likely)\n🔗 ces.tech/keynote
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1040,36 +1040,37 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32f67de6-8c7a-43ea-8e8d-ae543a44b20c@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:5
+DTSTAMP:20261229T044541Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
 SUMMARY:💡 🔮 EST: xAI Grok 4.8+ release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/
- SpaceX\n📊 Kalshi 28 Dec: ~44–49% by 1 Jan · ~75–82% by 8 Jan (it 
- could come a few days before this date)\n🗣️ Musk on 24 Dec: now buil
- t on a bigger 1.8T model\, "at least a beta version" due "shortly after C
- hristmas" · three earlier dates passed\n🔄 I re-check the odds in the 
- daily run and move this to the real date once it's announced\n🔗 kalshi
- .com/markets/kxgrok
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Next Grok update (4.8 or higher) from xAI/Sp
+ aceX\n📊 Kalshi 29 Dec: ~15–19% by 1 Jan · ~57–58% by 8 Jan (public
+  release only\; a closed beta does not count)\n🗣️ Musk on 24 Dec: now
+  built on a bigger 1.8T model\, "at least a beta version" due "shortly aft
+ er Christmas" · 28 Dec: for now only a beta "within SpaceX\, Tesla and tr
+ usted partners"\, no public date (Tesla North)\n🔄 I re-check the odds i
+ n the daily run and move this to the real date once it's announced\n🔗 k
+ alshi.com/markets/kxgrok
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:5
+DTSTAMP:20261229T044541Z
+SEQUENCE:6
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:💡 🔮 EST: OpenAI next model (Astra 6.4+)
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or
-  higher)\n📊 Kalshi: ~40–41% by 1 Feb (28 Dec) · ~80–83% by 1 Mar 
- (24 Dec)\n🔄 I re-check the odds in the daily run and move this to the 
- real date once it's announced\n🔗 kalshi.com/markets/kxgpt
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
+ igher)\n📊 Kalshi: ~40–41% by 1 Feb (29 Dec) · ~80–83% by 1 Mar (24
+  Dec)\n🔄 I re-check the odds in the daily run and move this to the real
+  date once it's announced\n🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1093,18 +1094,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:4
+DTSTAMP:20261229T044541Z
+SEQUENCE:5
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:💡 🔮 EST: Anthropic Claude Fable 5.3+ release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or high
- er)\n📊 Kalshi: ~58–63% by 1 Feb (28 Dec) · on 22 Dec: ~13–22% by 
- 15 Jan · ~24–34% by 22 Jan · ~67–77% by 1 Mar\n🔄 I re-check the 
- odds in the daily run and move this to the real date once it's announced\
- n🔗 kalshi.com/markets/kxclaude
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
+ )\n📊 Kalshi: ~30–39% by 22 Jan · ~63–65% by 1 Feb (29 Dec) · on 2
+ 2 Dec: ~13–22% by 15 Jan · ~67–77% by 1 Mar\n🔄 I re-check the odds
+  in the daily run and move this to the real date once it's announced\n🔗
+  kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1287,18 +1288,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc70e03-f1d8-45a7-8ea1-f55b449e1f19@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:0
+DTSTAMP:20261229T044541Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:💡 🔮 EST: OpenAI GPT-6.3 Sol release
 LOCATION:
-DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predict
- ion-market odds pass 50%\n🤖 OpenAI's next 'Sol' model (6.3 or higher)\
- ; GPT-6.3 Astra came out on 11 Dec\, GPT-6.2 Sol is the current one\n📊
-  Kalshi 28 Dec: ~9–10% by 31 Dec · ~86–90% by 31 Jan\n🔄 I re-chec
- k the odds in the daily run and move this to the real date once it's anno
- unced\n🔗 kalshi.com/markets/kxgpt
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 OpenAI's next 'Sol' model (6.3 or higher)\; 
+ GPT-6.3 Astra came out on 11 Dec\, GPT-6.2 Sol is the current one\n📊 Ka
+ lshi 29 Dec: ~4–6% by 31 Dec · ~86–89% by 31 Jan\n🔄 I re-check the
+  odds in the daily run and move this to the real date once it's announced\
+ n🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

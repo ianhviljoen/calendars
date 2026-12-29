@@ -133,4 +133,23 @@ DESCRIPTION:🛰️ Mission: Vast-PAM-1 (Vast ISS Mission 1) · Low Earth O
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
+BEGIN:VEVENT
+UID:c6e0ad16-8a78-46bc-a693-fbbf5ea4db6f@claude-sports
+DTSTAMP:20261229T043256Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon Heavy · Dragonfly
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280706
+LOCATION:Launch Complex 39A\nKennedy Space Center\, FL\, USA
+DESCRIPTION:🛰️ Mission: Dragonfly · Heliocentric N/A\n🇬🇧 Date: 
+ Wed 05 Jul · launch time TBC\n⏳ To be determined\n🔁 Booster Unknown 
+ FH\n📺 Webcast: usually live on X (@SpaceX) and spacex.com · TBC\nℹ
+ ️ Dragonfly is NASA's 4th New Frontiers program mission that will send a
+  robotic rotorcraft to fly within the atmosphere of Saturn's moon Titan to
+  sample materials and determine surface composition i…\n🏟️ Launch C
+ omplex 39A\, Kennedy Space Center\, FL\, USA\n🔗 Source: The Space Devs 
+ Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+END:VEVENT
 END:VCALENDAR

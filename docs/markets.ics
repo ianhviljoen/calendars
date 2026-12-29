@@ -343,19 +343,22 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:be4b3d5f-df82-5584-b795-78c732bff740@claude-sports
-DTSTAMP:20261226T043832Z
-SEQUENCE:2
+DTSTAMP:20261229T044541Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:🇨🇳 🇺🇸 US–China trade truce expires
-DESCRIPTION:Tier 1: moves the whole market\nThe US–China trade truce now
-  runs to Sat 10 Jul 2027 (extended by 6 months from 10 Jan)\; a lapse wou
- ld revive higher tariffs.\n🔗 AP via abc7chicago.com and Al Jazeera (24
-  Dec 2026)\nAnnounced by US Treasury Secretary Bessent and Trade Represen
- tative Greer on 23 Dec\; confirmed by China's commerce ministry on 24 Dec
- .\nStill waiting for the formal US notices: the 178 Section 301 tariff ex
- clusions and the port-fee pause are only set until 9 Jan 2027\, and the e
- xport-control (Affiliates Rule) pause until 10 Jan 2027.
+DESCRIPTION:Tier 1: moves the whole market\nThe US–China trade truce now 
+ runs to Sat 10 Jul 2027 (extended by 6 months from 10 Jan)\; a lapse would
+  revive higher tariffs.\n🔗 AP via abc7chicago.com and Al Jazeera (24 De
+ c 2026)\nAnnounced by US Treasury Secretary Bessent and Trade Representati
+ ve Greer on 23 Dec\; confirmed by China's commerce ministry on 24 Dec.\nSt
+ ill waiting for the formal US notices: the 178 Section 301 tariff exclusio
+ ns are only set until 9 Jan 2027\, and the port-fee and export-control (Af
+ filiates Rule) pauses until 10 Jan 2027.\n⚠️ 27 Dec: Trump said China'
+ s planned farm purchases are "DEAD" because of the US chip-export bill\, a
+ nd China threatens countermeasures (Quartz). The truce date itself is unch
+ anged.
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -4998,24 +5001,49 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315ae138-af25-4a70-ab08-a05e0a487986@claude-sports
-DTSTAMP:20261227T043945Z
-SEQUENCE:0
+DTSTAMP:20261229T044541Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:🧩 🇺🇸 Deadline: Trump to sign chip-export bill
-DESCRIPTION:Tier 2: often matters\nLast day for Trump to sign or veto the E
- xport Controls Modernization Act (S. 6088): tighter limits on AI chips and
-  chipmaking tools for China\, so it can move Nvidia\, AMD\, ASML\, Applied
-  Materials and Lam. He said on 24 Dec that he will sign it\, so it may be 
- done earlier.\nPassed the House 331–0 and sent to him on 21 Dec\; 10 day
- s\, not counting Sundays\, ends 1 Jan (some reports say 2 Jan). US markets
-  are closed that day.\n🔗 govinfo.gov (S. 6088 bill status)\nAdded by da
- ily check on 27 Dec 2026
+SUMMARY:🧩 🇺🇸 Chip-export bill becomes law (unsigned)
+DESCRIPTION:Tier 2: often matters\nThe Export Controls Modernization Act (S
+ . 6088) becomes law without Trump's signature unless he vetoes it by today
+ : tighter limits on AI chips and chipmaking tools for China\, so it can mo
+ ve Nvidia\, AMD\, ASML\, Applied Materials and Lam. On 27 Dec he said he w
+ ill not sign it but will let it become law (on 24 Dec he had said he would
+  sign). China threatens countermeasures\, including rare-earth curbs.\nPas
+ sed the House 331–0 and sent to him on 21 Dec\; 10 days\, not counting S
+ undays\, ends 1 Jan (some reports say 2 Jan). US markets are closed that d
+ ay.\n🔗 govinfo.gov (S. 6088 bill status) · ABC News and Quartz (27–2
+ 8 Dec)\nAdded by daily check on 27 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Chip-export bill: last day for Trump to sign
+DESCRIPTION:Chip-export bill: becomes law unsigned unless vetoed
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a1e64ad-02ba-4f0f-bd6f-05c14806a3b3@claude-sports
+DTSTAMP:20261229T044541Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🇨🇳 🇺🇸 US pauses on China measures end unless extended
+DESCRIPTION:Tier 2: often matters\nLast day of the 178 Section 301 tariff e
+ xclusions for Chinese goods (until 11:59pm ET). The pause on port fees for
+  Chinese ships and the export-control (Affiliates Rule) pause end on Sun 1
+ 0 Jan.\nThe truce was extended to 10 Jul on 23 Dec\, but no formal US noti
+ ce extending these three was found on 29 Dec. A lapse would raise import c
+ osts and tension with China. US markets are closed at the weekend\, so any
+  reaction comes on Mon 11 Jan.\n🔗 govinfo.gov (Federal Register\, 10 No
+ v 2026: 91 FR 72609–72611)\nAdded by daily check on 29 Dec 2026
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US pauses on China measures end unless extended
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
