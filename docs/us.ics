@@ -1,0 +1,319 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🇺🇸 US Dates
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:b7243471-26cd-4911-9247-bf0d7df922ba@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🇺🇸 🎆 New Year's Day
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n🔗 opm.gov dates vi
+ a ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:75c609ee-b4f0-43df-b973-668dcdaf4536@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:🇺🇸 ✊ Martin Luther King Jr. Day
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n🔗 opm.gov dates vi
+ a ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cfd16edd-d687-464e-a6b6-adc39432aabf@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:🇺🇸 🏛️ Presidents' Day (Washington's Birthday)
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n🔗 opm.gov dates vi
+ a ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:003df3bf-9421-4a0a-b4ac-eac6af92663e@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:🇺🇸 🎖️ Memorial Day
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n☀️ Unofficial sta
+ rt of summer\n🔗 opm.gov dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:165923c5-450c-4a02-a0c6-9cca2ebd9365@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:🇺🇸 ✊🏿 Juneteenth (day off)
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 Gove
+ rnment offices closed (including USCIS)\n📅 The holiday itself is Sat 19
+  Jun\n🔗 opm.gov dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6831e56a-2825-4a08-86a3-33d219087a20@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:🇺🇸 🎆 Independence Day · 4th of July
+DESCRIPTION:🎆 The day itself is a Sunday\, so the day off is Mon 5 Jul\n
+ 🔗 opm.gov dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afd7e70d-cc14-454c-b211-fb3a98f4af85@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:🇺🇸 🎆 Independence Day (day off)
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n🔗 opm.gov dates vi
+ a ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6be29524-7879-4bc3-9174-ae642fb651e9@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:🇺🇸 🛠️ Labor Day
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n🍂 Unofficial end o
+ f summer\n🔗 opm.gov dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9d43732-2eb5-4703-88a7-57eb87ef1574@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:🇺🇸 🧭 Columbus Day / Indigenous Peoples' Day
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market open as normal\n
+ 📪 No post and government offices closed (including USCIS)\n🔗 opm.gov
+  dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d93195b0-51ae-44d9-89d0-053e27992185@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:🇺🇸 🎖️ Veterans Day
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market open as normal\n
+ 📪 No post and government offices closed (including USCIS)\n🔗 opm.gov
+  dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9074f7cb-124d-41a8-bcd1-ef38b9c3e7c8@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:🇺🇸 🦃 Thanksgiving
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 No p
+ ost and government offices closed (including USCIS)\n🏈 NFL games all da
+ y\n🔗 opm.gov dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f046133e-640b-4ce9-919e-e9215de0c197@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:🇺🇸 🎄 Christmas (day off)
+DESCRIPTION:🏛️ Federal holiday\n📈 US stock market closed\n📪 Gove
+ rnment offices closed (including USCIS)\n📅 Christmas Day itself is a Sa
+ turday\n🔗 opm.gov dates via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e661bdf-083e-4678-9d69-12323d6e0849@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:🇺🇸 🎆 New Year's Day 2028 (day off)
+DESCRIPTION:🏛️ Federal holiday\n🏛️ For federal offices\, because 
+ 1 Jan is a Saturday\n📈 US stock market open as normal\n🔗 opm.gov dat
+ es via ustax.tools and fedpayscale.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32bdb33e-2469-4213-bb5e-6126e1c96d2c@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280118
+SUMMARY:🇺🇸 ✊ Martin Luther King Jr. Day
+DESCRIPTION:🏛️ Federal holiday\n📪 No post and government offices cl
+ osed (including USCIS)\n🔗 opm.gov dates via ustax.tools and fedpayscale
+ .org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9fc96c6-ce69-42bb-acd6-891a71fb24c9@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:🇺🇸 🦫 Groundhog Day
+DESCRIPTION:ℹ️ Will he see his shadow? Punxsutawney\, Pennsylvania
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:543df906-d82f-4611-9ee6-bb7852e6c55e@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:🇺🇸 💐 Mother's Day (US)
+DESCRIPTION:ℹ️ Second Sunday in May: not the same date as UK Mothering 
+ Sunday (7 March)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69908044-a408-490b-a140-0ac471f7404f@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:🇺🇸 👔 Father's Day
+DESCRIPTION:ℹ️ Third Sunday in June\, the same day as the UK
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96e70a5b-889e-4e0a-9d30-b56b66fe59d2@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:🇺🇸 🛍️ Black Friday
+DESCRIPTION:ℹ️ Big sales · US stock market closes early\, at 1pm ET / 
+ 18:00 UK
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3cffebbc-618c-4836-adf6-8dd4ae4631a1@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271130
+SUMMARY:🇺🇸 💻 Cyber Monday
+DESCRIPTION:ℹ️ Online sales day
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f34597d3-4f28-4624-83d0-9eb706669012@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🇺🇸 💵 US Tax Day
+DESCRIPTION:💵 Main federal deadline to file and pay for 2026\, or to ask
+  for an extension\n🔗 irs.gov · wealthvieu.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US Tax Day in 7 days
+TRIGGER:-P6DT15H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b57645-7b64-451f-ad77-cd8a31cac136@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:🇺🇸 💵 Extended US tax returns due
+DESCRIPTION:💵 Last day for 2026 returns that got an extension (the tax i
+ tself was due on 15 April)\n🔗 irs.gov · wealthvieu.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:257ddb92-a5b0-4f95-a103-78239534e97a@claude-sports
+DTSTAMP:20261230T142621Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:🇺🇸 🗳️ Election Day
+DESCRIPTION:🗳️ Governor: Kentucky and Mississippi · state legislature
+ s: Virginia and New Jersey\n🌆 Mayors include Philadelphia\n🔗 wikiped
+ ia.org (2027 US electoral calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cb97d93b-1557-4f38-b901-d555b5a1b741@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:🇺🇸 🕐 US clocks go forward
+DESCRIPTION:🕐 The UK does not change until Sun 28 Mar\n📈 US markets o
+ pen at 13:30 UK instead of 14:30\, and close at 20:00\, from Mon 15 to Fri
+  26 Mar (closed Good Friday\, 26 Mar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US clocks change tonight
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c0b1d676-cb57-4a33-bead-b1552ef6ef51@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:🇺🇸 🕐 US clocks go back
+DESCRIPTION:🕐 US markets are back to 14:30–21:00 UK from Mon 8 Nov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
