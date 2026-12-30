@@ -245,16 +245,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05c25701-f570-5301-b6d3-ca98e85763c9@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+DTSTAMP:20261230T044040Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:🎤 📱 CES 2027 (Las Vegas)
 LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
  09
 DESCRIPTION:Tier 2: often matters\nConsumer Electronics Show 6–9 Jan: AI 
- and chip news can move tech stocks. Nvidia's Jensen Huang reported to atte
- nd as a guest (no keynote listed).\n🔗 ces.tech
+ and chip news can move tech stocks. Nvidia's Jensen Huang is reported to g
+ ive a livestreamed talk on Tue 5 Jan\, 3–4pm ET / 20:00–21:00 UK (Game
+ sBeat\, 29 Dec\; not on Nvidia's own page yet).\n🔗 ces.tech
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -5001,8 +5002,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315ae138-af25-4a70-ab08-a05e0a487986@claude-sports
-DTSTAMP:20261229T044541Z
-SEQUENCE:1
+DTSTAMP:20261230T044040Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🧩 🇺🇸 Chip-export bill becomes law (unsigned)
@@ -5014,8 +5015,11 @@ DESCRIPTION:Tier 2: often matters\nThe Export Controls Modernization Act (S
   sign). China threatens countermeasures\, including rare-earth curbs.\nPas
  sed the House 331–0 and sent to him on 21 Dec\; 10 days\, not counting S
  undays\, ends 1 Jan (some reports say 2 Jan). US markets are closed that d
- ay.\n🔗 govinfo.gov (S. 6088 bill status) · ABC News and Quartz (27–2
- 8 Dec)\nAdded by daily check on 27 Dec 2026
+ ay.\nDeadlines it would set\, counted from 1 Jan (reported\, not official)
+ : 2 Mar rules on cloud access to chips · 1 Apr chipmaking-equipment list 
+ · 31 May US controls on that equipment (chipsact.com\, datastudios.org).\
+ n🔗 govinfo.gov (S. 6088 bill status) · ABC News and Quartz (27–28 De
+ c)\nAdded by daily check on 27 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -5026,8 +5030,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1e64ad-02ba-4f0f-bd6f-05c14806a3b3@claude-sports
-DTSTAMP:20261229T044541Z
-SEQUENCE:0
+DTSTAMP:20261230T044040Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:🇨🇳 🇺🇸 US pauses on China measures end unless extended
@@ -5035,10 +5039,11 @@ DESCRIPTION:Tier 2: often matters\nLast day of the 178 Section 301 tariff e
  xclusions for Chinese goods (until 11:59pm ET). The pause on port fees for
   Chinese ships and the export-control (Affiliates Rule) pause end on Sun 1
  0 Jan.\nThe truce was extended to 10 Jul on 23 Dec\, but no formal US noti
- ce extending these three was found on 29 Dec. A lapse would raise import c
- osts and tension with China. US markets are closed at the weekend\, so any
-  reaction comes on Mon 11 Jan.\n🔗 govinfo.gov (Federal Register\, 10 No
- v 2026: 91 FR 72609–72611)\nAdded by daily check on 29 Dec 2026
+ ce extending these three was reported by 29 Dec (Tradlinx\, Transpacbound)
+ . A lapse would raise import costs and tension with China. US markets are 
+ closed at the weekend\, so any reaction comes on Mon 11 Jan.\n🔗 govinfo
+ .gov (Federal Register\, 10 Nov 2026: 91 FR 72609–72611)\nAdded by daily
+  check on 29 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

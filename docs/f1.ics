@@ -104,8 +104,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:235c361f-551e-47a4-a21b-ba624d4bb1a0@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20270319T133000Z
 DTEND:20270319T143000Z
 SUMMARY:🏎️ 🇸🇦 Saudi Arabian GP – Practice 1
@@ -117,14 +117,15 @@ DESCRIPTION:🏁 Formula 1 · Round 2 of 24\n🇬🇧 UK time: Fri 19 Mar\,
   Corniche Circuit\n⚠️ Could move: F1 and the FIA are reported to be co
  nsidering a swap\, with Saudi Arabia going to the 5 Dec weekend and Qatar 
  to 21 Mar\, because of the Middle East conflict (AutoRacer via SportBible\
- , 28 Dec). Nothing decided
+ , 28 Dec). Nothing decided: on 29 Dec an F1 spokesperson said the calendar
+  "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8104efc3-9dd7-4da9-8f9e-7fd819f00848@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20270319T170000Z
 DTEND:20270319T180000Z
 SUMMARY:🏎️ 🇸🇦 Saudi Arabian GP – Practice 2
@@ -136,14 +137,15 @@ DESCRIPTION:🏁 Formula 1 · Round 2 of 24\n🇬🇧 UK time: Fri 19 Mar\,
   Corniche Circuit\n⚠️ Could move: F1 and the FIA are reported to be co
  nsidering a swap\, with Saudi Arabia going to the 5 Dec weekend and Qatar 
  to 21 Mar\, because of the Middle East conflict (AutoRacer via SportBible\
- , 28 Dec). Nothing decided
+ , 28 Dec). Nothing decided: on 29 Dec an F1 spokesperson said the calendar
+  "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:99568765-071c-4101-815b-9d0aaa382205@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20270320T133000Z
 DTEND:20270320T143000Z
 SUMMARY:🏎️ 🇸🇦 Saudi Arabian GP – Practice 3
@@ -155,14 +157,15 @@ DESCRIPTION:🏁 Formula 1 · Round 2 of 24\n🇬🇧 UK time: Sat 20 Mar\,
   Corniche Circuit\n⚠️ Could move: F1 and the FIA are reported to be co
  nsidering a swap\, with Saudi Arabia going to the 5 Dec weekend and Qatar 
  to 21 Mar\, because of the Middle East conflict (AutoRacer via SportBible\
- , 28 Dec). Nothing decided
+ , 28 Dec). Nothing decided: on 29 Dec an F1 spokesperson said the calendar
+  "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:965e8362-8204-4fec-9a6a-5735e1ee9a71@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20270320T170000Z
 DTEND:20270320T180000Z
 SUMMARY:🏎️ 🇸🇦 Saudi Arabian GP – Qualifying ⏱️
@@ -174,7 +177,8 @@ DESCRIPTION:🏁 Formula 1 · Round 2 of 24\n🇬🇧 UK time: Sat 20 Mar\,
   Corniche Circuit\n⚠️ Could move: F1 and the FIA are reported to be co
  nsidering a swap\, with Saudi Arabia going to the 5 Dec weekend and Qatar 
  to 21 Mar\, because of the Middle East conflict (AutoRacer via SportBible\
- , 28 Dec). Nothing decided
+ , 28 Dec). Nothing decided: on 29 Dec an F1 spokesperson said the calendar
+  "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -185,8 +189,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70a3a48c-76de-4e26-956e-fc8e16bb844b@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20270321T180000Z
 DTEND:20270321T200000Z
 SUMMARY:🏎️ 🇸🇦 Saudi Arabian GP – Race 🏁
@@ -198,7 +202,8 @@ DESCRIPTION:🏁 Formula 1 · Round 2 of 24\n🇬🇧 UK time: Sun 21 Mar\,
   Corniche Circuit\n⚠️ Could move: F1 and the FIA are reported to be co
  nsidering a swap\, with Saudi Arabia going to the 5 Dec weekend and Qatar 
  to 21 Mar\, because of the Middle East conflict (AutoRacer via SportBible\
- , 28 Dec). Nothing decided
+ , 28 Dec). Nothing decided: on 29 Dec an F1 spokesperson said the calendar
+  "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2065,8 +2070,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8004acae-27dc-4a28-b42f-0d0c1bcc0868@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20271203T133000Z
 DTEND:20271203T143000Z
 SUMMARY:🏎️ 🇶🇦 Qatar GP – Practice
@@ -2078,14 +2083,15 @@ DESCRIPTION:🏁 Formula 1 · Round 23 of 24 · Sprint weekend\n🇬🇧 UK
   F1\n🏟️ Lusail International Circuit\n⚠️ Could move: F1 and the F
  IA are reported to be considering a swap\, with Saudi Arabia going to the 
  5 Dec weekend and Qatar to 21 Mar\, because of the Middle East conflict (A
- utoRacer via SportBible\, 28 Dec). Nothing decided
+ utoRacer via SportBible\, 28 Dec). Nothing decided: on 29 Dec an F1 spokes
+ person said the calendar "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:73fbcd65-bc0b-4093-aa53-e77b4ec8bc86@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20271203T170000Z
 DTEND:20271203T174500Z
 SUMMARY:🏎️ 🇶🇦 Qatar GP – Sprint Qualifying ⏱️
@@ -2097,7 +2103,8 @@ DESCRIPTION:🏁 Formula 1 · Round 23 of 24 · Sprint weekend\n🇬🇧 UK
   F1\n🏟️ Lusail International Circuit\n⚠️ Could move: F1 and the F
  IA are reported to be considering a swap\, with Saudi Arabia going to the 
  5 Dec weekend and Qatar to 21 Mar\, because of the Middle East conflict (A
- utoRacer via SportBible\, 28 Dec). Nothing decided
+ utoRacer via SportBible\, 28 Dec). Nothing decided: on 29 Dec an F1 spokes
+ person said the calendar "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2108,8 +2115,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:430b44a5-8961-4c30-a035-79a36295a4fa@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20271204T143000Z
 DTEND:20271204T153000Z
 SUMMARY:🏎️ 🇶🇦 Qatar GP – Sprint ⚡
@@ -2121,7 +2128,8 @@ DESCRIPTION:🏁 Formula 1 · Round 23 of 24 · Sprint weekend\n🇬🇧 UK
   F1\n🏟️ Lusail International Circuit\n⚠️ Could move: F1 and the F
  IA are reported to be considering a swap\, with Saudi Arabia going to the 
  5 Dec weekend and Qatar to 21 Mar\, because of the Middle East conflict (A
- utoRacer via SportBible\, 28 Dec). Nothing decided
+ utoRacer via SportBible\, 28 Dec). Nothing decided: on 29 Dec an F1 spokes
+ person said the calendar "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2132,8 +2140,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f2319103-b81a-42c1-9e20-9b17569be66c@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20271204T180000Z
 DTEND:20271204T190000Z
 SUMMARY:🏎️ 🇶🇦 Qatar GP – Qualifying ⏱️
@@ -2145,7 +2153,8 @@ DESCRIPTION:🏁 Formula 1 · Round 23 of 24 · Sprint weekend\n🇬🇧 UK
   F1\n🏟️ Lusail International Circuit\n⚠️ Could move: F1 and the F
  IA are reported to be considering a swap\, with Saudi Arabia going to the 
  5 Dec weekend and Qatar to 21 Mar\, because of the Middle East conflict (A
- utoRacer via SportBible\, 28 Dec). Nothing decided
+ utoRacer via SportBible\, 28 Dec). Nothing decided: on 29 Dec an F1 spokes
+ person said the calendar "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2156,8 +2165,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aacfc572-9d2e-4602-8384-bda5f931ec6f@claude-sports
-SEQUENCE:1
-DTSTAMP:20261229T044541Z
+SEQUENCE:2
+DTSTAMP:20261230T044040Z
 DTSTART:20271205T160000Z
 DTEND:20271205T180000Z
 SUMMARY:🏎️ 🇶🇦 Qatar GP – Race 🏁
@@ -2169,7 +2178,8 @@ DESCRIPTION:🏁 Formula 1 · Round 23 of 24 · Sprint weekend\n🇬🇧 UK
   F1\n🏟️ Lusail International Circuit\n⚠️ Could move: F1 and the F
  IA are reported to be considering a swap\, with Saudi Arabia going to the 
  5 Dec weekend and Qatar to 21 Mar\, because of the Middle East conflict (A
- utoRacer via SportBible\, 28 Dec). Nothing decided
+ utoRacer via SportBible\, 28 Dec). Nothing decided: on 29 Dec an F1 spokes
+ person said the calendar "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2280,8 +2290,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d52a86-deb4-46e1-8f16-85611650eff6@claude-sports
-DTSTAMP:20261229T044541Z
-SEQUENCE:1
+DTSTAMP:20261230T044040Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270228
 SUMMARY:🏎️ 🇧🇭 F1 pre-season testing · Bahrain
@@ -2293,7 +2303,7 @@ DESCRIPTION:🏁 Formula 1 · the only pre-season test of 2027 (4 days)\n
   decision was reported due by the end of 2026\n🔗 bahraingp.com · racin
  gnews365.com\n⚠️ 28 Dec: still no decision reported\; Barcelona is nam
  ed as a back-up for the test and Malaysia for the opening race (SportBible
- )
+ ) · 29 Dec: F1 says the calendar "remains as announced" (GPFans)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

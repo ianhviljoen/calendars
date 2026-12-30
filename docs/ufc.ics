@@ -82,7 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c6a985e-ca39-4079-9d20-2ad0096d98e1@claude-sports
-DTSTAMP:20261215T060043Z
+SEQUENCE:1
+DTSTAMP:20261230T044040Z
 DTSTART:20270207T010000Z
 DTEND:20270207T040000Z
 SUMMARY:🥊 UFC Fight Night Sydney: 🇦🇺 Quillan Salkilld vs Benoît S
@@ -95,8 +96,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="19 Edwin Flack Ave, Sydney
 DESCRIPTION:🥊 UFC Fight Night Sydney\n👊 Main event: 🇦🇺 Quillan 
  Salkilld vs 🇫🇷 Benoît Saint Denis · Lightweight\n🇬🇧 UK main 
  card: Sun 07 Feb\, 01:00\n🇺🇸 US main card: 8pm ET\n🇦🇺 Local ti
- me in Sydney: Sun 7 Feb\, midday\n📺 UK: TNT Sports (TBC) · US: Paramou
- nt+\n🏟️ Afterpay Arena\, Sydney\, Australia
+ me in Sydney: Sun 7 Feb\, midday\n⏰ Start time TBC: ESPN lists 2pm ET (1
+ 9:00 UK Sat 6 Feb)\, which may be the prelims\n📺 UK: TNT Sports (TBC) 
+ · US: Paramount+\n🏟️ Afterpay Arena\, Sydney\, Australia
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -160,20 +162,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ef9e236-154a-4a39-9936-a797da7b91a3@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
+DTSTAMP:20261230T044040Z
+SEQUENCE:2
 DTSTART:20270228T010000Z
 DTEND:20270228T040000Z
-SUMMARY:🥊 UFC Fight Night – main event TBA
+SUMMARY:🥊 UFC Fight Night: 🇦🇿 Rafael Fiziev vs Esteban Ribovics 
+ 🇦🇷
 LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
  s
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6650 El Camino Rd, Las Veg
  as, NV 89118, United States";X-APPLE-RADIUS=200;X-TITLE="Meta APEX":geo:36
  .0727,-115.1913
-DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: to be announced\n🇬
- 🇧 UK main card: Sun 28 Feb\, 01:00 · prelims 22:00 Sat\n🇺🇸 US ma
- in card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Meta
-  APEX\, Las Vegas\, NV
+DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇦🇿 Rafael Fiziev v
+ s 🇦🇷 Esteban Ribovics · Lightweight\n🇬🇧 UK main card: Sun 28 
+ Feb\, 01:00 · prelims 22:00 Sat\n🇺🇸 US main card: 8pm ET\n📺 UK: 
+ TNT Sports (TBC) · US: Paramount+\n🏟️ Meta APEX\, Las Vegas\, NV
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

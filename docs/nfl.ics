@@ -1067,21 +1067,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fa2833-9de2-40bf-9b19-1930414b34b7@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:3
+DTSTAMP:20261230T044040Z
+SEQUENCE:4
 DTSTART;TZID=America/New_York:20270102T163000
 DTEND;TZID=America/New_York:20270102T200000
 SUMMARY:🏈 🎖️ Commanders @ Jaguars 🐾
-LOCATION:EverBank Stadium\n1 EverBank Stadium Dr\, Jacksonville\, FL 32202
- \, United States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 EverBank Stadium Dr, Ja
- cksonville, FL 32202, United States";X-APPLE-RADIUS=300;X-TITLE="EverBank
-  Stadium":geo:30.3239,-81.6373
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sat 02 Jan\, 21:30\
- n📺 US TV: NBC\n📺 UK live: Sky Sports NFL (TBC\, listings disagree) 
- · every game on DAZN NFL Game Pass\n🏟️ EverBank Stadium\, Jacksonvi
- lle\, FL\n🎖️ Washington Commanders (away) @ 🐾 Jacksonville Jaguar
- s (home)
+LOCATION:EverBank Stadium\n1 EverBank Stadium Dr\, Jacksonville\, FL 32202\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 EverBank Stadium Dr, Jac
+ ksonville, FL 32202, United States";X-APPLE-RADIUS=300;X-TITLE="EverBank S
+ tadium":geo:30.3239,-81.6373
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sat 02 Jan\, 21:30\n
+ 📺 US TV: NBC\n📺 UK live: Sky Sports NFL & Sky Sports+ · every game 
+ on DAZN NFL Game Pass\n🏟️ EverBank Stadium\, Jacksonville\, FL\n🎖
+ ️ Washington Commanders (away) @ 🐾 Jacksonville Jaguars (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

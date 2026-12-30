@@ -68,15 +68,15 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
-DTSTAMP:20261226T043303Z
-SEQUENCE:4
+DTSTAMP:20261230T043302Z
+SEQUENCE:5
 SUMMARY:🚀 Falcon 9 · USSF-494
-DTSTART:20261230T012000Z
-DTEND:20261230T052000Z
+DTSTART:20270104T001100Z
+DTEND:20270104T041100Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
- h time: Wed 30 Dec\, 01:20\n🪟 Window: 01:20–05:20 UK\n🕘 Local time
- : Tue 29 Dec\, 17:20 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
+ h time: Mon 04 Jan\, 00:11\n🪟 Window: 00:11–04:11 UK\n🕘 Local time
+ : Sun 03 Jan\, 16:11 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
  97 · landing: Of Course I Still Love You\n📺 Webcast: https://www.youtu
  be.com/watch?v=uIQvVStUl_k\nℹ️ A classified mission for the United Sta
  tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
@@ -106,6 +106,31 @@ DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
  s for the Starlink mega-constellation - SpaceX's project for space-based I
  nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
  g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cde8d0ac-6b26-4da7-8c96-58666b0ab26d@claude-sports
+DTSTAMP:20261230T043302Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · NROL-159
+DTSTART:20270112T182000Z
+DTEND:20270112T185000Z
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+DESCRIPTION:🛰️ Mission: NROL-159 · Low Earth Orbit\n🇬🇧 UK launc
+ h time: Tue 12 Jan\, 18:20\n🪟 Window: 18:20–18:50 UK\n🕘 Local time
+ : Tue 12 Jan\, 10:20 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
+ 88 · landing: Landing Zone 4\n📺 Webcast: https://www.youtube.com/watch
+ ?v=ebi99gdATvY\nℹ️ Seventeenth batch of satellites for a reconnaissanc
+ e satellite constellation built by SpaceX and Northrop Grumman for the Nat
+ ional Reconnaissance Office to provide imaging and other reconnaissance 
+ …\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n🔗 Sou
+ rce: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM
