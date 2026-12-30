@@ -19,6 +19,7 @@ iPhone and Mac follow every change without anything being imported.
 | 🎙️ Politics & Talks | https://ianhviljoen.github.io/calendars/politics.ics |
 | 🇬🇧 UK Dates | https://ianhviljoen.github.io/calendars/uk.ics |
 | 🌌 Sky Events | https://ianhviljoen.github.io/calendars/sky.ics |
+| 🇺🇸 EB-5 | https://ianhviljoen.github.io/calendars/eb5.ics |
 
 ## How it is updated
 

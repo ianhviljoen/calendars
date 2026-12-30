@@ -28,6 +28,7 @@ FEEDS = [
     ("politics", "🎙️ Politics & Talks", ["Politics 2027.ics"]),
     ("uk", "🇬🇧 UK Dates", ["UK Dates 2027.ics"]),
     ("sky", "🌌 Sky Events", ["Sky 2027.ics"]),
+    ("eb5", "🇺🇸 EB-5", ["EB-5 2027.ics"]),
 ]
 
 

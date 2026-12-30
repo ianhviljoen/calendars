@@ -1,0 +1,341 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🇺🇸 EB-5
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:cc7d724f-0c48-46b1-86e5-35ecc105e513@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🇺🇸 💵 EB-5 minimum investment goes up
+DESCRIPTION:💵 Targeted areas and infrastructure: $800\,000 → $937\,500
+  · standard: $1\,050\,000 → $1\,250\,000\n📄 Only for petitions filed
+  on or after today: earlier ones keep the old amount\n🔁 Next automatic 
+ change: 1 Jan 2032\n🔗 Federal Register\, 28 Dec 2026 (91 FR 86220)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d25c3a4-9f23-4c7c-b98a-42ad33cad69e@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🇺🇸 🏛️ EB-5 renewal bill lapses with the old Congress
+DESCRIPTION:🏛️ S. 5865 would extend the Regional Center Program to 30 
+ Sep 2032. It had no Senate vote by mid-December\, so it dies today unless 
+ passed and must be reintroduced\n🔗 eb5inc.com (reauthorization tracker\
+ , 15 Dec 2026)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85ff8748-e608-48db-b1ff-cf31659b223b@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270123
+SUMMARY:🇺🇸 🎤 EB-5 & Global Immigration Expo · Newport Beach
+LOCATION:Pendry Newport Beach\n690 Newport Center Drive\, Newport Beach\, C
+ A 92660
+DESCRIPTION:🎤 Run by EB5 Investors Magazine and Uglobal · paid registra
+ tion\n🕕 Starts Wed 20 Jan 6pm local (Thu 21 Jan\, 02:00 UK) · ends Fri
+  22 Jan 5pm local (Sat 23 Jan\, 01:00 UK)\n🔗 eb5attorneys.com/events ·
+  eventbrite.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ada513b-70cd-4be2-ad18-6537190f124a@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:🇺🇸 💬 Comments close: USCIS premium processing changes
+DESCRIPTION:💬 Last day to comment\, until 11:59pm ET (04:59 UK on Wed 17
+  Feb)\, on regulations.gov\nℹ️ EB-5 petitions cannot use premium proce
+ ssing\, so this only matters if you also file something like EB-1A\, a Nat
+ ional Interest Waiver or a status extension\n🔗 Federal Register\, 15 De
+ c 2026 (USCIS-2026-0562)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c51368-a4e4-46bf-ab70-1edc2291e6a4@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:🇺🇸 🏛️ US funding deadline · chance to renew EB-5
+DESCRIPTION:🏛️ Government funding runs out: the next big bill that cou
+ ld carry an EB-5 extension\n🔗 houstoneb5.com · eb5inc.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e498d880-f082-40bd-9ebc-52f48d5ccb98@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270520
+SUMMARY:🇺🇸 🎤 IIUSA EB-5 Industry Forum · National Harbor
+LOCATION:Gaylord National Resort & Convention Center\nNational Harbor\, MD
+DESCRIPTION:🎤 The industry's main yearly conference · paid registration
+ \n🔗 iiusa.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caa54af1-a640-45e3-94c3-c0e10e19b833@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🇺🇸 ⏳ EB-5 Regional Center Program expires unless renewed
+DESCRIPTION:⏳ Authorisation ends today unless Congress extends it\n🛡
+ ️ Petitions filed on or before 30 Sep 2026 are protected and should keep
+  being processed even if it lapses · ones filed after that date are not\n
+ ℹ️ Direct (non-regional-center) EB-5 has no end date\n🔗 uscis.gov 
+ · ganeylawgroup.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EB-5 programme expires in 90 days
+TRIGGER:-P89DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EB-5 programme expires in 30 days
+TRIGGER:-P29DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EB-5 programme expires tomorrow
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:EB-5 programme expires today
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9000cdb8-fb4d-47c8-9d65-c6abef26f5b2@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:🇺🇸 🔄 New US visa year starts
+DESCRIPTION:🔄 A new yearly supply of EB-5 visas opens\, so cut-off dates
+  can move\n💰 Regional centers must pay the yearly Integrity Fund fee th
+ is month: worth asking yours to confirm it has\n🔗 uscis.gov/IntegrityFu
+ nd
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:New US visa year: check EB-5 dates
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bbfea7c6-cb84-4d9e-8b0f-929e17381223@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271229
+DTEND;VALUE=DATE:20271230
+SUMMARY:🇺🇸 📑 Regional centers: annual statement due (I-956G)
+DESCRIPTION:📑 Your regional center files this\, not you. It is a good da
+ y to ask for a copy or confirmation\n🔗 uscis.gov · prxyco.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e489dbd8-0502-47c7-a38e-d940f492bdfd@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:🇺🇸 ⚠️ Regional centers: last day for unpaid yearly fee
+DESCRIPTION:⚠️ USCIS moves to close regional centers that have not paid
+  the Integrity Fund fee by today\n🔗 uscis.gov/IntegrityFund
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b8f2e31c-229c-45e3-82cc-b7ec06b83f83@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:🇺🇸 📋 January Visa Bulletin takes effect
+DESCRIPTION:📋 China unreserved: 1 Jun 2017 · India unreserved: 1 May 20
+ 24 · everyone else: Current\n✅ Rural\, high-unemployment and infrastruc
+ ture set-asides: Current for all countries\n⚠️ The State Department wa
+ rns that dates may move backwards in the coming months\n🔗 eb5investors.
+ com (28 Dec 2026)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e14c5c5-c5f3-4265-aaaa-57de40a78139@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:🇺🇸 📋 February Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fdf61991-9a3b-4e37-994f-123713ff2943@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:🇺🇸 📋 March Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a43c234d-5c12-4bd0-9c05-61ea326925ea@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🇺🇸 📋 April Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59598392-fd20-4ac5-aa8d-0fad74f6d284@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🇺🇸 📋 May Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef71d58-5536-42c4-8e6a-40139f78fbec@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:🇺🇸 📋 June Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:62e0a9ef-8b33-40e7-b26c-543e0b4386d0@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:🇺🇸 📋 July Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c5012ce-5a39-45a1-950b-c850db3e5497@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:🇺🇸 📋 August Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:afd3227a-689e-4750-8ec6-298d2462f5e8@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:🇺🇸 📋 September Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0612ec5f-cf33-4542-9a5c-12a362e667e8@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:🇺🇸 📋 October Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1cc7d08-f867-483d-bdf5-7a60e3b92875@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:🇺🇸 📋 November Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1465aafa-2768-4470-a88c-4be48943a41c@claude-sports
+DTSTAMP:20261230T133730Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:🇺🇸 📋 December Visa Bulletin takes effect
+DESCRIPTION:📋 Now in force: check the EB-5 lines and which chart USCIS a
+ ccepts this month\n📰 The State Department usually publishes it in the m
+ iddle of the month before\; the daily check fills in the EB-5 dates here\n
+ 🔗 travel.state.gov (Visa Bulletin)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
