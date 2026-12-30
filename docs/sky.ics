@@ -1,0 +1,444 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🌌 Sky Events
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:34074beb-c7ec-4ca9-ae61-3ffcdf5e9741@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🌌 🌠 Quadrantid meteor shower peak
+DESCRIPTION:🌠 Best: late Sun 3 Jan to dawn on Mon 4 Jan\n⏰ Peak about 
+ 03:25 on Mon 4 Jan · up to 80 an hour in perfect skies\n🌑 Almost no Mo
+ on: excellent conditions\n👀 No telescope: go somewhere dark and let you
+ r eyes adjust for 20 minutes\n🔗 imo.net (2027 calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Quadrantid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83a7b080-47d9-4778-9e43-6f186f720b68@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🌌 ✨ Venus at its best before sunrise
+DESCRIPTION:✨ Very bright in the south-east before dawn\, at its furthest
+  from the Sun (47°)\n🔗 seasky.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24badffe-d6c3-4fd1-86e6-bc93703a4700@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🌌 🌕 Supermoon
+DESCRIPTION:🌕 Full at 12:17 UK · about 357\,600 km away\, the closest f
+ ull Moon of 2027\n👀 Best at moonrise\, around sunset
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supermoon this evening
+TRIGGER:PT16H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:971c149b-5bc4-4915-a428-224e5f1cb856@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:🌌 🪐 Mercury at its best after sunset
+DESCRIPTION:🪐 Low in the south-west about 45 minutes after sunset\n🔗 
+ seasky.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a0a3428-b849-453b-a60e-84ef11767e81@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🌌 🌑 Annular "ring of fire" solar eclipse (not visible from th
+ e UK)
+DESCRIPTION:🌑 Seen from parts of South America and West Africa · watch 
+ online\n🔗 seasky.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f99f8f0b-75eb-46c4-b7d2-67d05f2e7c41@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🌌 🪐 Jupiter at its brightest
+DESCRIPTION:🪐 Opposition: up all night · binoculars can show its four b
+ iggest moons\n🔗 seasky.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jupiter at its brightest tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7a360aeb-cc55-43d9-9cac-705c39c4283c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:🌌 🔴 Mars at its brightest
+DESCRIPTION:🔴 Opposition: up all night\, bright and orange · the next o
+ ne is in 2029\n🔗 seasky.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mars at its brightest tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0ddc6b47-1ca0-4b33-9f26-ea3d8e61e3b0@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🌌 🌕 Supermoon + faint lunar eclipse
+DESCRIPTION:🌕 Full at 23:23 UK · about 363\,300 km away\n🌘 Penumbral
+  eclipse: only a slight grey shading\, deepest at about 23:13
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Supermoon and faint lunar eclipse tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33b996f4-fcaf-4837-b656-1e393390b32d@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:🌌 🌱 Spring equinox
+DESCRIPTION:🌱 About 20:25 UK · day and night are nearly equal\n🟢 Wee
+ ks around the equinoxes are good for the northern lights
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c054c11a-b04f-4e95-865c-23093cdd2728@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:🌌 🌠 Lyrid meteor shower peak
+DESCRIPTION:🌠 Best: night of Thu 22 to Fri 23 Apr\n⏰ Peak about 02:40 
+ on Fri 23 Apr · up to 18 an hour\n🌕 Bright Moon: poor conditions this 
+ year\n👀 No telescope: go somewhere dark and let your eyes adjust for 20
+  minutes\n🔗 imo.net (2027 calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lyrid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c2e646c-3a63-4efe-ad2a-2e113e0344c5@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:🌌 🌠 Eta Aquariid meteor shower peak
+DESCRIPTION:🌠 Best: the hour or two before dawn on Thu 6 May\n⏰ Peak a
+ bout 10:00 on Thu 6 May · bits of Halley's Comet\n🌑 No Moon\, but the 
+ UK sees far fewer than the 50 an hour quoted\n👀 No telescope: go somewh
+ ere dark and let your eyes adjust for 20 minutes\n🔗 imo.net (2027 calen
+ dar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Eta Aquariid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:19addb4a-d482-49fe-97a5-8ce293162875@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:🌌 🔵 Blue Moon
+DESCRIPTION:🌕 Full at 11:58 UK · the third of four full Moons this spri
+ ng (it does not look blue)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21cef374-d08d-4177-b248-99400d0ebfa8@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:🌌 ☁️ Noctilucent cloud season
+DESCRIPTION:☁️ Glowing electric-blue clouds at the edge of space\, roug
+ hly late May to early August\n👀 Look north 1 to 2 hours after sunset or
+  before sunrise on clear nights\nℹ️ Cannot be predicted night by night
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a2168dd-3e5f-481d-8967-52b05ade08e3@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:🌌 ☀️ Summer solstice · longest day
+DESCRIPTION:☀️ About 15:11 UK
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2b0bea-2f8f-4907-bac5-38738a22e1b9@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:🌌 🌠 Delta Aquariid meteor shower peak
+DESCRIPTION:🌠 Best: after midnight\, night of Fri 30 to Sat 31 Jul\n⏰ 
+ Peak Sat 31 Jul · up to 25 an hour\, fewer from the UK\n🌑 No Moon\n
+ 👀 No telescope: go somewhere dark and let your eyes adjust for 20 minut
+ es\n🔗 imo.net (2027 calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Delta Aquariid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1c69f205-2e58-48cf-90ab-b28413635ee0@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270802T080300Z
+DTEND:20270802T095900Z
+SUMMARY:🌌 🌘 Solar eclipse · 42% of the Sun covered in London
+DESCRIPTION:🌘 Starts 09:03 · deepest 10:00 · ends 10:59 (London)\n⚠
+ ️ Never look at the Sun without proper eclipse glasses (ISO 12312-2)\, e
+ ven when it is partly covered\n🌍 Total in southern Spain\, North Africa
+  and Egypt: over 6 minutes near Luxor\n🔗 orbitalradar.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Solar eclipse in a week: get eclipse glasses
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Solar eclipse starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8315ba82-4c33-46be-86b8-98da81037968@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:🌌 🌠 Perseid meteor shower peak
+DESCRIPTION:🌠 Best: after midnight\, night of Thu 12 to Fri 13 Aug\n⏰ 
+ Main peak 09:00–11:00 on Fri 13 Aug\, in daylight · up to 110 an hour i
+ n perfect skies\n💥 Possible extra burst about 00:46 on Fri 13 Aug\n🌔
+  A bright Moon in the evening: best after it sets\n👀 No telescope: go s
+ omewhere dark and let your eyes adjust for 20 minutes\n🔗 imo.net (2027 
+ calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Perseid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7c8f5a7-3101-47a9-9be2-612679cc22e7@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:🌌 🍂 Autumn equinox
+DESCRIPTION:🍂 About 07:02 UK · day and night are nearly equal\n🟢 Wee
+ ks around the equinoxes are good for the northern lights
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6aad896d-fd1a-47b5-8e61-1f2afeb901d9@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:🌌 🪐 Saturn at its brightest
+DESCRIPTION:🪐 Opposition: up all night · a small telescope shows the ri
+ ngs\n🔗 seasky.org
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saturn at its brightest tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1fa68eb4-985a-4cee-b9ed-6b9583a27f2e@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+SUMMARY:🌌 🌠 Orionid meteor shower peak
+DESCRIPTION:🌠 Best: after midnight\, night of Fri 22 to Sat 23 Oct\n⏰ 
+ Peak Fri 22 Oct · about 20 an hour · more bits of Halley's Comet\n💥 P
+ ossible bursts about 03:27 on Sat 23 Oct and 00:56 on Sun 24 Oct (very unc
+ ertain)\n🌗 Half Moon in the sky after late evening\n👀 No telescope: 
+ go somewhere dark and let your eyes adjust for 20 minutes\n🔗 imo.net (2
+ 027 calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Orionid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:159a40f3-6091-4e76-ae90-bf67341989a1@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+SUMMARY:🌌 🌠 Leonid meteor shower peak
+DESCRIPTION:🌠 Best: before dawn on Thu 18 Nov\n⏰ Peak about 06:00 on T
+ hu 18 Nov · about 15 an hour\n🌖 Bright Moon\n👀 No telescope: go som
+ ewhere dark and let your eyes adjust for 20 minutes\n🔗 imo.net (2027 ca
+ lendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Leonid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e78d6445-7699-4556-b40a-81840a2de187@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:🌌 🌠 Geminid meteor shower peak
+DESCRIPTION:🌠 Best: evening of Tue 14 Dec into Wed 15 Dec\n⏰ Peak abou
+ t 20:00 · the strongest shower of the year (up to 150 an hour)\n🌕 The 
+ day after full Moon\, so only the brightest will show\n👀 No telescope: 
+ go somewhere dark and let your eyes adjust for 20 minutes\n🔗 imo.net (2
+ 027 calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Geminid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7a5866-0ffe-4494-b6b9-5258457f911c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:🌌 ❄️ Winter solstice · shortest day
+DESCRIPTION:❄️ About 02:42 UK
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a10324d-5993-4917-bef8-4ab253d46c3b@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271222
+DTEND;VALUE=DATE:20271223
+SUMMARY:🌌 🌠 Ursid meteor shower peak
+DESCRIPTION:🌠 Best: night of Wed 22 to Thu 23 Dec\n⏰ Peak about 04:00 
+ on Thu 23 Dec · about 10 an hour\n👀 No telescope: go somewhere dark an
+ d let your eyes adjust for 20 minutes\n🔗 imo.net (2027 calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ursid meteors tonight
+TRIGGER:PT18H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:aee85d99-0a06-4924-8339-08ece37cc697@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20280112T041300Z
+DTEND:20280112T044300Z
+SUMMARY:🌌 🌘 Partial lunar eclipse + supermoon
+DESCRIPTION:🌘 Deepest at about 04:13 UK: only a small bite\, about 7% of
+  the Moon\n🌕 Supermoon: full at 04:02 UK\, about 360\,300 km away
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Small lunar eclipse overnight\, deepest about 04:13
+TRIGGER:-PT11H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:9a1bb71c-decf-4fba-89d5-e747b2c2a392@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20280126T153600Z
+DTEND:20280126T163900Z
+SUMMARY:🌌 🌘 Solar eclipse at sunset · about half the Sun covered in 
+ London
+DESCRIPTION:🌘 Starts about 15:36 · still deepening when the Sun sets at
+  about 16:39\n⚠️ Never look at the Sun without proper eclipse glasses 
+ (ISO 12312-2)\n👀 You need a clear\, flat view to the south-west
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Solar eclipse in a week: get eclipse glasses
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Solar eclipse starts in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

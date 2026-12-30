@@ -17,6 +17,8 @@ iPhone and Mac follow every change without anything being imported.
 | 📈 Markets (US) | https://ianhviljoen.github.io/calendars/markets.ics |
 | 💡 Tech & AI | https://ianhviljoen.github.io/calendars/tech.ics |
 | 🎙️ Politics & Talks | https://ianhviljoen.github.io/calendars/politics.ics |
+| 🇬🇧 UK Dates | https://ianhviljoen.github.io/calendars/uk.ics |
+| 🌌 Sky Events | https://ianhviljoen.github.io/calendars/sky.ics |
 
 ## How it is updated
 
@@ -30,4 +32,4 @@ git add docs && git commit -m "Update calendars <date>" && git push
 
 `publish.py` builds and checks every feed (each line within 75 bytes, parses, has events)
 before writing any of them, so a broken master file never reaches a subscribed calendar.
-Tennis 2027 and Tennis extra 2027 are merged into one Tennis feed.
+Tennis 2027 and Tennis extra 2027 are merged into one Tennis feed; Football cups 2026-27 is merged into the Premier League feed.

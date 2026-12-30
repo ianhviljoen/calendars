@@ -14,7 +14,7 @@ from pathlib import Path
 
 FEEDS = [
     # slug, calendar name, master files
-    ("premier-league", "⚽ Premier League", ["Premier League 2026-27.ics"]),
+    ("premier-league", "⚽ Premier League", ["Premier League 2026-27.ics", "Football cups 2026-27.ics"]),
     ("nfl", "🏈 NFL", ["NFL 2026 season.ics"]),
     ("golf", "⛳ Golf", ["Golf 2027.ics"]),
     ("tennis", "🎾 Tennis", ["Tennis 2027.ics", "Tennis extra 2027.ics"]),
@@ -26,6 +26,8 @@ FEEDS = [
     ("markets", "📈 Markets", ["Markets 2027.ics"]),
     ("tech", "💡 Tech & AI", ["Tech 2027.ics"]),
     ("politics", "🎙️ Politics & Talks", ["Politics 2027.ics"]),
+    ("uk", "🇬🇧 UK Dates", ["UK Dates 2027.ics"]),
+    ("sky", "🌌 Sky Events", ["Sky 2027.ics"]),
 ]
 
 

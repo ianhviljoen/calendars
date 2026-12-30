@@ -5055,4 +5055,825 @@ DESCRIPTION:Kick-off in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:74f7d0e8-b013-442e-b728-c20f6d40ad99@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270119T200000Z
+DTEND:20270119T220000Z
+SUMMARY:⚽ 🦁 Aston Villa vs Borussia Dortmund 🇩🇪 · Champions Lea
+ gue
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
+ 🇧 UK kick-off: Tue 19 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏟️ Villa Park\, Birmingham\n🏠 Aston Villa (home) · Borussia 
+ Dortmund (away)\n🔗 live-footballontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6317f54e-e253-498e-bd47-925483f59cc5@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270119T200000Z
+DTEND:20270119T220000Z
+SUMMARY:⚽ 🇮🇹 Inter vs Liverpool 🔴 · Champions League
+DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
+ 🇧 UK kick-off: Tue 19 Jan\, 20:00\n📺 Amazon Prime Video\n🏠 Inter 
+ (home) · Liverpool (away)\n🔗 live-footballontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7b60973-b7c2-4d20-9d35-b5d2a6c158dd@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:⚽ 😈 Manchester United vs Bayern Munich 🇩🇪 · Champions L
+ eague
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
+ 🇧 UK kick-off: Wed 20 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏟️ Old Trafford\, Manchester\n🏠 Manchester United (home) · B
+ ayern Munich (away)\n🔗 live-footballontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:99cc83dc-e2d6-412a-abe7-5f86661ce6e9@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:⚽ 🇫🇷 Lens vs Manchester City 🩵 · Champions League
+DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
+ 🇧 UK kick-off: Wed 20 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏠 Lens (home) · Manchester City (away)\n🔗 live-footballontv.co
+ m · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22bb28dd-6949-45c6-be40-f66485f62dbb@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:⚽ 🇪🇸 Real Betis vs Arsenal 🔫 · Champions League
+DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
+ 🇧 UK kick-off: Wed 20 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏠 Real Betis (home) · Arsenal (away)\n🔗 live-footballontv.com 
+ · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6884b4b4-8c37-4a10-b717-635aecb3dc95@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:⚽ 🔫 Arsenal vs Sabah 🇦🇿 · Champions League
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
+ 🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏟️ Emirates Stadium\, London\n🏠 Arsenal (home) · Sabah (away
+ )\n🔗 live-footballontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:71598167-e06f-45e1-8c22-eb629dc2b06b@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:⚽ 🔴 Liverpool vs Lens 🇫🇷 · Champions League
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
+ 🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏟️ Anfield\, Liverpool\n🏠 Liverpool (home) · Lens (away)\n
+ 🔗 live-footballontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ac011be9-be07-420a-a9e2-cd9aa7478d51@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:⚽ 🩵 Manchester City vs Sporting CP 🇵🇹 · Champions Leagu
+ e
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
+ 🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏟️ Etihad Stadium\, Manchester\n🏠 Manchester City (home) · S
+ porting CP (away)\n🔗 live-footballontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a734344-8b6c-4868-8b31-aef63da86be8@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:⚽ 🇨🇿 Slavia Prague vs Aston Villa 🦁 · Champions League
+DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
+ 🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏠 Slavia Prague (home) · Aston Villa (away)\n🔗 live-footballon
+ tv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:94cc490d-540e-4296-abb7-3278a5bcbbb2@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:⚽ 🇪🇸 Villarreal vs Manchester United 😈 · Champions Leag
+ ue
+DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
+ 🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
+ BC)\n🏠 Villarreal (home) · Manchester United (away)\n🔗 live-footbal
+ lontv.com · si.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:87d35593-066c-4799-b8c9-d8702ce97da9@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:⚽ 🎱 Champions League play-off draw
+DESCRIPTION:🏆 Champions League · draw for the knockout play-offs\n⏰ T
+ ime TBC\n🔗 uefa.com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff0eef18-8625-4852-9672-99c60bc0fa76@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:⚽ ⭐ Champions League play-offs · 1st legs
+DESCRIPTION:🏆 Champions League · knockout play-offs\n🇬🇧 Matches a
+ nd times are added once the draw and TV picks are known (TBC)\n🔗 uefa.c
+ om (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e68602f-213c-4ba4-930d-cc9f89e0769f@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270225
+SUMMARY:⚽ ⭐ Champions League play-offs · 2nd legs
+DESCRIPTION:🏆 Champions League · knockout play-offs\n🇬🇧 Matches a
+ nd times are added once the draw and TV picks are known (TBC)\n🔗 uefa.c
+ om (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c565f6e9-f822-4b56-b8b9-3f1ae2feb8b3@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:⚽ 🎱 Champions League last 16 to semi-final draw
+DESCRIPTION:🏆 Champions League · draw for the round of 16\, quarter-fin
+ als and semi-finals\n⏰ Time TBC\n🔗 uefa.com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a12af66f-0933-40e8-be70-12f5dc7f9e74@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270311
+SUMMARY:⚽ ⭐ Champions League last 16 · 1st legs
+DESCRIPTION:🏆 Champions League · last 16 · 1st legs\n🇬🇧 Matches 
+ and times are added once the draw and TV picks are known (TBC)\n🔗 uefa.
+ com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddefb42e-f93b-4348-b0c9-98762d03c431@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270318
+SUMMARY:⚽ ⭐ Champions League last 16 · 2nd legs
+DESCRIPTION:🏆 Champions League · last 16 · 2nd legs\n🇬🇧 Matches 
+ and times are added once the draw and TV picks are known (TBC)\n🔗 uefa.
+ com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95bc95a0-2cb7-49c3-9adf-942cf90c7a18@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270408
+SUMMARY:⚽ ⭐ Champions League quarter-finals · 1st legs
+DESCRIPTION:🏆 Champions League · quarter-finals · 1st legs\n🇬🇧 M
+ atches and times are added once the draw and TV picks are known (TBC)\n
+ 🔗 uefa.com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cefb5545-ce5d-4f53-b6b1-7e7a13101a7c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270415
+SUMMARY:⚽ ⭐ Champions League quarter-finals · 2nd legs
+DESCRIPTION:🏆 Champions League · quarter-finals · 2nd legs\n🇬🇧 M
+ atches and times are added once the draw and TV picks are known (TBC)\n
+ 🔗 uefa.com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d7953d2-deee-44e5-9730-992575d84cfe@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:⚽ ⭐ Champions League semi-finals · 1st legs
+DESCRIPTION:🏆 Champions League · semi-finals · 1st legs\n🇬🇧 Matc
+ hes and times are added once the draw and TV picks are known (TBC)\n🔗 u
+ efa.com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:420b04fe-b675-4ce0-a98b-b2c47fe51908@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270506
+SUMMARY:⚽ ⭐ Champions League semi-finals · 2nd legs
+DESCRIPTION:🏆 Champions League · semi-finals · 2nd legs\n🇬🇧 Matc
+ hes and times are added once the draw and TV picks are known (TBC)\n🔗 u
+ efa.com (dates can change)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03ffd24e-42a9-4df3-96d5-ee0d92fe0872@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:⚽ 🏆 Champions League Final · Madrid
+LOCATION:Estadio Metropolitano\, Madrid
+DESCRIPTION:🏆 Champions League · Final\n⏰ Kick-off TBC\n📺 UK: TNT 
+ Sports\n🏟️ Estadio Metropolitano\, Madrid\n🔗 uefa.com (dates can c
+ hange)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4047b33a-b100-4b5f-aace-16781751402c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270108T194500Z
+DTEND:20270108T214500Z
+SUMMARY:⚽ Bradford City vs Arsenal 🔫 · FA Cup
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Fri 08 Jan\, 
+ 19:45\n📺 TNT Sports 1 · HBO Max\n🏠 Bradford City (home) · Arsenal 
+ (away)\n🔗 thefa.com · live-footballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88956b04-9d30-4629-9263-dfb189c00a81@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270108T193000Z
+DTEND:20270108T213000Z
+SUMMARY:⚽ Wolves vs Everton 🍬 · FA Cup
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Fri 08 Jan\, 
+ 19:30\n📺 TNT Sports 5 · HBO Max\n🏠 Wolves (home) · Everton (away)\
+ n🔗 thefa.com · live-footballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6b7f0a-6848-483c-81b3-f53dd6bf42fc@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T121500Z
+DTEND:20270109T141500Z
+SUMMARY:⚽ 🐈‍⬛ Sunderland vs Middlesbrough · FA Cup
+LOCATION:Stadium of Light\, Sunderland
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 12:15\n📺 TNT Sports 1 · HBO Max\n🏟️ Stadium of Light\, Sunderland
+ \n🏠 Sunderland (home) · Middlesbrough (away)\n🔗 thefa.com · live-f
+ ootballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fcd619c5-b6f5-4da2-ad3b-92590bd829e7@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:⚽ 🏡 Fulham vs Brighton 🕊️ · FA Cup
+LOCATION:Craven Cottage\, London
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 15:00\n📺 Not on UK TV (Saturday 3pm)\n🏟️ Craven Cottage\, London\n
+ 🏠 Fulham (home) · Brighton (away)\n🔗 skysports.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0687c77e-06cc-43d7-bca1-2c8509dc2b90@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
+SUMMARY:⚽ 🚜 Ipswich Town vs Bournemouth 🍒 · FA Cup
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 15:00\n📺 Not on UK TV (Saturday 3pm)\n🏟️ Portman Road\, Ipswich\n
+ 🏠 Ipswich Town (home) · Bournemouth (away)\n🔗 skysports.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e7a6d4da-f5ce-480e-acb1-dda3294df35c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T171500Z
+DTEND:20270109T191500Z
+SUMMARY:⚽ 🌳 Nottingham Forest vs Liverpool 🔴 · FA Cup
+LOCATION:City Ground\, Nottingham
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 17:15\n📺 BBC One · iPlayer · TNT Sports 2 · HBO Max\n🏟️ City Gr
+ ound\, Nottingham\n🏠 Nottingham Forest (home) · Liverpool (away)\n🔗
+  thefa.com · live-footballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e650cdcb-25ab-45f7-8d83-7e819e1aa05c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T174500Z
+DTEND:20270109T194500Z
+SUMMARY:⚽ 🦁 Aston Villa vs Bristol City · FA Cup
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 17:45\n📺 TNT Sports 7 · HBO Max\n🏟️ Villa Park\, Birmingham\n🏠
+  Aston Villa (home) · Bristol City (away)\n🔗 thefa.com · live-footbal
+ lontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:46892719-c3ff-45d7-9d99-3eeb723e1257@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T174500Z
+DTEND:20270109T194500Z
+SUMMARY:⚽ 🦚 Leeds United vs Crystal Palace 🦅 · FA Cup
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 17:45\n📺 TNT Sports 6 · HBO Max\n🏟️ Elland Road\, Leeds\n🏠 Lee
+ ds United (home) · Crystal Palace (away)\n🔗 thefa.com · live-football
+ ontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:54a15756-57e7-4fe3-be26-b75eb3590be5@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+SUMMARY:⚽ Exeter City vs Manchester City 🩵 · FA Cup
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
+ 20:00\n📺 TNT Sports 1 · HBO Max\n🏠 Exeter City (home) · Manchester
+  City (away)\n🔗 thefa.com · live-footballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:662150f3-3496-4305-9714-346d92f27803@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270110T120000Z
+DTEND:20270110T140000Z
+SUMMARY:⚽ 🐘 Coventry City vs Barrow · FA Cup
+LOCATION:Coventry Building Society Arena\, Coventry
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
+ 12:00\n📺 TNT Sports 1 · HBO Max\n🏟️ Coventry Building Society Are
+ na\, Coventry\n🏠 Coventry City (home) · Barrow (away)\n🔗 thefa.com 
+ · live-footballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:88e69040-6e74-42c1-898a-533f3f3085c6@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270110T133000Z
+DTEND:20270110T153000Z
+SUMMARY:⚽ Mansfield Town vs Tottenham Hotspur 🐓 · FA Cup
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
+ 13:30\n📺 BBC One · iPlayer · TNT Sports 2 · HBO Max\n🏠 Mansfield 
+ Town (home) · Tottenham Hotspur (away)\n🔗 thefa.com · live-footballon
+ tv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3bcb0d51-5b47-43c4-9f71-6b24a718c19d@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270110T143000Z
+DTEND:20270110T163000Z
+SUMMARY:⚽ 🐝 Brentford vs Hull City 🐯 · FA Cup
+LOCATION:Gtech Community Stadium\, London
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
+ 14:30\n📺 TNT Sports 5 · HBO Max\n🏟️ Gtech Community Stadium\, Lon
+ don\n🏠 Brentford (home) · Hull City (away)\n🔗 thefa.com · live-foo
+ tballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:feda18a9-9853-4629-8f4f-c5516025ff8d@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270110T163000Z
+DTEND:20270110T183000Z
+SUMMARY:⚽ 🔵 Chelsea vs Manchester United 😈 · FA Cup
+LOCATION:Stamford Bridge\, London
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
+ 16:30\n📺 TNT Sports 1 · HBO Max\n🏟️ Stamford Bridge\, London\n
+ 🏠 Chelsea (home) · Manchester United (away)\n🔗 thefa.com · live-fo
+ otballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2a85161e-15c4-44bb-b4d0-e7b882318ead@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270111T193000Z
+DTEND:20270111T213000Z
+SUMMARY:⚽ Blackburn Rovers vs Newcastle United 🐦‍⬛ · FA Cup
+DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Mon 11 Jan\, 
+ 19:30\n📺 TNT Sports 1 · HBO Max\n🏠 Blackburn Rovers (home) · Newca
+ stle United (away)\n🔗 thefa.com · live-footballontv.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f6b9521c-12de-4a86-afa7-8c3f38279ec3@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:⚽ 🎱 FA Cup fourth-round draw
+DESCRIPTION:🏆 FA Cup · made live before Blackburn vs Newcastle (19:30 k
+ ick-off)\n📺 TNT Sports 1\n🔗 thefa.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24262374-4863-431a-a29e-9eb2f30bf33a@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:⚽ 🏆 FA Cup fourth round
+DESCRIPTION:🏆 FA Cup · fourth round\n🇬🇧 Matches and times are add
+ ed once the draw and TV picks are known (TBC)\n🔗 groundhopperguides.com
+  (dates are the Saturday\; some games are the day before or after)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fd3c593-d2b8-4170-b5a0-41fa0c219d1a@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270308
+SUMMARY:⚽ 🏆 FA Cup fifth round
+DESCRIPTION:🏆 FA Cup · fifth round\n🇬🇧 Matches and times are adde
+ d once the draw and TV picks are known (TBC)\n🔗 groundhopperguides.com 
+ (dates are the Saturday\; some games are the day before or after)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:93701a1c-f7e1-414a-a49d-b70989f1f5f3@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270405
+SUMMARY:⚽ 🏆 FA Cup quarter-finals
+DESCRIPTION:🏆 FA Cup · quarter-finals\n🇬🇧 Matches and times are a
+ dded once the draw and TV picks are known (TBC)\n🔗 groundhopperguides.c
+ om (dates are the Saturday\; some games are the day before or after)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b977b13-8e25-47cc-b3ad-358fbec48e2e@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:⚽ 🏆 FA Cup semi-finals · Wembley
+DESCRIPTION:🏆 FA Cup · semi-finals · Wembley\n🇬🇧 Matches and tim
+ es are added once the draw and TV picks are known (TBC)\n🔗 groundhopper
+ guides.com (dates are the Saturday\; some games are the day before or afte
+ r)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:984b9d42-cbfa-4562-b341-29fcdabeea4c@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:⚽ 🏆 FA Cup Final · Wembley
+LOCATION:Wembley Stadium\, London
+DESCRIPTION:🏆 FA Cup · Final\n⏰ Kick-off and TV TBC\n🏟️ Wembley 
+ Stadium\, London\n🔗 footballtvguide.co.uk · groundhopperguides.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e0731f7-a97b-4d75-84f0-975d334cbd0b@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+SUMMARY:⚽ 🍬 Everton vs Manchester City 🩵 · Carabao Cup
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:🏆 Carabao Cup · Semi-final\, 1st leg\n🇬🇧 UK kick-off:
+  Tue 12 Jan\, 20:00\n📺 Sky Sports · ITV\n🏟️ Hill Dickinson Stadiu
+ m\, Liverpool\n🏠 Everton (home) · Manchester City (away)\n🔗 premier
+ league.com · bongorama.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:53548cdc-28ba-488e-9448-312dbcf4a744@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
+SUMMARY:⚽ 🔴 Liverpool vs Crystal Palace 🦅 · Carabao Cup
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:🏆 Carabao Cup · Semi-final\, 1st leg\n🇬🇧 UK kick-off:
+  Wed 13 Jan\, 20:00\n📺 Sky Sports\n🏟️ Anfield\, Liverpool\n🏠 Li
+ verpool (home) · Crystal Palace (away)\n🔗 premierleague.com · bongora
+ ma.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6cfb52df-7b7b-471f-95f6-1823a991ac3a@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270203T200000Z
+DTEND:20270203T220000Z
+SUMMARY:⚽ 🦅 Crystal Palace vs Liverpool 🔴 · Carabao Cup
+LOCATION:Selhurst Park\, London
+DESCRIPTION:🏆 Carabao Cup · Semi-final\, 2nd leg\n🇬🇧 UK kick-off:
+  Wed 03 Feb\, 20:00\n📺 Sky Sports · ITV\n🏟️ Selhurst Park\, Londo
+ n\n🏠 Crystal Palace (home) · Liverpool (away)\n🔗 premierleague.com 
+ · bongorama.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c1cf7859-1823-4cca-9704-a9d74a719558@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270204T200000Z
+DTEND:20270204T220000Z
+SUMMARY:⚽ 🩵 Manchester City vs Everton 🍬 · Carabao Cup
+LOCATION:Etihad Stadium\, Manchester
+DESCRIPTION:🏆 Carabao Cup · Semi-final\, 2nd leg\n🇬🇧 UK kick-off:
+  Thu 04 Feb\, 20:00\n📺 Sky Sports\n🏟️ Etihad Stadium\, Manchester\
+ n🏠 Manchester City (home) · Everton (away)\n🔗 premierleague.com · 
+ bongorama.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:3b72a54b-8c01-4eac-a25c-b25ce41a566b@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:⚽ 🏆 Carabao Cup Final · Wembley
+LOCATION:Wembley Stadium\, London
+DESCRIPTION:🏆 Carabao Cup · Final\n⏰ Kick-off TBC\n📺 UK: Sky Sport
+ s (TBC)\n🏟️ Wembley Stadium\, London\n🔗 thefalse9.com · bongorama
+ .com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce2c05d3-a3b3-4c2b-a512-4ad5c6ce117d@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270327T170000Z
+DTEND:20270327T190000Z
+SUMMARY:⚽ 🇳🇴 Norway vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · Nati
+ ons League
+LOCATION:Ullevaal Stadion\, Oslo
+DESCRIPTION:🏆 Nations League · Quarter-final\, 1st leg\n🇬🇧 UK kic
+ k-off: Sat 27 Mar\, 17:00\n📺 ITV\n🏟️ Ullevaal Stadion\, Oslo\n🏠
+  Norway (home) · England (away)\n🔗 englandfootball.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2dbbdb9e-cf94-442f-9b38-88c0af84c327@claude-sports
+DTSTAMP:20261230T054019Z
+SEQUENCE:0
+DTSTART:20270330T184500Z
+DTEND:20270330T204500Z
+SUMMARY:⚽ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Norway 🇳🇴 · Nati
+ ons League
+LOCATION:Wembley Stadium\, London
+DESCRIPTION:🏆 Nations League · Quarter-final\, 2nd leg\n🇬🇧 UK kic
+ k-off: Tue 30 Mar\, 19:45\n📺 ITV\n🏟️ Wembley Stadium\, London\n
+ 🏠 England (home) · Norway (away)\n🔗 englandfootball.com
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kick-off in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
 END:VCALENDAR
