@@ -5054,56 +5054,58 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ed289c1b-18e9-401b-920c-44237fe38654@claude-sports
-DTSTAMP:20261230T050520Z
-SEQUENCE:0
+DTSTAMP:20261230T050728Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
-SUMMARY:📌 🇬🇧 File UK Self Assessment (2025/26)
-DESCRIPTION:Tier 1: personal reminder\nPersonal. File the online return by 
- 11:59pm. Any tax owed is due at the same time.\n🔗 gov.uk/self-assessmen
- t-tax-returns/deadlines
+SUMMARY:📌 🇬🇧 UK Self Assessment tax due · last day to file (2025/
+ 26)
+DESCRIPTION:Tier 1: personal reminder\nPersonal. Pay by 11:59pm\, and file 
+ by then if not done yet. It is a Sunday.\n🔗 gov.uk/self-assessment-tax-
+ returns/deadlines
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UK Self Assessment (2025/26) due in 7 days
+DESCRIPTION:UK Self Assessment tax due in 7 days
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UK Self Assessment (2025/26) due tomorrow
+DESCRIPTION:UK Self Assessment tax due tomorrow
 TRIGGER:-PT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UK Self Assessment (2025/26) due today
+DESCRIPTION:UK Self Assessment tax due today
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:759e23c0-5b95-4303-94e0-87e087dae7cb@claude-sports
-DTSTAMP:20261230T050520Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
-SUMMARY:📌 🇺🇸 US filing due (15 April)
-DESCRIPTION:Tier 1: personal reminder\nPersonal. US filing due.\n🔗 Ian's
-  own reminder
+DTSTAMP:20261230T050728Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:📌 🇺🇸 US filing: latest day to send
+DESCRIPTION:Tier 1: personal reminder\nPersonal. Own cut-off\, so there is 
+ time to resend if something fails. Legal deadline: 15 April.\n🔗 Ian's o
+ wn reminder
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US filing (15 April) due in 7 days
+DESCRIPTION:US filing: latest day to send in 7 days
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US filing (15 April) due tomorrow
+DESCRIPTION:US filing: latest day to send tomorrow
 TRIGGER:-PT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US filing (15 April) due today
+DESCRIPTION:US filing: latest day to send today
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
@@ -5136,56 +5138,142 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d5c781d-6a55-4292-9282-513cd85c44bf@claude-sports
-DTSTAMP:20261230T050520Z
-SEQUENCE:0
-DTSTART;VALUE=DATE:20280101
-DTEND;VALUE=DATE:20280102
-SUMMARY:📌 🇺🇸 US filing due (1 January)
-DESCRIPTION:Tier 1: personal reminder\nPersonal. US filing due.\n🔗 Ian's
-  own reminder
+DTSTAMP:20261230T050728Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+RRULE:FREQ=YEARLY
+SUMMARY:📌 🇺🇸 US filing to do in December
+DESCRIPTION:Tier 1: personal reminder\nPersonal. Do it in December. Legal d
+ eadline: 1 January.\n🔗 Ian's own reminder
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US filing (1 January) due in 7 days
+DESCRIPTION:US filing to do in December in 7 days
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US filing (1 January) due tomorrow
+DESCRIPTION:US filing to do in December tomorrow
 TRIGGER:-PT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:US filing (1 January) due today
+DESCRIPTION:US filing to do in December today
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3393d50e-4d3d-4bbd-ba10-56bb5c3d12fe@claude-sports
-DTSTAMP:20261230T050520Z
-SEQUENCE:0
+DTSTAMP:20261230T050728Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20280131
 DTEND;VALUE=DATE:20280201
-SUMMARY:📌 🇬🇧 File UK Self Assessment (2026/27)
-DESCRIPTION:Tier 1: personal reminder\nPersonal. File the online return by 
- 11:59pm. Any tax owed is due at the same time.\n🔗 gov.uk/self-assessmen
- t-tax-returns/deadlines
+SUMMARY:📌 🇬🇧 UK Self Assessment tax due · last day to file (2026/
+ 27)
+DESCRIPTION:Tier 1: personal reminder\nPersonal. Pay by 11:59pm\, and file 
+ by then if not done yet.\n🔗 gov.uk/self-assessment-tax-returns/deadline
+ s
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UK Self Assessment (2026/27) due in 7 days
+DESCRIPTION:UK Self Assessment tax due in 7 days
 TRIGGER:-P6DT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UK Self Assessment (2026/27) due tomorrow
+DESCRIPTION:UK Self Assessment tax due tomorrow
 TRIGGER:-PT15H
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:UK Self Assessment (2026/27) due today
+DESCRIPTION:UK Self Assessment tax due today
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2fa651fd-e692-4142-9495-7183fc9e476d@claude-sports
+DTSTAMP:20261230T050728Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:📌 🇬🇧 File UK Self Assessment (2025/26)
+DESCRIPTION:Tier 1: personal reminder\nPersonal. File the online return tod
+ ay or sooner. Filing early does not mean paying early: the tax is due by 3
+ 1 January.\n🔗 gov.uk/self-assessment-tax-returns/deadlines
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File UK Self Assessment in 7 days
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File UK Self Assessment tomorrow
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File UK Self Assessment today
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:f25402b9-b2b5-4f94-93b1-24e7be21f9f2@claude-sports
+DTSTAMP:20261230T050728Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:📌 🇺🇸 US filing: send it now
+DESCRIPTION:Tier 1: personal reminder\nPersonal. Send it in February or Mar
+ ch\, 31 March at the latest. Get the annual statement first.\n🔗 Ian's o
+ wn reminder
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US filing: send it in 7 days
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US filing: send it tomorrow
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:US filing: send it today
+TRIGGER:PT8H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a23451b7-2fc1-46ef-947f-200257f3ab94@claude-sports
+DTSTAMP:20261230T050728Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:📌 🇬🇧 File UK Self Assessment (2026/27)
+DESCRIPTION:Tier 1: personal reminder\nPersonal. File the online return tod
+ ay or sooner. Filing early does not mean paying early: the tax is due by 3
+ 1 January.\n🔗 gov.uk/self-assessment-tax-returns/deadlines
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File UK Self Assessment in 7 days
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File UK Self Assessment tomorrow
+TRIGGER:-PT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:File UK Self Assessment today
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
