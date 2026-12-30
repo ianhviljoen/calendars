@@ -23,15 +23,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d25c3a4-9f23-4c7c-b98a-42ad33cad69e@claude-sports
-DTSTAMP:20261230T133730Z
-SEQUENCE:0
+DTSTAMP:20261230T134521Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:🇺🇸 🏛️ EB-5 renewal bill lapses with the old Congress
 DESCRIPTION:🏛️ S. 5865 would extend the Regional Center Program to 30 
  Sep 2032. It had no Senate vote by mid-December\, so it dies today unless 
- passed and must be reintroduced\n🔗 eb5inc.com (reauthorization tracker\
- , 15 Dec 2026)
+ passed and must be reintroduced\n🔗 legiscan.com (last action 7 Dec 2026
+ ) · eb5inc.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -147,13 +147,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bbfea7c6-cb84-4d9e-8b0f-929e17381223@claude-sports
-DTSTAMP:20261230T133730Z
-SEQUENCE:0
+DTSTAMP:20261230T134521Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20271229
 DTEND;VALUE=DATE:20271230
 SUMMARY:🇺🇸 📑 Regional centers: annual statement due (I-956G)
 DESCRIPTION:📑 Your regional center files this\, not you. It is a good da
- y to ask for a copy or confirmation\n🔗 uscis.gov · prxyco.com
+ y to ask for a copy or confirmation\n🔗 uscis.gov (Form I-956G instructi
+ ons)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -171,16 +172,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b8f2e31c-229c-45e3-82cc-b7ec06b83f83@claude-sports
-DTSTAMP:20261230T133730Z
-SEQUENCE:0
+DTSTAMP:20261230T134521Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🇺🇸 📋 January Visa Bulletin takes effect
 DESCRIPTION:📋 China unreserved: 1 Jun 2017 · India unreserved: 1 May 20
  24 · everyone else: Current\n✅ Rural\, high-unemployment and infrastruc
- ture set-asides: Current for all countries\n⚠️ The State Department wa
- rns that dates may move backwards in the coming months\n🔗 eb5investors.
- com (28 Dec 2026)
+ ture set-asides: Current for all countries\n⚠️ General warning for all
+  family and work visas: dates may move backwards in the coming months (not
+ hing specific to EB-5)\n🔗 travel.state.gov (Visa Bulletin for January 2
+ 027)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
