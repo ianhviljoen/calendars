@@ -1017,21 +1017,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a2710a37-ec8a-46eb-b356-25c7aa9741bb@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:2
+DTSTAMP:20261231T043856Z
+SEQUENCE:3
 DTSTART;TZID=America/New_York:20270103T162500
 DTEND;TZID=America/New_York:20270103T195500
 SUMMARY:🏈 🦅 Eagles @ 49ers ⛏️
-LOCATION:Levi's Stadium\n4900 Marie P DeBartolo Way\, Santa Clara\, CA 950
- 54\, United States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4900 Marie P DeBartolo Wa
- y, Santa Clara, CA 95054, United States";X-APPLE-RADIUS=300;X-TITLE="Levi
- 's Stadium":geo:37.403,-121.97
-DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\
- n📺 US TV: FOX\n📺 UK live: Sky Sports NFL (TBC\, listings disagree) 
- · every game on DAZN NFL Game Pass\n🏟️ Levi's Stadium\, Santa Clara
- \, CA\n🦅 Philadelphia Eagles (away) @ ⛏️ San Francisco 49ers (home
- )
+LOCATION:Levi's Stadium\n4900 Marie P DeBartolo Way\, Santa Clara\, CA 9505
+ 4\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4900 Marie P DeBartolo Way
+ , Santa Clara, CA 95054, United States";X-APPLE-RADIUS=300;X-TITLE="Levi's
+  Stadium":geo:37.403,-121.97
+DESCRIPTION:🏆 NFL · Week 17\n🇬🇧 UK kick-off: Sun 03 Jan\, 21:25\n
+ 📺 US TV: FOX\n📺 UK live: Sky Sports NFL & Sky Sports+ · every game 
+ on DAZN NFL Game Pass\n🏟️ Levi's Stadium\, Santa Clara\, CA\n🦅 Phi
+ ladelphia Eagles (away) @ ⛏️ San Francisco 49ers (home)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

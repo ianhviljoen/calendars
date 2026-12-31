@@ -5002,8 +5002,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315ae138-af25-4a70-ab08-a05e0a487986@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+DTSTAMP:20261231T043856Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🧩 🇺🇸 Chip-export bill becomes law (unsigned)
@@ -5015,11 +5015,13 @@ DESCRIPTION:Tier 2: often matters\nThe Export Controls Modernization Act (S
   sign). China threatens countermeasures\, including rare-earth curbs.\nPas
  sed the House 331–0 and sent to him on 21 Dec\; 10 days\, not counting S
  undays\, ends 1 Jan (some reports say 2 Jan). US markets are closed that d
- ay.\nDeadlines it would set\, counted from 1 Jan (reported\, not official)
- : 2 Mar rules on cloud access to chips · 1 Apr chipmaking-equipment list 
- · 31 May US controls on that equipment (chipsact.com\, datastudios.org).\
- n🔗 govinfo.gov (S. 6088 bill status) · ABC News and Quartz (27–28 De
- c)\nAdded by daily check on 27 Dec 2026
+ ay.\nNot yet law on 30 Dec\; expected on or around 1 Jan (law firm Troutma
+ n Pepper Locke).\nDeadlines it would set\, counted from 1 Jan (reported\, 
+ not official): 2 Mar rules on cloud access to chips · 1 Apr chipmaking-eq
+ uipment list · 31 May US controls on that equipment (can be delayed up to
+  90 days) · 30 Jul Entity List votes · 28 Sep chip-security rules propos
+ ed.\n🔗 govinfo.gov (S. 6088 bill status) · ABC News and Quartz (27–2
+ 8 Dec)\nAdded by daily check on 27 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -5030,8 +5032,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1e64ad-02ba-4f0f-bd6f-05c14806a3b3@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+DTSTAMP:20261231T043856Z
+SEQUENCE:2
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:🇨🇳 🇺🇸 US pauses on China measures end unless extended
@@ -5039,11 +5041,11 @@ DESCRIPTION:Tier 2: often matters\nLast day of the 178 Section 301 tariff e
  xclusions for Chinese goods (until 11:59pm ET). The pause on port fees for
   Chinese ships and the export-control (Affiliates Rule) pause end on Sun 1
  0 Jan.\nThe truce was extended to 10 Jul on 23 Dec\, but no formal US noti
- ce extending these three was reported by 29 Dec (Tradlinx\, Transpacbound)
- . A lapse would raise import costs and tension with China. US markets are 
- closed at the weekend\, so any reaction comes on Mon 11 Jan.\n🔗 govinfo
- .gov (Federal Register\, 10 Nov 2026: 91 FR 72609–72611)\nAdded by daily
-  check on 29 Dec 2026
+ ce extending these three was found by 31 Dec (Federal Register and USTR se
+ arched). A lapse would raise import costs and tension with China. US marke
+ ts are closed at the weekend\, so any reaction comes on Mon 11 Jan.\n🔗 
+ govinfo.gov (Federal Register\, 10 Nov 2026: 91 FR 72609–72611)\nAdded b
+ y daily check on 29 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

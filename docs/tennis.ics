@@ -76,8 +76,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14BC18A2-E6D6-487C-BFC1-3B90A5521401
-DTSTAMP:20261229T044541Z
-SEQUENCE:5
+DTSTAMP:20261231T043856Z
+SEQUENCE:6
 DTSTART:20261230T163000Z
 DTEND:20261230T180000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam 3rd place 🥉: 🇪🇸 Alcaraz v
@@ -86,11 +86,10 @@ LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\, first match
  \n🇬🇧 UK start: Wed 30 Dec\, 16:30 (7:30pm Riyadh)\n🥉 Carlos Alcar
  az 🇪🇸 (lost to Musetti 4-6 5-7) vs Alexander Zverev 🇩🇪 (lost t
- o Djokovic 3-6 4-6)\n⏭️ Next: the Final\, Musetti vs Djokovic\, not be
- fore 18:00 UK\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djokovic 🇷
- 🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casper Ruud 🇳
- 🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Arena\, Ri
- yadh
+ o Djokovic 3-6 4-6)\n✅ Result: Alcaraz won 6-3 6-1\n👑 Field: Carlos A
+ lcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪 ·
+  Daniil Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺
+  UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -509,8 +508,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97d62b8e-504c-4753-9919-291a7a92b31f@claude-sports
-DTSTAMP:20261229T044541Z
-SEQUENCE:3
+DTSTAMP:20261231T043856Z
+SEQUENCE:4
 DTSTART:20261230T180000Z
 DTEND:20261230T200000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam Final 🏆: 🇮🇹 Musetti vs Dj
@@ -519,11 +518,11 @@ LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · the Final\n🇬🇧 UK st
  art: Wed 30 Dec\, not before 18:00 (9pm Riyadh) · after the 3rd-place mat
  ch\n🏆 Lorenzo Musetti 🇮🇹 (beat Medvedev and Alcaraz) vs Novak Djo
- kovic 🇷🇸 (beat Zverev)\n💰 $6 million to the winner · 🆕 a new 
- champion is guaranteed\n👑 Field: Carlos Alcaraz 🇪🇸 · Novak Djoko
- vic 🇷🇸 · Alexander Zverev 🇩🇪 · Daniil Medvedev · Casper Ruu
- d 🇳🇴 · Lorenzo Musetti 🇮🇹\n📺 UK: Netflix\n🏟️ ANB Aren
- a\, Riyadh
+ kovic 🇷🇸 (beat Zverev)\n✅ Result: Musetti won 6-2 5-7 7-6(4)\n💰
+  $6 million to the winner · 🆕 a first-time champion\n👑 Field: Carlo
+ s Alcaraz 🇪🇸 · Novak Djokovic 🇷🇸 · Alexander Zverev 🇩🇪
+  · Daniil Medvedev · Casper Ruud 🇳🇴 · Lorenzo Musetti 🇮🇹\n
+ 📺 UK: Netflix\n🏟️ ANB Arena\, Riyadh
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

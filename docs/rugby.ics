@@ -9,7 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:d2b17eaa-2d17-4d18-9fef-bc578fc6c2ee@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270205T201000Z
 DTEND:20270205T221000Z
 SUMMARY:🏉 🇮🇪 Ireland vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿
@@ -17,9 +18,8 @@ LOCATION:Aviva Stadium\nLansdowne Rd\, Dublin 4\, Ireland
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lansdowne Rd, Dublin 4, Ir
  eland";X-APPLE-RADIUS=300;X-TITLE="Aviva Stadium":geo:53.3352,-6.2285
 DESCRIPTION:🏆 Guinness Six Nations · Round 1\n🇬🇧 UK kick-off: Fri
-  05 Feb\, 20:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Aviva Stadium\
- , Dublin\n🇮🇪 Ireland (home) · 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England 
- (away)
+  05 Feb\, 20:10\n📺 UK: ITV (free-to-air)\n🏟️ Aviva Stadium\, Dubli
+ n\n🇮🇪 Ireland (home) · 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -30,7 +30,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6dce1fc4-658c-4a70-9f2d-235de45b61e7@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270206T141000Z
 DTEND:20270206T161000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Italy 🇮🇹
@@ -40,9 +41,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roseburn St, Edinburgh EH1
  2 5PJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Scottish Gas Murrayfiel
  d":geo:55.9422,-3.2409
 DESCRIPTION:🏆 Guinness Six Nations · Round 1\n🇬🇧 UK kick-off: Sat
-  06 Feb\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Scottish Gas M
- urrayfield\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 
- 🇮🇹 Italy (Azzurri) (away)
+  06 Feb\, 14:10\n📺 UK: BBC (free-to-air)\n🏟️ Scottish Gas Murrayfi
+ eld\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 🇮🇹 
+ Italy (Azzurri) (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -95,7 +96,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d90f5409-1a91-48e1-90f7-4483ab4a59a0@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270213T164000Z
 DTEND:20270213T184000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Wales 🏴󠁧󠁢
@@ -106,9 +108,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roseburn St, Edinburgh EH1
  2 5PJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Scottish Gas Murrayfiel
  d":geo:55.9422,-3.2409
 DESCRIPTION:🏆 Guinness Six Nations · Round 2\n🇬🇧 UK kick-off: Sat
-  13 Feb\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Scottish Gas M
- urrayfield\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 
- 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (away)
+  13 Feb\, 16:40\n📺 UK: BBC (free-to-air)\n🏟️ Scottish Gas Murrayfi
+ eld\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 🏴󠁧
+ 󠁢󠁷󠁬󠁳󠁿 Wales (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -119,7 +121,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:923c923a-6442-4f55-b2ea-c26c22010be4@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270214T151000Z
 DTEND:20270214T171000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs France 🇫🇷
@@ -129,9 +132,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="200 Whitton Rd, Twickenham
   TW2 7BA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Allianz Stadium, Twi
  ckenham":geo:51.4559,-0.3415
 DESCRIPTION:🏆 Guinness Six Nations · Round 2\n🇬🇧 UK kick-off: Sun
-  14 Feb\, 15:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Allianz Stadiu
- m\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 
- 🇫🇷 France (Les Bleus) (away)
+  14 Feb\, 15:10\n📺 UK: ITV (free-to-air)\n🏟️ Allianz Stadium\, Twi
+ ckenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 🇫🇷 
+ France (Les Bleus) (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -142,7 +145,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:41274fec-2d66-417d-8012-b64368e800c7@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270220T141000Z
 DTEND:20270220T161000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales vs Ireland 🇮🇪
@@ -152,9 +156,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Westgate St, Cardiff CF10
  1NS, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Principality Stadium":geo
  :51.4782,-3.1826
 DESCRIPTION:🏆 Guinness Six Nations · Round 3\n🇬🇧 UK kick-off: Sat
-  20 Feb\, 14:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Principality S
- tadium\, Cardiff\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 🇮🇪 Ir
- eland (away)
+  20 Feb\, 14:10\n📺 UK: BBC (free-to-air)\n🏟️ Principality Stadium\
+ , Cardiff\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 🇮🇪 Ireland (
+ away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -165,7 +169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe7fd8a2-0e58-41ed-8e31-9869e2ec2e41@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270220T164000Z
 DTEND:20270220T184000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Italy 🇮🇹
@@ -175,9 +180,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="200 Whitton Rd, Twickenham
   TW2 7BA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Allianz Stadium, Twi
  ckenham":geo:51.4559,-0.3415
 DESCRIPTION:🏆 Guinness Six Nations · Round 3\n🇬🇧 UK kick-off: Sat
-  20 Feb\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Allianz Stadiu
- m\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 
- 🇮🇹 Italy (Azzurri) (away)
+  20 Feb\, 16:40\n📺 UK: ITV (free-to-air)\n🏟️ Allianz Stadium\, Twi
+ ckenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 England (home) · 🇮🇹 
+ Italy (Azzurri) (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -209,7 +214,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e3e2be9-232e-4755-bacb-0d99c7fcb501@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270305T201000Z
 DTEND:20270305T221000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland vs Ireland 🇮🇪
@@ -219,9 +225,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Roseburn St, Edinburgh EH1
  2 5PJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Scottish Gas Murrayfiel
  d":geo:55.9422,-3.2409
 DESCRIPTION:🏆 Guinness Six Nations · Round 4\n🇬🇧 UK kick-off: Fri
-  05 Mar\, 20:10\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Scottish Gas M
- urrayfield\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 
- 🇮🇪 Ireland (away)
+  05 Mar\, 20:10\n📺 UK: BBC (free-to-air)\n🏟️ Scottish Gas Murrayfi
+ eld\, Edinburgh\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (home) · 🇮🇪 
+ Ireland (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -254,7 +260,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6225d2e-d9b8-436b-8956-829a58539024@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270306T164000Z
 DTEND:20270306T184000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales vs England 🏴󠁧󠁢󠁥
@@ -265,9 +272,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Westgate St, Cardiff CF10
  1NS, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Principality Stadium":geo
  :51.4782,-3.1826
 DESCRIPTION:🏆 Guinness Six Nations · Round 4\n🇬🇧 UK kick-off: Sat
-  06 Mar\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n🏟️ Principality S
- tadium\, Cardiff\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 🏴󠁧
- 󠁢󠁥󠁮󠁧󠁿 England (away)
+  06 Mar\, 16:40\n📺 UK: ITV (free-to-air)\n🏟️ Principality Stadium\
+ , Cardiff\n🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales (home) · 🏴󠁧󠁢󠁥
+ 󠁮󠁧󠁿 England (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -300,7 +307,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c7c1aaf8-0f24-403d-9c57-17745929d281@claude-sports
-DTSTAMP:20261215T055546Z
+DTSTAMP:20261231T043856Z
+SEQUENCE:1
 DTSTART:20270313T164000Z
 DTEND:20270313T184000Z
 SUMMARY:🏉 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Scotland 🏴󠁧󠁢
@@ -311,9 +319,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="200 Whitton Rd, Twickenham
   TW2 7BA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Allianz Stadium, Twi
  ckenham":geo:51.4559,-0.3415
 DESCRIPTION:🏆 Guinness Six Nations · Round 5 · Super Saturday\n🇬
- 🇧 UK kick-off: Sat 13 Mar\, 16:40\n📺 UK: BBC or ITV (free-to-air)\n
- 🏟️ Allianz Stadium\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧
- 󠁿 England (home) · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (away)
+ 🇧 UK kick-off: Sat 13 Mar\, 16:40\n📺 UK: ITV (free-to-air)\n🏟️ 
+ Allianz Stadium\, Twickenham\, London\n🏴󠁧󠁢󠁥󠁮󠁧󠁿 Englan
+ d (home) · 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

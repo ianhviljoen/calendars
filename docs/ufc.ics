@@ -82,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c6a985e-ca39-4079-9d20-2ad0096d98e1@claude-sports
-SEQUENCE:1
-DTSTAMP:20261230T044040Z
+SEQUENCE:2
+DTSTAMP:20261231T043856Z
 DTSTART:20270207T010000Z
 DTEND:20270207T040000Z
 SUMMARY:🥊 UFC Fight Night Sydney: 🇦🇺 Quillan Salkilld vs Benoît S
@@ -96,9 +96,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="19 Edwin Flack Ave, Sydney
 DESCRIPTION:🥊 UFC Fight Night Sydney\n👊 Main event: 🇦🇺 Quillan 
  Salkilld vs 🇫🇷 Benoît Saint Denis · Lightweight\n🇬🇧 UK main 
  card: Sun 07 Feb\, 01:00\n🇺🇸 US main card: 8pm ET\n🇦🇺 Local ti
- me in Sydney: Sun 7 Feb\, midday\n⏰ Start time TBC: ESPN lists 2pm ET (1
- 9:00 UK Sat 6 Feb)\, which may be the prelims\n📺 UK: TNT Sports (TBC) 
- · US: Paramount+\n🏟️ Afterpay Arena\, Sydney\, Australia
+ me in Sydney: Sun 7 Feb\, midday\n⏰ Times from ufc.com (30 Dec): prelims
+  22:00 UK Sat · main card 01:00 Sun\n📺 UK: TNT Sports (TBC) · US: Par
+ amount+\n🏟️ Afterpay Arena\, Sydney\, Australia
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

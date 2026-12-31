@@ -68,15 +68,15 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
-DTSTAMP:20261230T043302Z
-SEQUENCE:5
+DTSTAMP:20261231T043258Z
+SEQUENCE:6
 SUMMARY:🚀 Falcon 9 · USSF-494
-DTSTART:20270104T001100Z
-DTEND:20270104T041100Z
+DTSTART:20270108T230200Z
+DTEND:20270109T030200Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
 DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
- h time: Mon 04 Jan\, 00:11\n🪟 Window: 00:11–04:11 UK\n🕘 Local time
- : Sun 03 Jan\, 16:11 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
+ h time: Fri 08 Jan\, 23:02\n🪟 Window: 23:02–03:02 UK\n🕘 Local time
+ : Fri 08 Jan\, 15:02 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
  97 · landing: Of Course I Still Love You\n📺 Webcast: https://www.youtu
  be.com/watch?v=uIQvVStUl_k\nℹ️ A classified mission for the United Sta
  tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
@@ -91,21 +91,46 @@ TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:935c53f8-218c-425f-9644-6d083e9aa2fc@claude-sports
-DTSTAMP:20261226T043303Z
-SEQUENCE:4
-SUMMARY:🚀 Falcon 9 · Starlink Group 15-19
-DTSTART:20270102T173800Z
-DTEND:20270102T213800Z
+UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@claude-sports
+DTSTAMP:20261231T043258Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-05)
+DTSTART:20270107T234900Z
+DTEND:20270108T030600Z
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+DESCRIPTION:🛰️ Mission: Amazon Leo (LF-05) · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Thu 07 Jan\, 23:49 (TBC)\n🪟 Window: 23:49–03:06 
+ UK\n🕘 Local time: Thu 07 Jan\, 18:49 (Cape Canaveral SFS)\n⏳ Date/tim
+ e to be confirmed\n🔁 Booster Unknown F9 · landing: A Shortfall of Grav
+ itas\n📺 Webcast: usually live on X (@SpaceX) and spacex.com · TBC\nℹ
+ ️ Amazon Leo\, formerly known as Project Kuiper\, is a mega constellatio
+ n of satellites in Low Earth Orbit designed to offer broadband internet ac
+ cess managed by Kuiper Systems LLC\, a subsidiary of Ama…\n🏟️ Space
+  Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space
+  Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb@claude-sports
+DTSTAMP:20261231T043258Z
+SEQUENCE:0
+SUMMARY:🚀 Falcon 9 · USSF-xxx ("R-10")
+DTSTART:20270110T024500Z
+DTEND:20270110T064500Z
 LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
-DESCRIPTION:🛰️ Mission: Starlink Group 15-19 · Low Earth Orbit\n🇬
- 🇧 UK launch time: Sat 02 Jan\, 17:38\n🪟 Window: 17:38–21:38 UK\n
- 🕘 Local time: Sat 02 Jan\, 09:38 (Vandenberg SFB)\n✅ Go for launch\n
- 🔁 Booster B1082 · landing: Of Course I Still Love You\n📺 Webcast: h
- ttps://www.youtube.com/watch?v=MZD8P9Wz-BY\nℹ️ A batch of 27 satellite
- s for the Starlink mega-constellation - SpaceX's project for space-based I
- nternet communication system.\n🏟️ Space Launch Complex 4E\, Vandenber
- g SFB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
+DESCRIPTION:🛰️ Mission: USSF-xxx ("R-10") · Low Earth Orbit\n🇬🇧
+  UK launch time: Sun 10 Jan\, 02:45 (TBC)\n🪟 Window: 02:45–06:45 UK\n
+ 🕘 Local time: Sat 09 Jan\, 18:45 (Vandenberg SFB)\n⏳ Date/time to be 
+ confirmed\n🔁 Booster Unknown F9 · landing: Of Course I Still Love You\
+ n📺 Webcast: usually live on X (@SpaceX) and spacex.com · TBC\nℹ️ N
+ ote: USSF designation TBD.\n🏟️ Space Launch Complex 4E\, Vandenberg S
+ FB\, CA\, USA\n🔗 Source: The Space Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM
