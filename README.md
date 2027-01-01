@@ -17,7 +17,8 @@ iPhone and Mac follow every change without anything being imported.
 | 📈 Markets (US) | https://ianhviljoen.github.io/calendars/markets.ics |
 | 💡 Tech & AI | https://ianhviljoen.github.io/calendars/tech.ics |
 | 🤖 AI Releases | https://ianhviljoen.github.io/calendars/ai.ics |
-| 🏆 Big Sport | https://ianhviljoen.github.io/calendars/bigsport.ics |
+| 🎯 Darts | https://ianhviljoen.github.io/calendars/darts.ics |
+| 🏀 NBA | https://ianhviljoen.github.io/calendars/nba.ics |
 | 🎙️ Politics & Talks | https://ianhviljoen.github.io/calendars/politics.ics |
 | 🗳️ Elections | https://ianhviljoen.github.io/calendars/elections.ics |
 | 🇬🇧 UK Dates | https://ianhviljoen.github.io/calendars/uk.ics |
