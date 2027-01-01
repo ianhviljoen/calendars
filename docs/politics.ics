@@ -9,12 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:16df7669-b315-56f3-ad85-d1d4680a3458@claude-sports
-DTSTAMP:20261227T043945Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270114
 SUMMARY:🎙️ 🇺🇸 NatCon 6 · National Conservatism Conference
-LOCATION:Capital Hilton\n1001 16th St NW\, Washington\, DC 20036
+LOCATION:Capital Hilton\n1001 16th St NW\, Washington\, DC 20036\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 16th St NW, Washingto
+ n, DC 20036, United States";X-APPLE-RADIUS=300;X-TITLE="Capital Hilton":ge
+ o:38.90316,-77.03598
 DESCRIPTION:🎙️ Edmund Burke Foundation's National Conservatism confere
  nce · 11–13 Jan\n🗣️ Speakers include Michael Knowles\, Jack Posobi
  ec\, Kevin Roberts\, Doug Wilson\, Sen. Jim Banks\, Sen. Mike Lee\, Sen. E
@@ -43,13 +47,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f50bd32-f44e-5985-ad6a-0c1e99048d88@claude-sports
-DTSTAMP:20261222T001831Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270419
 SUMMARY:🎙️ 🇺🇸 CPAC USA 2027
 LOCATION:Gaylord Palms Resort & Convention Center\n6000 W Osceola Pkwy\, Ki
- ssimmee\, FL 34746
+ ssimmee\, FL 34746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6000 W Osceola Pkwy, Kissi
+ mmee, FL 34746, United States";X-APPLE-RADIUS=300;X-TITLE="Gaylord Palms R
+ esort & Convention Center":geo:28.3425,-81.52793
 DESCRIPTION:🎙️ Conservative Political Action Conference · 14–18 Apr
   (Orlando area)\n🗣️ Speakers announced weekly\n📡 Main stage livest
  reamed\n🎟️ General $47 · Youth $45 · VIP ~$900\n🔗 usa.cpac.org
@@ -58,12 +65,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e605d10-b082-53d4-b115-b8430f9a9a2d@claude-sports
-DTSTAMP:20261222T001831Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270607
 SUMMARY:🎙️ 🇺🇸 TPUSA Women's Leadership Summit 2027
-LOCATION:West Palm Beach\, FL
+LOCATION:West Palm Beach\nFL\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="FL, United States";X-APPLE
+ -RADIUS=8000;X-TITLE="West Palm Beach":geo:26.71536,-80.05329
 DESCRIPTION:🎙️ Turning Point USA summit · 4–6 Jun\n🗣️ Speakers
   'coming soon'\n🔗 wls2027.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -71,12 +80,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3d900f41-01c2-5f19-9b87-60cdeecfa827@claude-sports
-DTSTAMP:20261222T001831Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270715
 SUMMARY:🎙️ 🇬🇧 ARC 2027 · London (Jordan Peterson's forum)
-LOCATION:Olympia London\nHammersmith Rd\, London W14 8UX
+LOCATION:Olympia London\nHammersmith Rd\, London W14 8UX\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Hammersmith Rd, London W14
+  8UX, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Olympia London":geo:51.4
+ 9629,-0.21058
 DESCRIPTION:🎙️ Alliance for Responsible Citizenship conference · open
  ing banquet Sun 11 Jul\, conference 12–14 Jul\n🗣️ Speakers not anno
  unced yet\n🔗 arc-conference.com
@@ -85,12 +97,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d9257553-ec46-56e2-804c-684032c66d91@claude-sports
-DTSTAMP:20261222T001831Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271216
 DTEND;VALUE=DATE:20271220
 SUMMARY:🎙️ 🇺🇸 AmericaFest 2027 (Turning Point USA)
-LOCATION:Phoenix Convention Center\n100 N 3rd St\, Phoenix\, AZ 85004
+LOCATION:Phoenix Convention Center\n100 N 3rd St\, Phoenix\, AZ 85004\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 N 3rd St, Phoenix, AZ 
+ 85004, United States";X-APPLE-RADIUS=300;X-TITLE="Phoenix Convention Cente
+ r":geo:33.44934,-112.06938
 DESCRIPTION:🎙️ Turning Point USA's big annual conference · 16–19 De
  c\n🇬🇧 Phoenix is 7 hours behind the UK\n🗣️ Speakers not announc
  ed yet (2026: JD Vance\, Erika Kirk\, Pete Hegseth\, Donald Trump Jr.)\n

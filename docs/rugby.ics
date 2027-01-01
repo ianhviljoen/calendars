@@ -408,11 +408,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4999909e-4d7f-4df3-86c0-9761069a768a@claude-sports
-DTSTAMP:20261215T055546Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270717T071000Z
 DTEND:20270717T091000Z
 SUMMARY:🏉 🇳🇿 New Zealand vs South Africa 🇿🇦
-LOCATION:One New Zealand Stadium\nChristchurch\, New Zealand
+LOCATION:One New Zealand Stadium\nChristchurch Central City\, Christchurch\
+ , New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Christchurch Central City,
+  Christchurch, New Zealand";X-APPLE-RADIUS=300;X-TITLE="One New Zealand St
+ adium":geo:-43.53403,172.64417
 DESCRIPTION:🏆 Rugby Championship\n🇬🇧 UK kick-off: Sat 17 Jul\, 08:
  10\n🕐 Local kick-off: 19:10 Christchurch\n📺 UK: Sky Sports (TBC)\n
  🏟️ One New Zealand Stadium\, Christchurch\n🇳🇿 New Zealand (All 
@@ -427,14 +432,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:52ddd9e2-7837-4cf3-8fd3-28b1403b86a4@claude-sports
-DTSTAMP:20261215T055546Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:🏉 🇦🇺 Australia vs Argentina 🇦🇷
 LOCATION:North Queensland Stadium\nTownsville City QLD 4810\, Australia
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Townsville City QLD 4810, 
  Australia";X-APPLE-RADIUS=300;X-TITLE="North Queensland Stadium":geo:-19.2
- 58,146.817
+ 6623,146.81643
 DESCRIPTION:🏆 Rugby Championship\n⏰ Kick-off time TBC\n📺 UK: Sky Sp
  orts (TBC)\n🏟️ North Queensland Stadium\, Townsville\n🇦🇺 Austra
  lia (Wallabies) (home) · 🇦🇷 Argentina (Los Pumas) (away)
@@ -443,13 +449,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd14c6a5-f004-4826-b78f-b4a243972e1d@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270731T054500Z
 DTEND:20270731T074500Z
 SUMMARY:🏉 🇦🇺 Australia vs New Zealand 🇳🇿
 LOCATION:Melbourne Cricket Ground\nBrunton Ave\, Richmond VIC 3002\, Austra
  lia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Brunton Ave, Richmond VIC 
+ 3002, Australia";X-APPLE-RADIUS=300;X-TITLE="Melbourne Cricket Ground":geo
+ :-37.81991,144.98323
 DESCRIPTION:🏆 Rugby Championship · Bledisloe Cup\n🇬🇧 UK kick-off:
   Sat 31 Jul\, 06:45\n🕐 Local kick-off: 15:45 Melbourne\n📺 UK: Sky Sp
  orts (TBC)\n🏟️ Melbourne Cricket Ground (MCG)\, Melbourne\n🇦🇺 A
@@ -531,13 +540,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:54e24b93-f6f3-4613-9b96-36eebe9b55a5@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270918T080000Z
 DTEND:20270918T100000Z
 SUMMARY:🏉 🇿🇦 South Africa vs Fiji 🇫🇯
 LOCATION:polytec Stadium (Central Coast Stadium)\nDane Dr\, Gosford NSW 225
  0\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Dane Dr, Gosford NSW 2250,
+  Australia";X-APPLE-RADIUS=300;X-TITLE="polytec Stadium (Central Coast Sta
+ dium)":geo:-33.42803,151.33801
 DESCRIPTION:🏉 Rugby World Cup warm-up · Springboks' final warm-up\n🇬
  🇧 UK kick-off: Sat 18 Sep\, 09:00\n🕐 Local kick-off: 18:00 Gosford\n
  📺 UK: Sky Sports (TBC)\n🏟️ polytec Stadium\, Gosford\n🇿🇦 Sou
@@ -686,14 +698,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fb195ac8-b5fb-4d2f-ae12-68719592acaa@claude-sports
-DTSTAMP:20261215T055546Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271003T101500Z
 DTEND:20271003T121500Z
 SUMMARY:🏉 🇬🇪 Georgia vs Romania 🇷🇴
 LOCATION:North Queensland Stadium\nTownsville City QLD 4810\, Australia
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Townsville City QLD 4810, 
  Australia";X-APPLE-RADIUS=300;X-TITLE="North Queensland Stadium":geo:-19.2
- 58,146.817
+ 6623,146.81643
 DESCRIPTION:🏆 Rugby World Cup 2027 · Pool B\n🇬🇧 UK kick-off: Sun 
  03 Oct\, 11:15\n🕐 Local kick-off: 20:15 Townsville\n📺 UK: ITV\n🏟
  ️ North Queensland Stadium\, Townsville\n🇬🇪 Georgia (Lelos) (home)
@@ -1647,12 +1660,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:42d816ba-9a98-49f7-9eed-ca341687246b@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:🏉 🇰🇪 Nairobi Sevens · SVNS 2
-LOCATION:Talanta Sports Stadium\, Nairobi
+LOCATION:Talanta Sports Stadium\nJamhuri\, Nairobi\, Kenya
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Jamhuri, Nairobi, Kenya";X
+ -APPLE-RADIUS=300;X-TITLE="Talanta Sports Stadium":geo:-1.30577,36.74961
 DESCRIPTION:🏆 HSBC SVNS 2 2027 · second division of rugby sevens\n🗓
  ️ Sat 23 – Sun 24 Jan · Round 1 of 3\n👥 Men: Great Britain 🇬
  🇧 · Germany 🇩🇪 · Hong Kong China 🇭🇰 · Kenya 🇰🇪 · 
@@ -1665,12 +1680,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6570cf58-bd55-4ab6-977d-89c55fccbdd5@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270201
 SUMMARY:🏉 🇸🇬 Singapore Sevens · SVNS
-LOCATION:National Stadium\, Singapore
+LOCATION:National Stadium\n1 Stadium Dr\, Singapore 397629
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Stadium Dr, Singapore 39
+ 7629";X-APPLE-RADIUS=300;X-TITLE="National Stadium":geo:1.30449,103.87434
 DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 30 – 
  Sun 31 Jan · Round 3 of 6\n🅰️ Pool A: Argentina 🇦🇷 · France 
  🇫🇷 · Australia 🇦🇺 · Spain 🇪🇸\n🅱️ Pool B: South Af
@@ -1683,12 +1700,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8b595fc4-9b0d-4f32-beb6-71297b8b4dc8@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270208
 SUMMARY:🏉 🇦🇺 Perth Sevens · SVNS
-LOCATION:HBF Park\, Perth
+LOCATION:HBF Park\n310 Pier St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="310 Pier St, Perth WA 6000
+ , Australia";X-APPLE-RADIUS=300;X-TITLE="HBF Park":geo:-31.94573,115.86992
 DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 6 – S
  un 7 Feb · Round 4 of 6\n👥 Men: Argentina 🇦🇷 · Australia 🇦
  🇺 · Fiji 🇫🇯 · France 🇫🇷 · New Zealand 🇳🇿 · South 
@@ -1700,12 +1719,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:db4879b4-7914-42ed-9f96-680bf0d50b4e@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270222
 SUMMARY:🏉 🇺🇾 Montevideo Sevens · SVNS 2
-LOCATION:Estadio Charrúa\, Montevideo
+LOCATION:Estadio Charrúa\nMontevideo\, Uruguay
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Montevideo, Uruguay";X-APP
+ LE-RADIUS=300;X-TITLE="Estadio Charrúa":geo:-34.87849,-56.0894
 DESCRIPTION:🏆 HSBC SVNS 2 2027 · second division of rugby sevens\n🗓
  ️ Sat 20 – Sun 21 Feb · Round 2 of 3\n👥 Men: Great Britain 🇬
  🇧 · Germany 🇩🇪 · Hong Kong China 🇭🇰 · Kenya 🇰🇪 · 
@@ -1717,12 +1738,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c0774901-8711-44ef-905e-bdd35f370659@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:🏉 🇧🇷 São Paulo Sevens · SVNS 2
-LOCATION:Nicolau Alayon Stadium\, São Paulo
+LOCATION:Estádio Nicolau Alayon\nRua Comendador Sousa 348\, São Paulo\, B
+ razil
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rua Comendador Sousa 348, 
+ São Paulo, Brazil";X-APPLE-RADIUS=300;X-TITLE="Estádio Nicolau Alayon":g
+ eo:-23.51832,-46.68526
 DESCRIPTION:🏆 HSBC SVNS 2 2027 · second division of rugby sevens\n🗓
  ️ Sat 27 – Sun 28 Feb · Round 3 of 3\n👥 Men: Great Britain 🇬
  🇧 · Germany 🇩🇪 · Hong Kong China 🇭🇰 · Kenya 🇰🇪 · 
@@ -1735,12 +1760,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:96da3554-9383-43f6-b156-cae20f953e3e@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270308
 SUMMARY:🏉 🇨🇦 Vancouver Sevens · SVNS
-LOCATION:BC Place\, Vancouver
+LOCATION:BC Place\n777 Pacific Blvd\, Vancouver\, BC V6B 4Y8\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="777 Pacific Blvd, Vancouve
+ r, BC V6B 4Y8, Canada";X-APPLE-RADIUS=300;X-TITLE="BC Place":geo:49.27669,
+ -123.11201
 DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 6 – S
  un 7 Mar · Round 5 of 6\n👥 Men: Argentina 🇦🇷 · Australia 🇦
  🇺 · Fiji 🇫🇯 · France 🇫🇷 · New Zealand 🇳🇿 · South 
@@ -1752,12 +1780,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8cff2382-9aa0-4379-a582-26d70ec4f086@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:🏉 🇺🇸 New York Sevens · SVNS
-LOCATION:Sports Illustrated Stadium\, Harrison\, NJ
+LOCATION:Sports Illustrated Stadium\n600 Cape May St\, Harrison\, NJ 07029\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 Cape May St, Harrison,
+  NJ 07029, United States";X-APPLE-RADIUS=300;X-TITLE="Sports Illustrated S
+ tadium":geo:40.73689,-74.15026
 DESCRIPTION:🏆 HSBC SVNS Series 2027 · rugby sevens\n🗓️ Sat 13 – 
  Sun 14 Mar · Round 6 of 6\n👥 Men: Argentina 🇦🇷 · Australia 🇦
  🇺 · Fiji 🇫🇯 · France 🇫🇷 · New Zealand 🇳🇿 · South 
@@ -1769,12 +1801,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bc4314c0-79aa-46a1-aa05-1b4a9bf1fd9a@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:🏉 🇭🇰 Hong Kong Sevens · SVNS World Championship
-LOCATION:Kai Tak Stadium\, Hong Kong
+LOCATION:Kai Tak Stadium\nKowloon City\, Hong Kong
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kowloon City, Hong Kong";X
+ -APPLE-RADIUS=300;X-TITLE="Kai Tak Stadium":geo:22.32217,114.19736
 DESCRIPTION:🏆 HSBC SVNS World Championship 2027 · rugby sevens\n🗓️
   Fri 9 – Sun 11 Apr · Event 1 of 3\n👥 12 men's teams: the 8 Series t
  eams plus the top 4 from SVNS 2\n🇬🇧 UK match times: TBC (Hong Kong i
@@ -1785,12 +1819,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:94908f93-d171-45e9-ae14-8f092be23453@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270524
 SUMMARY:🏉 🇪🇸 Valladolid Sevens · SVNS World Championship
-LOCATION:Estadio José Zorrilla\, Valladolid
+LOCATION:Estadio José Zorrilla\nValladolid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Valladolid, Spain";X-APPLE
+ -RADIUS=300;X-TITLE="Estadio José Zorrilla":geo:41.64458,-4.76126
 DESCRIPTION:🏆 HSBC SVNS World Championship 2027 · rugby sevens\n🗓️
   Fri 21 – Sun 23 May · Event 2 of 3\n👥 12 men's teams: the 8 Series 
  teams plus the top 4 from SVNS 2\n🇬🇧 UK match times: TBC (Spain is 1
@@ -1801,12 +1837,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:27681866-3b42-4099-a021-5c4c68e24874@claude-sports
-DTSTAMP:20261225T144000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:🏉 🇫🇷 Bordeaux Sevens · SVNS World Championship
-LOCATION:Stade Atlantique\, Bordeaux
+LOCATION:Stade Atlantique\nCours Jules Ladoumègue\, 33300 Bordeaux\, Franc
+ e
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Cours Jules Ladoumègue, 3
+ 3300 Bordeaux, France";X-APPLE-RADIUS=300;X-TITLE="Stade Atlantique":geo:4
+ 4.89756,-0.56163
 DESCRIPTION:🏆 HSBC SVNS World Championship 2027 · rugby sevens\n🗓️
   Fri 28 – Sun 30 May · Event 3 of 3 · world champions decided\n👥 12
   men's teams: the 8 Series teams plus the top 4 from SVNS 2\n🏅 The top 

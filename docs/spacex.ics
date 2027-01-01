@@ -9,12 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:9b9db235-8ffb-4569-b09b-0e852ad231a0@claude-sports
-DTSTAMP:20261228T043255Z
-SEQUENCE:4
+DTSTAMP:20270101T060654Z
+SEQUENCE:6
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-04) ✅
 DTSTART:20261219T111800Z
 DTEND:20261219T114800Z
-LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Cape Canaveral SFS, FL, Un
+ ited States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 40":geo:28.5
+ 6194122,-80.57735736
 DESCRIPTION:🛰️ Mission: Amazon Leo (LF-04) · Low Earth Orbit\n🇬
  🇧 UK launch time: Sat 19 Dec\, 11:18\n🪟 Window: 08:54–11:18 UK\n
  🕘 Local time: Sat 19 Dec\, 06:18 (Cape Canaveral SFS)\n✅ Launched suc
@@ -30,12 +33,15 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:82873f6f-dc68-46bd-a3cb-456a3871ed27@claude-sports
-DTSTAMP:20261228T043255Z
-SEQUENCE:3
+DTSTAMP:20270101T060654Z
+SEQUENCE:5
 SUMMARY:🚀 Starship · Starlink Group 31-3 (Starship Flight 16) ✅
 DTSTART:20261221T211357Z
 DTEND:20261221T221500Z
-LOCATION:Orbital Launch Pad 2\nSpaceX Starbase\, TX\, USA
+LOCATION:Orbital Launch Pad 2\nSpaceX Starbase\, TX\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="SpaceX Starbase, TX, Unite
+ d States";X-APPLE-RADIUS=800;X-TITLE="Orbital Launch Pad 2":geo:25.99677,-
+ 97.15799
 DESCRIPTION:🛰️ Mission: Starlink Group 31-3 (Starship Flight 16) · Lo
  w Earth Orbit\n🇬🇧 UK launch time: Mon 21 Dec\, 21:13\n🪟 Window: 2
  1:00–22:15 UK\n🕘 Local time: Mon 21 Dec\, 15:13 (SpaceX Starbase)\n
@@ -49,12 +55,15 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:3cdb9dee-b5cb-406c-bbd1-06a219930fb7@claude-sports
-DTSTAMP:20261228T043255Z
-SEQUENCE:8
+DTSTAMP:20270101T060654Z
+SEQUENCE:10
 SUMMARY:🚀 Falcon 9 · Starlink Group 15-21 ✅
 DTSTART:20261226T222802Z
 DTEND:20261226T231800Z
-LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vandenberg SFB, CA, United
+  States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 4E":geo:34.632,-
+ 120.611
 DESCRIPTION:🛰️ Mission: Starlink Group 15-21 · Low Earth Orbit\n🇬
  🇧 UK launch time: Sat 26 Dec\, 22:28\n🪟 Window: 19:18–23:18 UK\n
  🕘 Local time: Sat 26 Dec\, 14:28 (Vandenberg SFB)\n✅ Launched success
@@ -68,12 +77,15 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@claude-sports
-DTSTAMP:20270101T043303Z
-SEQUENCE:1
+DTSTAMP:20270101T060654Z
+SEQUENCE:3
 SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-05)
 DTSTART:20270107T235900Z
 DTEND:20270108T035900Z
-LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Cape Canaveral SFS, FL, Un
+ ited States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 40":geo:28.5
+ 6194122,-80.57735736
 DESCRIPTION:🛰️ Mission: Amazon Leo (LF-05) · Low Earth Orbit\n🇬
  🇧 UK launch time: Thu 07 Jan\, 23:59\n🪟 Window: 23:59–04:10 UK\n
  🕘 Local time: Thu 07 Jan\, 18:59 (Cape Canaveral SFS)\n✅ Go for launc
@@ -93,12 +105,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
-DTSTAMP:20261231T043258Z
-SEQUENCE:6
+DTSTAMP:20270101T060654Z
+SEQUENCE:8
 SUMMARY:🚀 Falcon 9 · USSF-494
 DTSTART:20270108T230200Z
 DTEND:20270109T030200Z
-LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vandenberg SFB, CA, United
+  States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 4E":geo:34.632,-
+ 120.611
 DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
  h time: Fri 08 Jan\, 23:02\n🪟 Window: 23:02–03:02 UK\n🕘 Local time
  : Fri 08 Jan\, 15:02 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
@@ -117,12 +132,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec63207-4b41-4a8c-ad8b-1d8f1d9031fb@claude-sports
-DTSTAMP:20261231T043258Z
-SEQUENCE:0
+DTSTAMP:20270101T060654Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon 9 · USSF-xxx ("R-10")
 DTSTART:20270110T024500Z
 DTEND:20270110T064500Z
-LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vandenberg SFB, CA, United
+  States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 4E":geo:34.632,-
+ 120.611
 DESCRIPTION:🛰️ Mission: USSF-xxx ("R-10") · Low Earth Orbit\n🇬🇧
   UK launch time: Sun 10 Jan\, 02:45 (TBC)\n🪟 Window: 02:45–06:45 UK\n
  🕘 Local time: Sat 09 Jan\, 18:45 (Vandenberg SFB)\n⏳ Date/time to be 
@@ -140,12 +158,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cde8d0ac-6b26-4da7-8c96-58666b0ab26d@claude-sports
-DTSTAMP:20261230T043302Z
-SEQUENCE:0
+DTSTAMP:20270101T060654Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon 9 · NROL-159
 DTSTART:20270112T182000Z
 DTEND:20270112T185000Z
-LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, USA
+LOCATION:Space Launch Complex 4E\nVandenberg SFB\, CA\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vandenberg SFB, CA, United
+  States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 4E":geo:34.632,-
+ 120.611
 DESCRIPTION:🛰️ Mission: NROL-159 · Low Earth Orbit\n🇬🇧 UK launc
  h time: Tue 12 Jan\, 18:20\n🪟 Window: 18:20–18:50 UK\n🕘 Local time
  : Tue 12 Jan\, 10:20 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
@@ -165,12 +186,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3a1a032-5cca-4733-9ca8-04a5a1dba222@claude-sports
-DTSTAMP:20261218T193952Z
-SEQUENCE:1
+DTSTAMP:20270101T060654Z
+SEQUENCE:3
 SUMMARY:🚀 👨‍🚀 Falcon 9 · Vast-PAM-1 (Vast ISS Mission 1)
 DTSTART;VALUE=DATE:20270713
 DTEND;VALUE=DATE:20270714
-LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Cape Canaveral SFS, FL, Un
+ ited States";X-APPLE-RADIUS=800;X-TITLE="Space Launch Complex 40":geo:28.5
+ 6194122,-80.57735736
 DESCRIPTION:🛰️ Mission: Vast-PAM-1 (Vast ISS Mission 1) · Low Earth O
  rbit\n🇬🇧 Date: Tue 13 Jul · launch time TBC\n⏳ To be determined\n
  🔁 Booster Unknown F9 · landing: Landing Zone 40\n📺 Webcast: usually
@@ -184,12 +208,15 @@ X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
 UID:c6e0ad16-8a78-46bc-a693-fbbf5ea4db6f@claude-sports
-DTSTAMP:20261229T043256Z
-SEQUENCE:0
+DTSTAMP:20270101T060654Z
+SEQUENCE:2
 SUMMARY:🚀 Falcon Heavy · Dragonfly
 DTSTART;VALUE=DATE:20280705
 DTEND;VALUE=DATE:20280706
-LOCATION:Launch Complex 39A\nKennedy Space Center\, FL\, USA
+LOCATION:Launch Complex 39A\nKennedy Space Center\, FL\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kennedy Space Center, FL, 
+ United States";X-APPLE-RADIUS=800;X-TITLE="Launch Complex 39A":geo:28.6082
+ 2681,-80.60428186
 DESCRIPTION:🛰️ Mission: Dragonfly · Heliocentric N/A\n🇬🇧 Date: 
  Wed 05 Jul · launch time TBC\n⏳ To be determined\n🔁 Booster Unknown 
  FH\n📺 Webcast: usually live on X (@SpaceX) and spacex.com · TBC\nℹ

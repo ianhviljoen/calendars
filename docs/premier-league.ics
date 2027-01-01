@@ -26,15 +26,16 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:640e9e1d-4869-44d3-8a0b-731d34aa6310@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20261219T123000
 DTEND;TZID=Europe/London:20261219T143000
 SUMMARY:⚽ 🐝 Brentford vs Newcastle United 🐦‍⬛
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 16\n📺 TNT Sports\n🏟️ G
  tech Community Stadium\, Brentford\n🐝 Brentford (home) · 🐦‍⬛ Ne
  wcastle United (away)
@@ -45,7 +46,6 @@ ACTION:DISPLAY
 DESCRIPTION:Kick-off in 30 minutes
 TRIGGER:-PT30M
 END:VALARM
-SEQUENCE:2
 END:VEVENT
 BEGIN:VEVENT
 UID:55aa44c4-0b1c-4c56-947f-b2870d686d8b@claude-sports
@@ -745,15 +745,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4541e216-6666-4689-982f-cf74d7a96e53@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270102T150000
 DTEND;TZID=Europe/London:20270102T170000
 SUMMARY:⚽ 🐝 Brentford vs Crystal Palace 🦅
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 19\n📺 Not live on UK TV (3p
  m blackout)\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Brentford (
  home) · 🦅 Crystal Palace (away)
@@ -1320,16 +1321,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee72882-aecf-4628-be6d-649b93610889@claude-sports
-SEQUENCE:1
-DTSTAMP:20261227T043945Z
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270118T200000
 DTEND;TZID=Europe/London:20270118T220000
 SUMMARY:⚽ 🐝 Brentford vs Brighton 🕊️
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 21\n📺 Sky Sports Main Event
   & Premier League\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Brent
  ford (home) · 🕊️ Brighton (away)
@@ -1765,19 +1766,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:529a428c-57ac-402c-b87c-e6e687652a5a@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270201T200000
 DTEND;TZID=Europe/London:20270201T220000
 SUMMARY:⚽ 🐝 Brentford vs Manchester United 😈
-LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United
-  Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW
- 8 0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadiu
- m":geo:51.4882,-0.2886
-DESCRIPTION:🏆 Premier League · Matchweek 23\n📺 Sky Sports Main Even
- t & Premier League\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Bre
- ntford (home) · 😈 Manchester United (away)
+LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
+ Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
+DESCRIPTION:🏆 Premier League · Matchweek 23\n📺 Sky Sports Main Event
+  & Premier League\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Brent
+ ford (home) · 😈 Manchester United (away)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -2282,16 +2283,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:362c59d1-c22f-4d2f-99a4-457ba87a96cf@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270220T150000
 DTEND;TZID=Europe/London:20270220T170000
 SUMMARY:⚽ 🐝 Brentford vs Coventry City 🐘
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 26\n📺 Not live on UK TV (3p
  m blackout)\n🏟️ Gtech Community Stadium\, Brentford\n🐝 Brentford (
  home) · 🐘 Coventry City (away)
@@ -2730,15 +2731,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb2fd3ff-96d5-42a0-8415-b04430387119@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270303T200000
 DTEND;TZID=Europe/London:20270303T220000
 SUMMARY:⚽ 🐝 Brentford vs Ipswich Town 🚜
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 28\n⏰ Kick-off time TBC (TV 
  picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
  \, Brentford\n🐝 Brentford (home) · 🚜 Ipswich Town (away)
@@ -3139,15 +3141,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e2ba45da-c08e-4753-bd8f-f6a8ae38a7a5@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270320T150000
 DTEND;TZID=Europe/London:20270320T170000
 SUMMARY:⚽ 🐝 Brentford vs Bournemouth 🍒
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 30\n⏰ Kick-off time TBC (TV 
  picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
  \, Brentford\n🐝 Brentford (home) · 🍒 Bournemouth (away)
@@ -3569,15 +3572,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44ab08d3-2c07-4120-9bd3-fc7940f57171@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270417T150000
 DTEND;TZID=Europe/London:20270417T170000
 SUMMARY:⚽ 🐝 Brentford vs Leeds United 🦚
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 32\n⏰ Kick-off time TBC (TV 
  picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
  \, Brentford\n🐝 Brentford (home) · 🦚 Leeds United (away)
@@ -3806,15 +3810,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5f9313-012a-427d-a71a-93ce1ffcfa47@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270424T150000
 DTEND;TZID=Europe/London:20270424T170000
 SUMMARY:⚽ 🐝 Brentford vs Fulham 🏡
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 33\n⏰ Kick-off time TBC (TV 
  picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
  \, Brentford\n🐝 Brentford (home) · 🏡 Fulham (away)
@@ -4216,15 +4221,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:93cf1ce0-bc05-447e-91ae-ca6d1abb240a@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270508T150000
 DTEND;TZID=Europe/London:20270508T170000
 SUMMARY:⚽ 🐝 Brentford vs Aston Villa 🦁
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 35\n⏰ Kick-off time TBC (TV 
  picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
  \, Brentford\n🐝 Brentford (home) · 🦁 Aston Villa (away)
@@ -4647,15 +4653,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cf4aab93-53bd-4068-b908-15385e313e06@claude-sports
-DTSTAMP:20261215T051354Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=Europe/London:20270523T150000
 DTEND;TZID=Europe/London:20270523T170000
 SUMMARY:⚽ 🐝 Brentford vs Hull City 🐯
 LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
  Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
-  0RU, United Kingdom";X-APPLE-RADIUS=150;X-TITLE="Gtech Community Stadium"
- :geo:51.4882,-0.2886
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 Premier League · Matchweek 37\n⏰ Kick-off time TBC (TV 
  picks not yet announced)\n📺 UK TV: TBC\n🏟️ Gtech Community Stadium
  \, Brentford\n🐝 Brentford (home) · 🐯 Hull City (away)
@@ -5057,13 +5064,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:74f7d0e8-b013-442e-b728-c20f6d40ad99@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270119T200000Z
 DTEND:20270119T220000Z
 SUMMARY:⚽ 🦁 Aston Villa vs Borussia Dortmund 🇩🇪 · Champions Lea
  gue
-LOCATION:Villa Park\, Birmingham
+LOCATION:Villa Park\nTrinity Rd\, Birmingham B6 6HE\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Trinity Rd, Birmingham B6 
+ 6HE, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Villa Park":geo:52.5092,-
+ 1.8848
 DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
  🇧 UK kick-off: Tue 19 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏟️ Villa Park\, Birmingham\n🏠 Aston Villa (home) · Borussia 
@@ -5078,11 +5088,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6317f54e-e253-498e-bd47-925483f59cc5@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270119T200000Z
 DTEND:20270119T220000Z
 SUMMARY:⚽ 🇮🇹 Inter vs Liverpool 🔴 · Champions League
+LOCATION:San Siro\nPiazzale Angelo Moratti\, 20151 Milan\, Italy
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Piazzale Angelo Moratti, 2
+ 0151 Milan, Italy";X-APPLE-RADIUS=300;X-TITLE="San Siro":geo:45.4782,9.123
+ 96
 DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
  🇧 UK kick-off: Tue 19 Jan\, 20:00\n📺 Amazon Prime Video\n🏠 Inter 
  (home) · Liverpool (away)\n🔗 live-footballontv.com · si.com
@@ -5096,13 +5110,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7b60973-b7c2-4d20-9d35-b5d2a6c158dd@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270120T200000Z
 DTEND:20270120T220000Z
 SUMMARY:⚽ 😈 Manchester United vs Bayern Munich 🇩🇪 · Champions L
  eague
-LOCATION:Old Trafford\, Manchester
+LOCATION:Old Trafford\nSir Matt Busby Way\, Manchester M16 0RA\, United Kin
+ gdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sir Matt Busby Way, Manche
+ ster M16 0RA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Old Trafford":ge
+ o:53.4631,-2.2913
 DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
  🇧 UK kick-off: Wed 20 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏟️ Old Trafford\, Manchester\n🏠 Manchester United (home) · B
@@ -5117,11 +5135,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99cc83dc-e2d6-412a-abe7-5f86661ce6e9@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270120T200000Z
 DTEND:20270120T220000Z
 SUMMARY:⚽ 🇫🇷 Lens vs Manchester City 🩵 · Champions League
+LOCATION:Stade Bollaert-Delelis\nAvenue Alfred Maës\, 62300 Lens\, France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Avenue Alfred Maës, 62300
+  Lens, France";X-APPLE-RADIUS=300;X-TITLE="Stade Bollaert-Delelis":geo:50.
+ 43282,2.81499
 DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
  🇧 UK kick-off: Wed 20 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏠 Lens (home) · Manchester City (away)\n🔗 live-footballontv.co
@@ -5136,11 +5158,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22bb28dd-6949-45c6-be40-f66485f62dbb@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270120T200000Z
 DTEND:20270120T220000Z
 SUMMARY:⚽ 🇪🇸 Real Betis vs Arsenal 🔫 · Champions League
+LOCATION:Seville\nSpain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Spain";X-APPLE-RADIUS=8000
+ ;X-TITLE="Seville":geo:37.38863,-5.99534
 DESCRIPTION:🏆 Champions League · League phase\, matchday 7 of 8\n🇬
  🇧 UK kick-off: Wed 20 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏠 Real Betis (home) · Arsenal (away)\n🔗 live-footballontv.com 
@@ -5155,12 +5180,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6884b4b4-8c37-4a10-b717-635aecb3dc95@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:⚽ 🔫 Arsenal vs Sabah 🇦🇿 · Champions League
-LOCATION:Emirates Stadium\, London
+LOCATION:Emirates Stadium\nHornsey Rd\, London N7 7AJ\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Hornsey Rd, London N7 7AJ,
+  United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Emirates Stadium":geo:51.5549
+ ,-0.1084
 DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
  🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏟️ Emirates Stadium\, London\n🏠 Arsenal (home) · Sabah (away
@@ -5175,12 +5203,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:71598167-e06f-45e1-8c22-eb629dc2b06b@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:⚽ 🔴 Liverpool vs Lens 🇫🇷 · Champions League
-LOCATION:Anfield\, Liverpool
+LOCATION:Anfield\nAnfield Rd\, Liverpool L4 0TH\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Anfield Rd, Liverpool L4 0
+ TH, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Anfield":geo:53.4308,-2.96
+ 08
 DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
  🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏟️ Anfield\, Liverpool\n🏠 Liverpool (home) · Lens (away)\n
@@ -5195,13 +5226,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ac011be9-be07-420a-a9e2-cd9aa7478d51@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:⚽ 🩵 Manchester City vs Sporting CP 🇵🇹 · Champions Leagu
  e
-LOCATION:Etihad Stadium\, Manchester
+LOCATION:Etihad Stadium\nAshton New Rd\, Manchester M11 3FF\, United Kingdo
+ m
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Ashton New Rd, Manchester 
+ M11 3FF, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Etihad Stadium":geo:5
+ 3.4831,-2.2004
 DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
  🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏟️ Etihad Stadium\, Manchester\n🏠 Manchester City (home) · S
@@ -5216,11 +5251,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a734344-8b6c-4868-8b31-aef63da86be8@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:⚽ 🇨🇿 Slavia Prague vs Aston Villa 🦁 · Champions League
+LOCATION:Fortuna Arena\nU Slavie 1540/2a\, 100 00 Prague\, Czechia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="U Slavie 1540/2a, 100 00 P
+ rague, Czechia";X-APPLE-RADIUS=300;X-TITLE="Fortuna Arena":geo:50.06757,14
+ .47151
 DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
  🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏠 Slavia Prague (home) · Aston Villa (away)\n🔗 live-footballon
@@ -5235,12 +5274,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94cc490d-540e-4296-abb7-3278a5bcbbb2@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T200000Z
 DTEND:20270127T220000Z
 SUMMARY:⚽ 🇪🇸 Villarreal vs Manchester United 😈 · Champions Leag
  ue
+LOCATION:Estadio de la Cerámica\nPlaça del Llaurador\, 12540 Vila-real\, 
+ Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Plaça del Llaurador, 1254
+ 0 Vila-real, Spain";X-APPLE-RADIUS=300;X-TITLE="Estadio de la Cerámica":g
+ eo:39.94421,-0.1034
 DESCRIPTION:🏆 Champions League · League phase\, matchday 8 of 8\n🇬
  🇧 UK kick-off: Wed 27 Jan\, 20:00\n📺 TNT Sports / HBO Max (channel T
  BC)\n🏠 Villarreal (home) · Manchester United (away)\n🔗 live-footbal
@@ -5383,12 +5427,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:03ffd24e-42a9-4df3-96d5-ee0d92fe0872@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 SUMMARY:⚽ 🏆 Champions League Final · Madrid
-LOCATION:Estadio Metropolitano\, Madrid
+LOCATION:Estadio Metropolitano\nAv. de Luis Aragonés 4\, 28022 Madrid\, Sp
+ ain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Av. de Luis Aragonés 4, 2
+ 8022 Madrid, Spain";X-APPLE-RADIUS=300;X-TITLE="Estadio Metropolitano":geo
+ :40.43601,-3.5997
 DESCRIPTION:🏆 Champions League · Final\n⏰ Kick-off TBC\n📺 UK: TNT 
  Sports\n🏟️ Estadio Metropolitano\, Madrid\n🔗 uefa.com (dates can c
  hange)
@@ -5397,11 +5445,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4047b33a-b100-4b5f-aace-16781751402c@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270108T194500Z
 DTEND:20270108T214500Z
 SUMMARY:⚽ Bradford City vs Arsenal 🔫 · FA Cup
+LOCATION:Valley Parade\nValley Parade\, Bradford BD8 7DY\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Valley Parade, Bradford BD
+ 8 7DY, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Valley Parade":geo:53.8
+ 0365,-1.76085
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Fri 08 Jan\, 
  19:45\n📺 TNT Sports 1 · HBO Max\n🏠 Bradford City (home) · Arsenal 
  (away)\n🔗 thefa.com · live-footballontv.com
@@ -5415,11 +5467,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88956b04-9d30-4629-9263-dfb189c00a81@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270108T193000Z
 DTEND:20270108T213000Z
 SUMMARY:⚽ Wolves vs Everton 🍬 · FA Cup
+LOCATION:Molineux Stadium\nWaterloo Rd\, Wolverhampton WV1 4QR\, United Kin
+ gdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Waterloo Rd, Wolverhampton
+  WV1 4QR, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Molineux Stadium":ge
+ o:52.59027,-2.13041
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Fri 08 Jan\, 
  19:30\n📺 TNT Sports 5 · HBO Max\n🏠 Wolves (home) · Everton (away)\
  n🔗 thefa.com · live-footballontv.com
@@ -5433,12 +5490,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8e6b7f0a-6848-483c-81b3-f53dd6bf42fc@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T121500Z
 DTEND:20270109T141500Z
 SUMMARY:⚽ 🐈‍⬛ Sunderland vs Middlesbrough · FA Cup
-LOCATION:Stadium of Light\, Sunderland
+LOCATION:Stadium of Light\nVaux Brewery Way\, Sunderland SR5 1SU\, United K
+ ingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vaux Brewery Way, Sunderla
+ nd SR5 1SU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Stadium of Light":
+ geo:54.9146,-1.3884
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  12:15\n📺 TNT Sports 1 · HBO Max\n🏟️ Stadium of Light\, Sunderland
  \n🏠 Sunderland (home) · Middlesbrough (away)\n🔗 thefa.com · live-f
@@ -5453,12 +5514,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd619c5-b6f5-4da2-ad3b-92590bd829e7@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T150000Z
 DTEND:20270109T170000Z
 SUMMARY:⚽ 🏡 Fulham vs Brighton 🕊️ · FA Cup
-LOCATION:Craven Cottage\, London
+LOCATION:Craven Cottage\nStevenage Rd\, London SW6 6HH\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Stevenage Rd, London SW6 6
+ HH, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Craven Cottage":geo:51.474
+ 9,-0.2217
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  15:00\n📺 Not on UK TV (Saturday 3pm)\n🏟️ Craven Cottage\, London\n
  🏠 Fulham (home) · Brighton (away)\n🔗 skysports.com
@@ -5472,12 +5536,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0687c77e-06cc-43d7-bca1-2c8509dc2b90@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T150000Z
 DTEND:20270109T170000Z
 SUMMARY:⚽ 🚜 Ipswich Town vs Bournemouth 🍒 · FA Cup
-LOCATION:Portman Road\, Ipswich
+LOCATION:Portman Road\nPortman Rd\, Ipswich IP1 2DA\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Portman Rd, Ipswich IP1 2D
+ A, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Portman Road":geo:52.055,1.
+ 1449
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  15:00\n📺 Not on UK TV (Saturday 3pm)\n🏟️ Portman Road\, Ipswich\n
  🏠 Ipswich Town (home) · Bournemouth (away)\n🔗 skysports.com
@@ -5491,12 +5558,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7a6d4da-f5ce-480e-acb1-dda3294df35c@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T171500Z
 DTEND:20270109T191500Z
 SUMMARY:⚽ 🌳 Nottingham Forest vs Liverpool 🔴 · FA Cup
-LOCATION:City Ground\, Nottingham
+LOCATION:City Ground\nPavilion Rd\, Nottingham NG2 5FJ\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Pavilion Rd, Nottingham NG
+ 2 5FJ, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="City Ground":geo:52.94,
+ -1.1328
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  17:15\n📺 BBC One · iPlayer · TNT Sports 2 · HBO Max\n🏟️ City Gr
  ound\, Nottingham\n🏠 Nottingham Forest (home) · Liverpool (away)\n🔗
@@ -5511,12 +5581,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e650cdcb-25ab-45f7-8d83-7e819e1aa05c@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T174500Z
 DTEND:20270109T194500Z
 SUMMARY:⚽ 🦁 Aston Villa vs Bristol City · FA Cup
-LOCATION:Villa Park\, Birmingham
+LOCATION:Villa Park\nTrinity Rd\, Birmingham B6 6HE\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Trinity Rd, Birmingham B6 
+ 6HE, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Villa Park":geo:52.5092,-
+ 1.8848
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  17:45\n📺 TNT Sports 7 · HBO Max\n🏟️ Villa Park\, Birmingham\n🏠
   Aston Villa (home) · Bristol City (away)\n🔗 thefa.com · live-footbal
@@ -5531,12 +5604,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46892719-c3ff-45d7-9d99-3eeb723e1257@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T174500Z
 DTEND:20270109T194500Z
 SUMMARY:⚽ 🦚 Leeds United vs Crystal Palace 🦅 · FA Cup
-LOCATION:Elland Road\, Leeds
+LOCATION:Elland Road\nElland Rd\, Leeds LS11 0ES\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Elland Rd, Leeds LS11 0ES,
+  United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Elland Road":geo:53.7778,-1.5
+ 722
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  17:45\n📺 TNT Sports 6 · HBO Max\n🏟️ Elland Road\, Leeds\n🏠 Lee
  ds United (home) · Crystal Palace (away)\n🔗 thefa.com · live-football
@@ -5551,11 +5627,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:54a15756-57e7-4fe3-be26-b75eb3590be5@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T200000Z
 DTEND:20270109T220000Z
 SUMMARY:⚽ Exeter City vs Manchester City 🩵 · FA Cup
+LOCATION:St James Park\, Exeter\nWell St\, Exeter EX4 6QA\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Well St, Exeter EX4 6QA, U
+ nited Kingdom";X-APPLE-RADIUS=300;X-TITLE="St James Park, Exeter":geo:50.7
+ 3073,-3.52112
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sat 09 Jan\, 
  20:00\n📺 TNT Sports 1 · HBO Max\n🏠 Exeter City (home) · Manchester
   City (away)\n🔗 thefa.com · live-footballontv.com
@@ -5569,12 +5649,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:662150f3-3496-4305-9714-346d92f27803@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270110T120000Z
 DTEND:20270110T140000Z
 SUMMARY:⚽ 🐘 Coventry City vs Barrow · FA Cup
-LOCATION:Coventry Building Society Arena\, Coventry
+LOCATION:Coventry Building Society Arena\nJudds Ln\, Coventry CV6 6GE\, Uni
+ ted Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Judds Ln, Coventry CV6 6GE
+ , United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Coventry Building Society Ar
+ ena":geo:52.4481,-1.4956
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
  12:00\n📺 TNT Sports 1 · HBO Max\n🏟️ Coventry Building Society Are
  na\, Coventry\n🏠 Coventry City (home) · Barrow (away)\n🔗 thefa.com 
@@ -5589,11 +5673,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88e69040-6e74-42c1-898a-533f3f3085c6@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270110T133000Z
 DTEND:20270110T153000Z
 SUMMARY:⚽ Mansfield Town vs Tottenham Hotspur 🐓 · FA Cup
+LOCATION:Field Mill\nQuarry Ln\, Mansfield NG18 5DA\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Quarry Ln, Mansfield NG18 
+ 5DA, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Field Mill":geo:53.13806,
+ -1.20092
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
  13:30\n📺 BBC One · iPlayer · TNT Sports 2 · HBO Max\n🏠 Mansfield 
  Town (home) · Tottenham Hotspur (away)\n🔗 thefa.com · live-footballon
@@ -5608,12 +5696,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3bcb0d51-5b47-43c4-9f71-6b24a718c19d@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270110T143000Z
 DTEND:20270110T163000Z
 SUMMARY:⚽ 🐝 Brentford vs Hull City 🐯 · FA Cup
-LOCATION:Gtech Community Stadium\, London
+LOCATION:Gtech Community Stadium\nLionel Rd S\, Brentford TW8 0RU\, United 
+ Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Lionel Rd S, Brentford TW8
+  0RU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Gtech Community Stadium"
+ :geo:51.49071,-0.28898
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
  14:30\n📺 TNT Sports 5 · HBO Max\n🏟️ Gtech Community Stadium\, Lon
  don\n🏠 Brentford (home) · Hull City (away)\n🔗 thefa.com · live-foo
@@ -5628,12 +5720,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:feda18a9-9853-4629-8f4f-c5516025ff8d@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270110T163000Z
 DTEND:20270110T183000Z
 SUMMARY:⚽ 🔵 Chelsea vs Manchester United 😈 · FA Cup
-LOCATION:Stamford Bridge\, London
+LOCATION:Stamford Bridge\nFulham Rd\, London SW6 1HS\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Fulham Rd, London SW6 1HS,
+  United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Stamford Bridge":geo:51.4817,
+ -0.191
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Sun 10 Jan\, 
  16:30\n📺 TNT Sports 1 · HBO Max\n🏟️ Stamford Bridge\, London\n
  🏠 Chelsea (home) · Manchester United (away)\n🔗 thefa.com · live-fo
@@ -5648,11 +5743,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a85161e-15c4-44bb-b4d0-e7b882318ead@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270111T193000Z
 DTEND:20270111T213000Z
 SUMMARY:⚽ Blackburn Rovers vs Newcastle United 🐦‍⬛ · FA Cup
+LOCATION:Ewood Park\nNuttall St\, Blackburn BB2 4JF\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Nuttall St, Blackburn BB2 
+ 4JF, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Ewood Park":geo:53.72853,
+ -2.48923
 DESCRIPTION:🏆 FA Cup · Third round\n🇬🇧 UK kick-off: Mon 11 Jan\, 
  19:30\n📺 TNT Sports 1 · HBO Max\n🏠 Blackburn Rovers (home) · Newca
  stle United (away)\n🔗 thefa.com · live-footballontv.com
@@ -5717,11 +5816,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1b977b13-8e25-47cc-b3ad-358fbec48e2e@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:⚽ 🏆 FA Cup semi-finals · Wembley
+LOCATION:Wembley Stadium\nWembley HA9 0WS\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Wembley HA9 0WS, United Ki
+ ngdom";X-APPLE-RADIUS=300;X-TITLE="Wembley Stadium":geo:51.55607,-0.2796
 DESCRIPTION:🏆 FA Cup · semi-finals · Wembley\n🇬🇧 Matches and tim
  es are added once the draw and TV picks are known (TBC)\n🔗 groundhopper
  guides.com (dates are the Saturday\; some games are the day before or afte
@@ -5731,12 +5833,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:984b9d42-cbfa-4562-b341-29fcdabeea4c@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:⚽ 🏆 FA Cup Final · Wembley
-LOCATION:Wembley Stadium\, London
+LOCATION:Wembley Stadium\nWembley HA9 0WS\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Wembley HA9 0WS, United Ki
+ ngdom";X-APPLE-RADIUS=300;X-TITLE="Wembley Stadium":geo:51.55607,-0.2796
 DESCRIPTION:🏆 FA Cup · Final\n⏰ Kick-off and TV TBC\n🏟️ Wembley 
  Stadium\, London\n🔗 footballtvguide.co.uk · groundhopperguides.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -5744,12 +5848,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8e0731f7-a97b-4d75-84f0-975d334cbd0b@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270112T200000Z
 DTEND:20270112T220000Z
 SUMMARY:⚽ 🍬 Everton vs Manchester City 🩵 · Carabao Cup
-LOCATION:Hill Dickinson Stadium\, Liverpool
+LOCATION:Hill Dickinson Stadium\nBramley-Moore Dock\, Liverpool L5 9SR\, Un
+ ited Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Bramley-Moore Dock, Liverp
+ ool L5 9SR, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Hill Dickinson Sta
+ dium":geo:53.425,-3.003
 DESCRIPTION:🏆 Carabao Cup · Semi-final\, 1st leg\n🇬🇧 UK kick-off:
   Tue 12 Jan\, 20:00\n📺 Sky Sports · ITV\n🏟️ Hill Dickinson Stadiu
  m\, Liverpool\n🏠 Everton (home) · Manchester City (away)\n🔗 premier
@@ -5764,12 +5872,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53548cdc-28ba-488e-9448-312dbcf4a744@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270113T200000Z
 DTEND:20270113T220000Z
 SUMMARY:⚽ 🔴 Liverpool vs Crystal Palace 🦅 · Carabao Cup
-LOCATION:Anfield\, Liverpool
+LOCATION:Anfield\nAnfield Rd\, Liverpool L4 0TH\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Anfield Rd, Liverpool L4 0
+ TH, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Anfield":geo:53.4308,-2.96
+ 08
 DESCRIPTION:🏆 Carabao Cup · Semi-final\, 1st leg\n🇬🇧 UK kick-off:
   Wed 13 Jan\, 20:00\n📺 Sky Sports\n🏟️ Anfield\, Liverpool\n🏠 Li
  verpool (home) · Crystal Palace (away)\n🔗 premierleague.com · bongora
@@ -5784,12 +5895,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6cfb52df-7b7b-471f-95f6-1823a991ac3a@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270203T200000Z
 DTEND:20270203T220000Z
 SUMMARY:⚽ 🦅 Crystal Palace vs Liverpool 🔴 · Carabao Cup
-LOCATION:Selhurst Park\, London
+LOCATION:Selhurst Park\nHolmesdale Rd\, London SE25 6PU\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Holmesdale Rd, London SE25
+  6PU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Selhurst Park":geo:51.39
+ 83,-0.0855
 DESCRIPTION:🏆 Carabao Cup · Semi-final\, 2nd leg\n🇬🇧 UK kick-off:
   Wed 03 Feb\, 20:00\n📺 Sky Sports · ITV\n🏟️ Selhurst Park\, Londo
  n\n🏠 Crystal Palace (home) · Liverpool (away)\n🔗 premierleague.com 
@@ -5804,12 +5918,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1cf7859-1823-4cca-9704-a9d74a719558@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270204T200000Z
 DTEND:20270204T220000Z
 SUMMARY:⚽ 🩵 Manchester City vs Everton 🍬 · Carabao Cup
-LOCATION:Etihad Stadium\, Manchester
+LOCATION:Etihad Stadium\nAshton New Rd\, Manchester M11 3FF\, United Kingdo
+ m
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Ashton New Rd, Manchester 
+ M11 3FF, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Etihad Stadium":geo:5
+ 3.4831,-2.2004
 DESCRIPTION:🏆 Carabao Cup · Semi-final\, 2nd leg\n🇬🇧 UK kick-off:
   Thu 04 Feb\, 20:00\n📺 Sky Sports\n🏟️ Etihad Stadium\, Manchester\
  n🏠 Manchester City (home) · Everton (away)\n🔗 premierleague.com · 
@@ -5824,12 +5942,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b72a54b-8c01-4eac-a25c-b25ce41a566b@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:⚽ 🏆 Carabao Cup Final · Wembley
-LOCATION:Wembley Stadium\, London
+LOCATION:Wembley Stadium\nWembley HA9 0WS\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Wembley HA9 0WS, United Ki
+ ngdom";X-APPLE-RADIUS=300;X-TITLE="Wembley Stadium":geo:51.55607,-0.2796
 DESCRIPTION:🏆 Carabao Cup · Final\n⏰ Kick-off TBC\n📺 UK: Sky Sport
  s (TBC)\n🏟️ Wembley Stadium\, London\n🔗 thefalse9.com · bongorama
  .com
@@ -5838,13 +5958,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ce2c05d3-a3b3-4c2b-a512-4ad5c6ce117d@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270327T170000Z
 DTEND:20270327T190000Z
 SUMMARY:⚽ 🇳🇴 Norway vs England 🏴󠁧󠁢󠁥󠁮󠁧󠁿 · Nati
  ons League
-LOCATION:Ullevaal Stadion\, Oslo
+LOCATION:Ullevaal Stadion\nSognsveien 75\, 0855 Oslo\, Norway
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sognsveien 75, 0855 Oslo, 
+ Norway";X-APPLE-RADIUS=300;X-TITLE="Ullevaal Stadion":geo:59.94914,10.7343
+ 5
 DESCRIPTION:🏆 Nations League · Quarter-final\, 1st leg\n🇬🇧 UK kic
  k-off: Sat 27 Mar\, 17:00\n📺 ITV\n🏟️ Ullevaal Stadion\, Oslo\n🏠
   Norway (home) · England (away)\n🔗 englandfootball.com
@@ -5858,13 +5981,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2dbbdb9e-cf94-442f-9b38-88c0af84c327@claude-sports
-DTSTAMP:20261230T054019Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270330T184500Z
 DTEND:20270330T204500Z
 SUMMARY:⚽ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 England vs Norway 🇳🇴 · Nati
  ons League
-LOCATION:Wembley Stadium\, London
+LOCATION:Wembley Stadium\nWembley HA9 0WS\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Wembley HA9 0WS, United Ki
+ ngdom";X-APPLE-RADIUS=300;X-TITLE="Wembley Stadium":geo:51.55607,-0.2796
 DESCRIPTION:🏆 Nations League · Quarter-final\, 2nd leg\n🇬🇧 UK kic
  k-off: Tue 30 Mar\, 19:45\n📺 ITV\n🏟️ Wembley Stadium\, London\n
  🏠 England (home) · Norway (away)\n🔗 englandfootball.com

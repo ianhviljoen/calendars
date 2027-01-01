@@ -37,13 +37,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85ff8748-e608-48db-b1ff-cf31659b223b@claude-sports
-DTSTAMP:20261230T133730Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270123
 SUMMARY:🇺🇸 🎤 EB-5 & Global Immigration Expo · Newport Beach
-LOCATION:Pendry Newport Beach\n690 Newport Center Drive\, Newport Beach\, C
- A 92660
+LOCATION:Pendry Newport Beach\n690 Newport Center Dr\, Newport Beach\, CA 9
+ 2660\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="690 Newport Center Dr, New
+ port Beach, CA 92660, United States";X-APPLE-RADIUS=300;X-TITLE="Pendry Ne
+ wport Beach":geo:33.62003,-117.87561
 DESCRIPTION:🎤 Run by EB5 Investors Magazine and Uglobal · paid registra
  tion\n🕕 Starts Wed 20 Jan 6pm local (Thu 21 Jan\, 02:00 UK) · ends Fri
   22 Jan 5pm local (Sat 23 Jan\, 01:00 UK)\n🔗 eb5attorneys.com/events ·
@@ -80,12 +83,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e498d880-f082-40bd-9ebc-52f48d5ccb98@claude-sports
-DTSTAMP:20261230T133730Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270520
 SUMMARY:🇺🇸 🎤 IIUSA EB-5 Industry Forum · National Harbor
-LOCATION:Gaylord National Resort & Convention Center\nNational Harbor\, MD
+LOCATION:Gaylord National Resort & Convention Center\n201 Waterfront St\, N
+ ational Harbor\, MD 20745\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="201 Waterfront St, Nationa
+ l Harbor, MD 20745, United States";X-APPLE-RADIUS=300;X-TITLE="Gaylord Nat
+ ional Resort & Convention Center":geo:38.78092,-77.01776
 DESCRIPTION:🎤 The industry's main yearly conference · paid registration
  \n🔗 iiusa.org
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED

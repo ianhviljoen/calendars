@@ -26,31 +26,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:cef47307-4ed6-4bc4-b8a5-567e7a05a566@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:⛳ 🇦🇪 Team Cup · DPWT
 LOCATION:Abu Dhabi Golf Club\nAbu Dhabi\, United Arab Emirates
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Abu Dhabi, United Arab Em
- irates";X-APPLE-RADIUS=800;X-TITLE="Abu Dhabi Golf Club":geo:24.418,54.53
- 7
-DESCRIPTION:🏌️ DP World Tour · GB&I vs Continental Europe · match p
- lay\, Ryder Cup-style\n🗓️ Fri 15 Jan – Sun 17 Jan\n🇬🇧🇮
- 🇪 GB&I: Shane Lowry (captain) · Tyrrell Hatton · Aaron Rai · Andy S
- ullivan · Joe Dean · Laurie Canter · Tommy Fleetwood · Harry Hall · 
- Tom McKibbin · Matt Wallace\n🇪🇺 Europe: Francesco Molinari (captai
- n) · Eugenio Chacarra · Jacob Skov Olesen · Nacho Elvira · Bernd Wies
- berger · Nicolai Højgaard · Viktor Hovland · Alex Noren · David Puig
-  · Kristoffer Reitan\n📋 Fri and Sat: 4 foursomes and 4 fourballs each
-  day · Sun: 10 singles\n📺 UK: Sky Sports Golf\n⛳ Abu Dhabi Golf Clu
- b
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Abu Dhabi, United Arab Emi
+ rates";X-APPLE-RADIUS=800;X-TITLE="Abu Dhabi Golf Club":geo:24.42021,54.52
+ 675
+DESCRIPTION:🏌️ DP World Tour · GB&I vs Continental Europe · match pl
+ ay\, Ryder Cup-style\n🗓️ Fri 15 Jan – Sun 17 Jan\n🇬🇧🇮🇪 
+ GB&I: Shane Lowry (captain) · Tyrrell Hatton · Aaron Rai · Andy Sulliva
+ n · Joe Dean · Laurie Canter · Tommy Fleetwood · Harry Hall · Tom McK
+ ibbin · Matt Wallace\n🇪🇺 Europe: Francesco Molinari (captain) · Eu
+ genio Chacarra · Jacob Skov Olesen · Nacho Elvira · Bernd Wiesberger ·
+  Nicolai Højgaard · Viktor Hovland · Alex Noren · David Puig · Kristo
+ ffer Reitan\n📋 Fri and Sat: 4 foursomes and 4 fourballs each day · Sun
+ : 10 singles\n📺 UK: Sky Sports Golf\n⛳ Abu Dhabi Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9bcd9a63-3ead-48d2-8ad2-9ca15b70b4db@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270125
 SUMMARY:⛳ 🇺🇸 The American Express · PGA
@@ -58,7 +58,7 @@ LOCATION:PGA West (Stadium Course)\n56150 PGA Blvd\, La Quinta\, CA 92253\,
   United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="56150 PGA Blvd, La Quinta,
   CA 92253, United States";X-APPLE-RADIUS=800;X-TITLE="PGA West (Stadium Co
- urse)":geo:33.639,-116.281
+ urse)":geo:33.64211,-116.26193
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 21 Jan – Sun 24 Jan\n📺 UK: S
  ky Sports Golf\n⛳ PGA West (Stadium Course)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -81,7 +81,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa08a157-32b9-488e-9074-71e2aca988b7@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270131
 SUMMARY:⛳ 🇺🇸 The Sentry · PGA
@@ -89,7 +90,7 @@ LOCATION:Torrey Pines\n11480 N Torrey Pines Rd\, La Jolla\, CA 92037\, Unit
  ed States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11480 N Torrey Pines Rd, L
  a Jolla, CA 92037, United States";X-APPLE-RADIUS=800;X-TITLE="Torrey Pines
- ":geo:32.8994,-117.252
+ ":geo:32.8969,-117.24542
 DESCRIPTION:🏌️ PGA Tour · Wednesday start · Saturday finish\n🗓️
   Wed 27 Jan – Sat 30 Jan\n📺 UK: Sky Sports Golf\n⛳ Torrey Pines
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -97,11 +98,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:458d908d-c6c7-4196-8c2a-2a94bab58715@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:⛳ 🇧🇭 Bapco Energies Bahrain Championship · DPWT
-LOCATION:Royal Golf Club\nRiffa\, Bahrain
+LOCATION:Royal Golf Club\nRiffa Views\, Riffa\, Bahrain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Riffa Views, Riffa, Bahrai
+ n";X-APPLE-RADIUS=1200;X-TITLE="Royal Golf Club":geo:26.09382,50.56993
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 28 Jan – Sun 31 Jan\n📺 
  UK: Sky Sports Golf\n⛳ Royal Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -109,13 +113,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d668c6f-8111-417f-a9ee-743e70bc2445@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
 SUMMARY:⛳ 🇶🇦 Qatar Masters · DPWT
 LOCATION:Doha Golf Club\nWest Bay Lagoon\, Doha\, Qatar
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="West Bay Lagoon, Doha, Qat
- ar";X-APPLE-RADIUS=800;X-TITLE="Doha Golf Club":geo:25.37,51.525
+ ar";X-APPLE-RADIUS=800;X-TITLE="Doha Golf Club":geo:25.38275,51.50851
 DESCRIPTION:🏌️ DP World Tour · Wednesday start · Saturday finish\n
  🗓️ Wed 03 Feb – Sat 06 Feb\n📺 UK: Sky Sports Golf\n⛳ Doha Golf
   Club
@@ -173,11 +178,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c45b717a-f8a9-4d7e-898c-26eac7532774@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270222
 SUMMARY:⛳ 🇰🇪 Magical Kenya Open · DPWT
-LOCATION:Karen Country Club\nKaren\, Nairobi\, Kenya
+LOCATION:Karen Country Club\nKaren Rd\, Nairobi\, Kenya
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Karen Rd, Nairobi, Kenya";
+ X-APPLE-RADIUS=800;X-TITLE="Karen Country Club":geo:-1.34559,36.71803
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 18 Feb – Sun 21 Feb\n📺 
  UK: Sky Sports Golf\n⛳ Karen Country Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -185,7 +193,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f53b20-a54c-4622-97c0-acb79a8d6677@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:⛳ 🇺🇸 Cognizant Classic · PGA
@@ -193,7 +202,7 @@ LOCATION:PGA National (Champion Course)\n400 Avenue of the Champions\, Palm
   Beach Gardens\, FL 33418\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="400 Avenue of the Champion
  s, Palm Beach Gardens, FL 33418, United States";X-APPLE-RADIUS=800;X-TITLE
- ="PGA National (Champion Course)":geo:26.834,-80.14
+ ="PGA National (Champion Course)":geo:26.82484,-80.14406
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 25 Feb – Sun 28 Feb\n📺 UK: S
  ky Sports Golf\n⛳ PGA National (Champion Course)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -201,14 +210,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecd55d02-a074-4931-a696-ba492c640f4e@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270301
 SUMMARY:⛳ 🇿🇦 Alfred Dunhill Championship · DPWT
 LOCATION:Durban Country Club\nWalter Gilbert Rd\, Durban\, South Africa
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Walter Gilbert Rd, Durban,
   South Africa";X-APPLE-RADIUS=800;X-TITLE="Durban Country Club":geo:-29.82
- 9,31.031
+ 131,31.03514
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 25 Feb – Sun 28 Feb\n📺 
  UK: Sky Sports Golf\n⛳ Durban Country Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -216,7 +226,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0bec1af3-0aa2-4454-afcb-61862cabf671@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270308
 SUMMARY:⛳ 🇺🇸 Cadillac Championship · PGA
@@ -224,7 +235,7 @@ LOCATION:Trump National Doral (Blue Monster)\n4400 NW 87th Ave\, Doral\, FL
   33178\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4400 NW 87th Ave, Doral, F
  L 33178, United States";X-APPLE-RADIUS=800;X-TITLE="Trump National Doral (
- Blue Monster)":geo:25.813,-80.339
+ Blue Monster)":geo:25.81812,-80.3468
 DESCRIPTION:🏌️ PGA Tour · Signature Event\n🗓️ Thu 04 Mar – Sun
   07 Mar\n📺 UK: Sky Sports Golf\n⛳ Trump National Doral (Blue Monster)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -232,14 +243,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bd4cd697-f1f8-416d-a6eb-9faef6d7093a@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270308
 SUMMARY:⛳ 🇿🇦 Investec South African Open Championship · DPWT
 LOCATION:Stellenbosch Golf Club\nStrand Rd\, Stellenbosch\, South Africa
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Strand Rd, Stellenbosch, S
  outh Africa";X-APPLE-RADIUS=800;X-TITLE="Stellenbosch Golf Club":geo:-33.9
- 58,18.842
+ 5879,18.85035
 DESCRIPTION:🏌️ DP World Tour · National Open\n🗓️ Thu 04 Mar – 
  Sun 07 Mar\n📺 UK: Sky Sports Golf\n⛳ Stellenbosch Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -263,14 +275,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:75f991cd-9189-4449-a29c-34deb834b148@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270315
 SUMMARY:⛳ 🇿🇦 Joburg Open · DPWT
 LOCATION:Randpark Golf Club\nRandburg\, Johannesburg\, South Africa
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Randburg, Johannesburg, So
- uth Africa";X-APPLE-RADIUS=800;X-TITLE="Randpark Golf Club":geo:-26.119,27
- .975
+ uth Africa";X-APPLE-RADIUS=800;X-TITLE="Randpark Golf Club":geo:-26.11308,
+ 27.96245
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 11 Mar – Sun 14 Mar\n📺 
  UK: Sky Sports Golf\n⛳ Randpark Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -294,7 +307,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7620e514-e076-41b7-9743-947c5910d3c1@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270329
 SUMMARY:⛳ 🇺🇸 Texas Children's Houston Open · PGA
@@ -302,7 +316,7 @@ LOCATION:Memorial Park Golf Course\n1001 E Memorial Loop Dr\, Houston\, TX
  77007\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1001 E Memorial Loop Dr, H
  ouston, TX 77007, United States";X-APPLE-RADIUS=800;X-TITLE="Memorial Park
-  Golf Course":geo:29.765,-95.441
+  Golf Course":geo:29.77127,-95.43707
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 25 Mar – Sun 28 Mar\n📺 UK: S
  ky Sports Golf\n⛳ Memorial Park Golf Course
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -310,11 +324,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:89aba961-8b6f-45b2-841a-32c91111c1c5@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270329
 SUMMARY:⛳ 🇨🇳 China Classic · DPWT
-LOCATION:Mission Hills Resort Haikou\nHaikou\, Hainan\, China
+LOCATION:Mission Hills Resort Haikou\nMission Hills Ave\, Haikou\, Hainan\,
+  China
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Mission Hills Ave, Haikou,
+  Hainan, China";X-APPLE-RADIUS=1500;X-TITLE="Mission Hills Resort Haikou":
+ geo:19.92798,110.3139
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 25 Mar – Sun 28 Mar\n📺 
  UK: Sky Sports Golf\n⛳ Mission Hills Resort Haikou
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -322,7 +341,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b99a424d-1e07-42d3-a196-6e829a40c911@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270405
 SUMMARY:⛳ 🇺🇸 Valero Texas Open · PGA
@@ -330,7 +350,7 @@ LOCATION:TPC San Antonio (Oaks Course)\n23808 Resort Pkwy\, San Antonio\, T
  X 78261\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="23808 Resort Pkwy, San Ant
  onio, TX 78261, United States";X-APPLE-RADIUS=800;X-TITLE="TPC San Antonio
-  (Oaks Course)":geo:29.693,-98.43
+  (Oaks Course)":geo:29.65728,-98.39505
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 01 Apr – Sun 04 Apr\n📺 UK: S
  ky Sports Golf\n⛳ TPC San Antonio (Oaks Course)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -355,7 +375,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4f3f199d-cf95-42a4-a903-4bdc45547890@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
 SUMMARY:⛳ 🇺🇸 RBC Heritage · PGA
@@ -363,7 +384,7 @@ LOCATION:Harbour Town Golf Links\n11 Lighthouse Ln\, Hilton Head Island\, S
  C 29928\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Lighthouse Ln, Hilton H
  ead Island, SC 29928, United States";X-APPLE-RADIUS=800;X-TITLE="Harbour T
- own Golf Links":geo:32.138,-80.812
+ own Golf Links":geo:32.13075,-80.81079
 DESCRIPTION:🏌️ PGA Tour · Signature Event\n🗓️ Thu 15 Apr – Sun
   18 Apr\n📺 UK: Sky Sports Golf\n⛳ Harbour Town Golf Links
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -388,7 +409,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9994f35a-a1b7-47e7-b8a3-cc0754bb2dbe@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:⛳ 🇺🇸 Zurich Classic of New Orleans · PGA
@@ -396,7 +418,7 @@ LOCATION:TPC Louisiana\n11001 Lapalco Blvd\, Avondale\, LA 70094\, United S
  tates
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11001 Lapalco Blvd, Avonda
  le, LA 70094, United States";X-APPLE-RADIUS=800;X-TITLE="TPC Louisiana":ge
- o:29.892,-90.201
+ o:29.90215,-90.18691
 DESCRIPTION:🏌️ PGA Tour · Team event\n🗓️ Thu 22 Apr – Sun 25 A
  pr\n📺 UK: Sky Sports Golf\n⛳ TPC Louisiana
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -404,11 +426,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3112f82e-e1e9-4fb5-9e45-a589698c349b@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:⛳ 🇨🇳 Volvo China Open · DPWT
 LOCATION:Enhance Anting Golf Club\nAnting\, Shanghai\, China
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Anting, Shanghai, China";X
+ -APPLE-RADIUS=800;X-TITLE="Enhance Anting Golf Club":geo:31.27134,121.1833
+ 3
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 22 Apr – Sun 25 Apr\n📺 
  UK: Sky Sports Golf\n⛳ Enhance Anting Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -462,11 +488,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:17eb6a5a-e55b-4384-b63f-414c6b8dd49c@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270510
 SUMMARY:⛳ 🇪🇸 Estrella Damm Catalunya Championship · DPWT
 LOCATION:Empordà Golf\nGualta\, Girona\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Gualta, Girona, Spain";X-A
+ PPLE-RADIUS=800;X-TITLE="Empordà Golf":geo:42.01513,3.13627
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 06 May – Sun 09 May\n📺 
  UK: Sky Sports Golf\n⛳ Empordà Golf
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -474,7 +503,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:156c1cb4-9c8d-425c-a661-1e5ed640ff94@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:⛳ 🇺🇸 Truist Championship · PGA
@@ -482,7 +512,7 @@ LOCATION:Quail Hollow Club\n3700 Gleneagles Rd\, Charlotte\, NC 28210\, Uni
  ted States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3700 Gleneagles Rd, Charlo
  tte, NC 28210, United States";X-APPLE-RADIUS=800;X-TITLE="Quail Hollow Clu
- b":geo:35.105,-80.849
+ b":geo:35.11408,-80.84168
 DESCRIPTION:🏌️ PGA Tour · Signature Event\n🗓️ Thu 13 May – Sun
   16 May\n📺 UK: Sky Sports Golf\n⛳ Quail Hollow Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -490,7 +520,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:701b45fd-0b29-4877-9594-c45cb065646e@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:⛳ 🇺🇸 ONEflight Myrtle Beach Classic · PGA
@@ -498,7 +529,7 @@ LOCATION:Dunes Golf and Beach Club\n9000 N Ocean Blvd\, Myrtle Beach\, SC 2
  9572\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="9000 N Ocean Blvd, Myrtle 
  Beach, SC 29572, United States";X-APPLE-RADIUS=800;X-TITLE="Dunes Golf and
-  Beach Club":geo:33.747,-78.818
+  Beach Club":geo:33.76304,-78.79605
 DESCRIPTION:🏌️ PGA Tour · Opposite-field event\n🗓️ Thu 13 May 
  – Sun 16 May\n📺 UK: Sky Sports Golf\n⛳ Dunes Golf and Beach Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -506,13 +537,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4327aa3e-1c42-4ee2-a260-8b86a218c994@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:⛳ 🇵🇹 Open de Portugal · DPWT
 LOCATION:Oitavos Dunes\nQuinta da Marinha\, Cascais\, Portugal
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Quinta da Marinha, Cascais
- , Portugal";X-APPLE-RADIUS=800;X-TITLE="Oitavos Dunes":geo:38.703,-9.46
+ , Portugal";X-APPLE-RADIUS=800;X-TITLE="Oitavos Dunes":geo:38.70851,-9.467
+ 17
 DESCRIPTION:🏌️ DP World Tour · National Open\n🗓️ Thu 13 May – 
  Sun 16 May\n📺 UK: Sky Sports Golf\n⛳ Oitavos Dunes
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -520,11 +553,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e26c299e-7bf7-4c84-bcd9-1c74a32d7d09@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270520
 DTEND;VALUE=DATE:20270524
 SUMMARY:⛳ 🏆 🇺🇸 PGA Championship
-LOCATION:PGA Frisco (Fields Ranch East)\nFrisco\, TX\, United States
+LOCATION:PGA Frisco (Fields Ranch East)\n3725 PGA Pkwy\, Frisco\, TX 75033\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3725 PGA Pkwy, Frisco, TX 
+ 75033, United States";X-APPLE-RADIUS=800;X-TITLE="PGA Frisco (Fields Ranch
+  East)":geo:33.20686,-96.84302
 DESCRIPTION:🏆 Major Championship · PGA Tour & DP World Tour\n🗓️ Th
  u 20 May – Sun 23 May\n📺 UK: Sky Sports Golf\n⛳ PGA Frisco (Fields 
  Ranch East)
@@ -533,7 +571,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d63edd11-b714-4202-a34a-dad48235d92f@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270531
 SUMMARY:⛳ 🇺🇸 Charles Schwab Challenge · PGA
@@ -541,7 +580,7 @@ LOCATION:Colonial Country Club\n3735 Country Club Cir\, Fort Worth\, TX 761
  09\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3735 Country Club Cir, For
  t Worth, TX 76109, United States";X-APPLE-RADIUS=800;X-TITLE="Colonial Cou
- ntry Club":geo:32.709,-97.377
+ ntry Club":geo:32.7192,-97.37199
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 27 May – Sun 30 May\n📺 UK: S
  ky Sports Golf\n⛳ Colonial Country Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -549,14 +588,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af858871-745c-47eb-9148-9bdae9fed5b3@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270531
 SUMMARY:⛳ 🇩🇪 BMW International Open · DPWT
 LOCATION:Golfclub München Eichenried\nEichenried\, Munich\, Germany
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Eichenried, Munich, German
- y";X-APPLE-RADIUS=800;X-TITLE="Golfclub München Eichenried":geo:48.256,11
- .851
+ y";X-APPLE-RADIUS=800;X-TITLE="Golfclub München Eichenried":geo:48.27094,
+ 11.77115
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 27 May – Sun 30 May\n📺 
  UK: Sky Sports Golf\n⛳ Golfclub München Eichenried
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -564,7 +604,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:610e50dc-8272-455f-bbfc-09037d5646df@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270607
 SUMMARY:⛳ 🇺🇸 the Memorial Tournament · PGA
@@ -572,7 +613,7 @@ LOCATION:Muirfield Village Golf Club\n5750 Memorial Dr\, Dublin\, OH 43017\
  , United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5750 Memorial Dr, Dublin, 
  OH 43017, United States";X-APPLE-RADIUS=800;X-TITLE="Muirfield Village Gol
- f Club":geo:40.118,-83.135
+ f Club":geo:40.14426,-83.15009
 DESCRIPTION:🏌️ PGA Tour · Signature Event\n🗓️ Thu 03 Jun – Sun
   06 Jun\n📺 UK: Sky Sports Golf\n⛳ Muirfield Village Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -580,11 +621,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1143e50f-e8bb-47e9-bf69-906214726036@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270603
 DTEND;VALUE=DATE:20270607
 SUMMARY:⛳ 🇧🇪 Soudal Open · DPWT
-LOCATION:Rinkven International Golf Club\nSchilde\, Antwerp\, Belgium
+LOCATION:Rinkven International Golf Club\nSint Jobsteenweg 120\, 2970 Schil
+ de\, Belgium
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sint Jobsteenweg 120, 2970
+  Schilde, Belgium";X-APPLE-RADIUS=800;X-TITLE="Rinkven International Golf 
+ Club":geo:51.28279,4.57994
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 03 Jun – Sun 06 Jun\n📺 
  UK: Sky Sports Golf\n⛳ Rinkven International Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -592,13 +638,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30b13a08-67ab-4234-b902-eca051527a93@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:⛳ 🇨🇦 RBC Canadian Open · PGA
 LOCATION:TPC Toronto (North Course)\nCaledon\, ON\, Canada
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Caledon, ON, Canada";X-APP
- LE-RADIUS=800;X-TITLE="TPC Toronto (North Course)":geo:43.857,-80.061
+ LE-RADIUS=800;X-TITLE="TPC Toronto (North Course)":geo:43.84781,-80.03893
 DESCRIPTION:🏌️ PGA Tour · National Open\n🗓️ Thu 10 Jun – Sun 1
  3 Jun\n📺 UK: Sky Sports Golf\n⛳ TPC Toronto (North Course)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -606,7 +653,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ce0c221-35e2-4f8b-9506-462f19870180@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:⛳ 🇳🇱 KLM Open · DPWT
@@ -614,7 +662,7 @@ LOCATION:Kennemer Golf & Country Club\nKennemerweg 78\, Zandvoort\, Netherl
  ands
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kennemerweg 78, Zandvoort,
   Netherlands";X-APPLE-RADIUS=800;X-TITLE="Kennemer Golf & Country Club":ge
- o:52.388,4.559
+ o:52.37284,4.55597
 DESCRIPTION:🏌️ DP World Tour\n🗓️ Thu 10 Jun – Sun 13 Jun\n📺 
  UK: Sky Sports Golf\n⛳ Kennemer Golf & Country Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -639,7 +687,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:60b821a9-379d-480b-8e04-5b2580cbfd2d@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270628
 SUMMARY:⛳ 🇺🇸 Travelers Championship · PGA
@@ -647,7 +696,7 @@ LOCATION:TPC River Highlands\n1 Golf Club Rd\, Cromwell\, CT 06416\, United
   States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Golf Club Rd, Cromwell, 
  CT 06416, United States";X-APPLE-RADIUS=800;X-TITLE="TPC River Highlands":
- geo:41.623,-72.644
+ geo:41.62939,-72.63906
 DESCRIPTION:🏌️ PGA Tour · Signature Event\n🗓️ Thu 24 Jun – Sun
   27 Jun\n📺 UK: Sky Sports Golf\n⛳ TPC River Highlands
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -667,7 +716,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:16f5e4d1-f929-4058-adb9-980c7205a4ae@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270705
 SUMMARY:⛳ 🇺🇸 John Deere Classic · PGA
@@ -675,7 +725,7 @@ LOCATION:TPC Deere Run\n3100 Heather Knoll\, Silvis\, IL 61282\, United Sta
  tes
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3100 Heather Knoll, Silvis
  , IL 61282, United States";X-APPLE-RADIUS=800;X-TITLE="TPC Deere Run":geo:
- 41.508,-90.392
+ 41.47669,-90.39216
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 01 Jul – Sun 04 Jul\n📺 UK: S
  ky Sports Golf\n⛳ TPC Deere Run
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -683,13 +733,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ec8292bb-c595-4c91-8790-84ce209afaa1@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270705
 SUMMARY:⛳ 🇮🇪 Amgen Irish Open · DPWT
 LOCATION:The K Club\nStraffan\, Co. Kildare\, Ireland
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Straffan, Co. Kildare, Ire
- land";X-APPLE-RADIUS=800;X-TITLE="The K Club":geo:53.306,-6.606
+ land";X-APPLE-RADIUS=800;X-TITLE="The K Club":geo:53.31008,-6.63393
 DESCRIPTION:🏌️ DP World Tour · National Open\n🗓️ Thu 01 Jul – 
  Sun 04 Jul\n📺 UK: Sky Sports Golf\n⛳ The K Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -697,7 +748,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b3e0abcd-c9a9-4c15-ab20-93f1947ee1ca@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270712
 SUMMARY:⛳ 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Genesis Scottish Open · PGA · DP
@@ -706,7 +758,7 @@ LOCATION:The Renaissance Club\nArcherfield\, North Berwick EH39 5HS\, Unite
  d Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Archerfield, North Berwick
   EH39 5HS, United Kingdom";X-APPLE-RADIUS=800;X-TITLE="The Renaissance Clu
- b":geo:56.042,-2.769
+ b":geo:56.05464,-2.80932
 DESCRIPTION:🏌️ PGA Tour & DP World Tour · Rolex Series · co-sanction
  ed\n🗓️ Thu 08 Jul – Sun 11 Jul\n📺 UK: Sky Sports Golf\n⛳ The R
  enaissance Club
@@ -715,7 +767,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c2f276-1694-4945-9db1-f70b389dd2f7@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270712
 SUMMARY:⛳ 🇺🇸 ISCO Championship · PGA · DPWT
@@ -723,7 +776,7 @@ LOCATION:Hurstbourne Country Club\n9000 Hurstbourne Club Ln\, Louisville\,
  KY 40222\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="9000 Hurstbourne Club Ln, 
  Louisville, KY 40222, United States";X-APPLE-RADIUS=800;X-TITLE="Hurstbour
- ne Country Club":geo:38.238,-85.572
+ ne Country Club":geo:38.23981,-85.59123
 DESCRIPTION:🏌️ PGA Tour & DP World Tour · Opposite-field event\n🗓
  ️ Thu 08 Jul – Sun 11 Jul\n📺 UK: Sky Sports Golf\n⛳ Hurstbourne C
  ountry Club
@@ -732,7 +785,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dc487377-ba62-41e7-8f58-8a706657d84b@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270719
 SUMMARY:⛳ 🏆 🏴󠁧󠁢󠁳󠁣󠁴󠁿 The 155th Open
@@ -740,7 +794,7 @@ LOCATION:Old Course\, St Andrews\nWest Sands Rd\, St Andrews KY16 9XL\, Uni
  ted Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="West Sands Rd, St Andrews 
  KY16 9XL, United Kingdom";X-APPLE-RADIUS=800;X-TITLE="Old Course, St Andre
- ws":geo:56.343,-2.803
+ ws":geo:56.35191,-2.81621
 DESCRIPTION:🏆 Major Championship · PGA Tour & DP World Tour\n🗓️ Th
  u 15 Jul – Sun 18 Jul\n📺 UK: Sky Sports Golf (BBC highlights)\n⛳ Ol
  d Course\, St Andrews
@@ -749,12 +803,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7966bc54-8aba-4ff2-814b-64718c83491d@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270719
 SUMMARY:⛳ 🇩🇴 Corales Puntacana Championship · PGA · DPWT
 LOCATION:Corales Golf Course\nPuntacana Resort & Club\, Punta Cana\, Domini
  can Republic
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Puntacana Resort & Club, P
+ unta Cana, Dominican Republic";X-APPLE-RADIUS=800;X-TITLE="Corales Golf Co
+ urse":geo:18.55979,-68.34896
 DESCRIPTION:🏌️ PGA Tour & DP World Tour · Opposite-field event\n🗓
  ️ Thu 15 Jul – Sun 18 Jul\n📺 UK: Sky Sports Golf\n⛳ Corales Golf 
  Course
@@ -763,11 +821,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2e99664a-ab79-4e29-8315-9bf8f7d1947a@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270722
 DTEND;VALUE=DATE:20270726
 SUMMARY:⛳ 🇺🇸 3M Open · PGA
-LOCATION:TPC Twin Cities\nBlaine\, MN\, United States
+LOCATION:TPC Twin Cities\n11444 Tournament Players Pkwy\, Blaine\, MN 55449
+ \, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11444 Tournament Players P
+ kwy, Blaine, MN 55449, United States";X-APPLE-RADIUS=800;X-TITLE="TPC Twin
+  Cities":geo:45.17332,-93.21186
 DESCRIPTION:🏌️ PGA Tour\n🗓️ Thu 22 Jul – Sun 25 Jul\n📺 UK: S
  ky Sports Golf\n⛳ TPC Twin Cities
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -791,7 +854,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3be570f6-e054-4e4d-acc5-09797b403bdb@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270809
 SUMMARY:⛳ 🇺🇸 GO by Raymond James (Wyndham) · PGA
@@ -799,7 +863,7 @@ LOCATION:Sedgefield Country Club\n3201 Forsyth Dr\, Greensboro\, NC 27407\,
   United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3201 Forsyth Dr, Greensbor
  o, NC 27407, United States";X-APPLE-RADIUS=800;X-TITLE="Sedgefield Country
-  Club":geo:36.028,-79.832
+  Club":geo:36.01489,-79.89712
 DESCRIPTION:🏌️ PGA Tour · Last regular-season event\n🗓️ Thu 05 A
  ug – Sun 08 Aug\n📺 UK: Sky Sports Golf\n⛳ Sedgefield Country Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -823,7 +887,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba28530e-2a96-4305-b640-01f3be745196@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270823
 SUMMARY:⛳ 🇺🇸 BMW Championship · PGA
@@ -831,7 +896,7 @@ LOCATION:Liberty National Golf Club\n100 Caven Point Rd\, Jersey City\, NJ
  07305\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Caven Point Rd, Jersey
   City, NJ 07305, United States";X-APPLE-RADIUS=800;X-TITLE="Liberty Nation
- al Golf Club":geo:40.699,-74.064
+ al Golf Club":geo:40.69409,-74.07414
 DESCRIPTION:🏌️ PGA Tour · FedExCup Playoffs 2/3\n🗓️ Thu 19 Aug 
  – Sun 22 Aug\n📺 UK: Sky Sports Golf\n⛳ Liberty National Golf Club
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -913,7 +978,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4ff615d9-931f-4069-8d66-1e654886be80@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270927
 SUMMARY:⛳ 🏴󠁧󠁢󠁥󠁮󠁧󠁿 BMW PGA Championship · DPWT
@@ -921,7 +987,7 @@ LOCATION:Wentworth Club (West Course)\nWentworth Dr\, Virginia Water GU25 4
  LS\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Wentworth Dr, Virginia Wat
  er GU25 4LS, United Kingdom";X-APPLE-RADIUS=800;X-TITLE="Wentworth Club (W
- est Course)":geo:51.393,-0.588
+ est Course)":geo:51.3996,-0.58962
 DESCRIPTION:🏌️ DP World Tour · Rolex Series\n🗓️ Thu 23 Sep – S
  un 26 Sep\n📺 UK: Sky Sports Golf\n⛳ Wentworth Club (West Course)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -929,7 +995,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:90a38dd0-9ba8-4cc7-aab1-8f2670c7eb8d@claude-sports
-DTSTAMP:20261215T052725Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271004
 SUMMARY:⛳ 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Alfred Dunhill Links Championship 
@@ -938,7 +1005,7 @@ LOCATION:Old Course\, St Andrews\nWest Sands Rd\, St Andrews KY16 9XL\, Uni
  ted Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="West Sands Rd, St Andrews 
  KY16 9XL, United Kingdom";X-APPLE-RADIUS=800;X-TITLE="Old Course, St Andre
- ws":geo:56.343,-2.803
+ ws":geo:56.35191,-2.81621
 DESCRIPTION:🏌️ DP World Tour · Pro-am · St Andrews\, Carnoustie & Ki
  ngsbarns\n🗓️ Thu 30 Sep – Sun 03 Oct\n📺 UK: Sky Sports Golf\n⛳
   Old Course\, St Andrews
@@ -1019,8 +1086,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4839af14-d0fa-4d68-93cc-0d04edfd9eb0@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261227T130000
 DTEND;TZID=America/New_York:20261227T150000
 SUMMARY:⛳ 🖥️ TGL: 🍀 Boston Common Golf vs Motor City GC 🚗
@@ -1028,7 +1095,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 1 of 14 (regular season)
  \n🇬🇧 UK start: Sun 27 Dec\, 18:00\n📺 US TV: ESPN\n📺 UK: Sky Sp
  orts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🍀 Boston Common: 
@@ -1044,8 +1111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c0b28185-1918-4cb2-b9e4-923273c2e571@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261227T150000
 DTEND;TZID=America/New_York:20261227T170000
 SUMMARY:⛳ 🖥️ TGL: 🪐 Jupiter Links GC vs Los Angeles GC 🌴
@@ -1053,7 +1120,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 2 of 14 (regular season)
  \n🇬🇧 UK start: Sun 27 Dec\, 20:00\n📺 US TV: ABC\n📺 UK: Sky Spo
  rts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🪐 Jupiter Links: T
@@ -1069,8 +1136,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e9e7566-0d13-49ab-ba9c-cbed1b2ead39@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270103T130000
 DTEND;TZID=America/New_York:20270103T150000
 SUMMARY:⛳ 🖥️ TGL: 🌉 The Bay GC vs New York GC 🗽
@@ -1078,7 +1145,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 3 of 14 (regular season)
  \n🇬🇧 UK start: Sun 03 Jan\, 18:00\n📺 US TV: ESPN\n📺 UK: Sky Sp
  orts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🌉 The Bay GC vs 
@@ -1093,8 +1160,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f58b99d-e877-4eca-8627-b49d44b9c165@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270105T210000
 DTEND;TZID=America/New_York:20270105T230000
 SUMMARY:⛳ 🖥️ TGL: 🍑 Atlanta Drive GC vs The Bay GC 🌉
@@ -1102,7 +1169,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 4 of 14 (regular season)
  \n🇬🇧 UK start: Wed 06 Jan\, 02:00\n📺 US TV: ESPN2\n📺 UK: Sky S
  ports Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🍑 Atlanta Drive 
@@ -1117,8 +1184,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cd7164a-5f9b-42bc-8b5e-2ed15d00fff1@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270109T120000
 DTEND;TZID=America/New_York:20270109T140000
 SUMMARY:⛳ 🖥️ TGL: 🗽 New York GC vs Atlanta Drive GC 🍑
@@ -1126,7 +1193,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 5 of 14 (regular season)
  \n🇬🇧 UK start: Sat 09 Jan\, 17:00\n📺 US TV: ABC\n📺 UK: Sky Spo
  rts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🗽 New York GC vs 
@@ -1141,8 +1208,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:36db6724-d17d-4b04-8c35-e1fbbc0218a2@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270110T160000
 DTEND;TZID=America/New_York:20270110T180000
 SUMMARY:⛳ 🖥️ TGL: 🚗 Motor City GC vs Jupiter Links GC 🪐
@@ -1150,7 +1217,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 6 of 14 (regular season)
  \n🇬🇧 UK start: Sun 10 Jan\, 21:00\n📺 US TV: ABC\n📺 UK: Sky Spo
  rts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🚗 Motor City GC vs
@@ -1165,8 +1232,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b41ef6c1-5bd3-4dd5-a389-50cbc6b3ddc7@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270112T190000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:⛳ 🖥️ TGL: 🪐 Jupiter Links GC vs Boston Common Golf 🍀
@@ -1174,7 +1241,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 7 of 14 (regular season)
  \n🇬🇧 UK start: Wed 13 Jan\, 00:00\n📺 US TV: ESPN\n📺 UK: Sky Sp
  orts Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🪐 Jupiter Links G
@@ -1189,8 +1256,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3c6bba05-3937-4da2-ba39-536b2a1e2d19@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270117T190000
 DTEND;TZID=America/New_York:20270117T210000
 SUMMARY:⛳ 🖥️ TGL: 🌴 Los Angeles GC vs New York GC 🗽
@@ -1198,7 +1265,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 8 of 14 (regular season)
  \n🇬🇧 UK start: Mon 18 Jan\, 00:00 (7pm ET Sun 17 Jan) · TGL says "J
  an 17 or 18": if it is Mon 18 Jan\, UK start is Tue 19 Jan 00:00 (TBC)\n
@@ -1214,8 +1281,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b5ffee6-35fb-43ed-b43b-7239ac8d605c@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270117T210000
 DTEND;TZID=America/New_York:20270117T230000
 SUMMARY:⛳ 🖥️ TGL: 🌉 The Bay GC vs Motor City GC 🚗
@@ -1223,7 +1290,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 9 of 14 (regular season)
  \n🇬🇧 UK start: Mon 18 Jan\, 02:00 (9pm ET Sun 17 Jan) · TGL says "J
  an 17 or 18": if it is Mon 18 Jan\, UK start is Tue 19 Jan 02:00 (TBC)\n
@@ -1239,8 +1306,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d1d5f97-b1ad-47c5-9b24-af652e1b4faa@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270131T190000
 DTEND;TZID=America/New_York:20270131T210000
 SUMMARY:⛳ 🖥️ TGL: 🍑 Atlanta Drive GC vs Boston Common Golf 🍀
@@ -1248,7 +1315,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 10 of 14 (regular season
  )\n🇬🇧 UK start: Mon 01 Feb\, 00:00\n📺 US TV: ESPN2\n📺 UK: Sky 
  Sports Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🍑 Atlanta Drive
@@ -1263,8 +1330,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33efff0c-3ad5-454f-a9a8-7e3094559d72@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270209T210000
 DTEND;TZID=America/New_York:20270209T230000
 SUMMARY:⛳ 🖥️ TGL: 🗽 New York GC vs Jupiter Links GC 🪐
@@ -1272,7 +1339,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 11 of 14 (regular season
  )\n🇬🇧 UK start: Wed 10 Feb\, 02:00\n📺 US TV: ESPN2\n📺 UK: Sky 
  Sports Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🗽 New York GC v
@@ -1287,8 +1354,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22a08c74-58b2-4fd2-99b9-87fb579c10ae@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270222T200000
 DTEND;TZID=America/New_York:20270222T220000
 SUMMARY:⛳ 🖥️ TGL: 🚗 Motor City GC vs Los Angeles GC 🌴
@@ -1296,7 +1363,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 12 of 14 (regular season
  )\n🇬🇧 UK start: Tue 23 Feb\, 01:00\n📺 US TV: ESPN2\n📺 UK: Sky 
  Sports Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🚗 Motor City GC
@@ -1311,8 +1378,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6714e1d-929e-432f-a2cd-7b364b4f991d@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270223T170000
 DTEND;TZID=America/New_York:20270223T190000
 SUMMARY:⛳ 🖥️ TGL: 🍀 Boston Common Golf vs The Bay GC 🌉
@@ -1320,7 +1387,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 13 of 14 (regular season
  )\n🇬🇧 UK start: Tue 23 Feb\, 22:00\n📺 US TV: ESPN\n📺 UK: Sky S
  ports Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🍀 Boston Common 
@@ -1335,8 +1402,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cdcc230-3db8-461f-8706-77f335d0fdfd@claude-sports
-DTSTAMP:20261217T044546Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270223T190000
 DTEND;TZID=America/New_York:20270223T210000
 SUMMARY:⛳ 🖥️ TGL: 🌴 Los Angeles GC vs Atlanta Drive GC 🍑
@@ -1344,7 +1411,7 @@ LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
  d States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
- :geo:26.841,-80.106
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Match 14 of 14 (regular season
  )\n🇬🇧 UK start: Wed 24 Feb\, 00:00\n📺 US TV: ESPN\n📺 UK: Sky S
  ports Golf\n⛳ SoFi Center\, Palm Beach Gardens\, FL\n🌴 Los Angeles GC
@@ -1359,21 +1426,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:092417ed-1a36-4387-b1a9-73409cdb141a@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270322T210000
 DTEND;TZID=America/New_York:20270322T230000
 SUMMARY:⛳ 🖥️ 🏆 TGL Finals – SoFi Cup · Match 1
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
- ed States
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach
-  Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Cente
- r":geo:26.841,-80.106
-DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Mat
- ch 1\n🇬🇧 UK start: Tue 23 Mar\, 01:00\n🕘 US: Mon 22 Mar\, 9pm ET
- \n👥 Teams TBC (decided by the semi-finals on 16 Mar)\n📺 UK: Sky Spo
- rts Golf (TBC) · US TV: ESPN2 (Sporting News)\n⛳ SoFi Center\, Palm Be
- ach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
+ d States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
+ Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
+ :geo:26.84489,-80.08459
+DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Matc
+ h 1\n🇬🇧 UK start: Tue 23 Mar\, 01:00\n🕘 US: Mon 22 Mar\, 9pm ET\n
+ 👥 Teams TBC (decided by the semi-finals on 16 Mar)\n📺 UK: Sky Sports
+  Golf (TBC) · US TV: ESPN2 (Sporting News)\n⛳ SoFi Center\, Palm Beach 
+ Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1384,13 +1451,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:381c0dc2-7411-42e3-8171-0eff4323ade5@claude-sports
-DTSTAMP:20261218T192401Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:⛳ ✨ 🇺🇸 PNC Championship · Exhibition
 LOCATION:Ritz-Carlton Golf Club Orlando\, Grande Lakes\n4040 Central Florid
  a Pkwy\, Orlando\, FL 32837\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4040 Central Florida Pkwy,
+  Orlando, FL 32837, United States";X-APPLE-RADIUS=1200;X-TITLE="Ritz-Carlt
+ on Golf Club Orlando, Grande Lakes":geo:28.40165,-81.42856
 DESCRIPTION:🏌️ Exhibition · family team event (pro + family member) 
  · 36-hole scramble\n🗓️ Sat 19 Dec – Sun 20 Dec (pro-am Fri 18 Dec)
  \n📺 UK: Sky Sports Golf · Sat from 18:00 · Sun from 16:30\n🇺🇸 U
@@ -1405,12 +1475,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eb2cec06-1648-4060-aee4-5e15dbc7cab9@claude-sports
-DTSTAMP:20261217T005300Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261216T190000
 DTEND;TZID=America/New_York:20261216T230000
 SUMMARY:⛳ ✨ 🇺🇸 Optum Golf Channel Games · Exhibition
-LOCATION:Trump National Golf Club Jupiter\nJupiter\, FL\, United States
+LOCATION:Trump National Golf Club Jupiter\n115 Eagle Tree Ter\, Jupiter\, F
+ L 33477\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="115 Eagle Tree Ter, Jupite
+ r, FL 33477, United States";X-APPLE-RADIUS=800;X-TITLE="Trump National Gol
+ f Club Jupiter":geo:26.89008,-80.08997
 DESCRIPTION:🏌️ Exhibition · Team Rory vs Team Scottie · 6 skills cha
  llenges under the lights\n🇬🇧 UK: Thu 17 Dec\, 00:00–04:00 (main co
  mpetition 00:30–03:30)\n📺 UK: no live TV · Sky Sports Golf highlight
@@ -1429,17 +1503,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c390faf5-d866-4953-8b6c-87abf7fa38d9@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270323T190000
 DTEND;TZID=America/New_York:20270323T210000
 SUMMARY:⛳ 🖥️ 🏆 TGL Finals – SoFi Cup · Match 2
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
- ed States
-DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Mat
- ch 2\n🇬🇧 UK start: Tue 23 Mar\, 23:00\n🕘 US: Tue 23 Mar\, 7pm ET
- \n👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) · US TV: ESPN (Sporting
-  News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
+ d States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
+ Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
+ :geo:26.84489,-80.08459
+DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Matc
+ h 2\n🇬🇧 UK start: Tue 23 Mar\, 23:00\n🕘 US: Tue 23 Mar\, 7pm ET\n
+ 👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) · US TV: ESPN (Sporting Ne
+ ws)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1450,18 +1527,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:10e57af3-56ab-4955-be30-cb46f0c13858@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270323T210000
 DTEND;TZID=America/New_York:20270323T230000
 SUMMARY:⛳ 🖥️ 🏆 TGL Finals – SoFi Cup · Match 3 (if needed)
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
- ed States
-DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Mat
- ch 3\, only if the series is 1-1\n🇬🇧 UK start: Wed 24 Mar\, 01:00\n
- 🕘 US: Tue 23 Mar\, 9pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (T
- BC) · US TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\
- , FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
+ d States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
+ Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
+ :geo:26.84489,-80.08459
+DESCRIPTION:🏌️ TGL presented by SoFi · Finals (best of three) · Matc
+ h 3\, only if the series is 1-1\n🇬🇧 UK start: Wed 24 Mar\, 01:00\n
+ 🕘 US: Tue 23 Mar\, 9pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (TB
+ C) · US TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, 
+ FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1472,17 +1552,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c757fdd9-d184-4b60-a8a5-6797536cae1e@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270301T190000
 DTEND;TZID=America/New_York:20270301T210000
 SUMMARY:⛳ 🖥️ TGL Play-in · 4th vs 5th
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
- ed States
-DESCRIPTION:🏌️ TGL presented by SoFi · Postseason play-in (4th vs 5t
- h in the SoFi Cup standings)\n🇬🇧 UK start: Tue 2 Mar\, 00:00\n🕘 
- US: Mon 1 Mar\, 7pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) ·
-  US TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
+ d States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
+ Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
+ :geo:26.84489,-80.08459
+DESCRIPTION:🏌️ TGL presented by SoFi · Postseason play-in (4th vs 5th
+  in the SoFi Cup standings)\n🇬🇧 UK start: Tue 2 Mar\, 00:00\n🕘 US
+ : Mon 1 Mar\, 7pm ET\n👥 Teams TBC\n📺 UK: Sky Sports Golf (TBC) · US
+  TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1493,17 +1576,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b6491863-9641-4d3a-965b-986444fbcc72@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270316T190000
 DTEND;TZID=America/New_York:20270316T210000
 SUMMARY:⛳ 🖥️ TGL Semi-final 1
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
- ed States
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
+ d States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
+ Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Postseason semi-final\n🇬
- 🇧 UK start: Tue 16 Mar\, 23:00\n🕘 US: Tue 16 Mar\, 7pm ET\n👥 Tea
- ms TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US
-  TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+ 🇧 UK start: Tue 16 Mar\, 23:00\n🕘 US: Tue 16 Mar\, 7pm ET\n👥 Team
+ s TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US T
+ V: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1514,17 +1600,20 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6d221553-f680-4df1-b992-047cd2ea8303@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270316T210000
 DTEND;TZID=America/New_York:20270316T230000
 SUMMARY:⛳ 🖥️ TGL Semi-final 2
-LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unit
- ed States
+LOCATION:SoFi Center\n3160 PGA Blvd\, Palm Beach Gardens\, FL 33410\, Unite
+ d States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3160 PGA Blvd, Palm Beach 
+ Gardens, FL 33410, United States";X-APPLE-RADIUS=800;X-TITLE="SoFi Center"
+ :geo:26.84489,-80.08459
 DESCRIPTION:🏌️ TGL presented by SoFi · Postseason semi-final\n🇬
- 🇧 UK start: Wed 17 Mar\, 01:00\n🕘 US: Tue 16 Mar\, 9pm ET\n👥 Tea
- ms TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US
-  TV: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
+ 🇧 UK start: Wed 17 Mar\, 01:00\n🕘 US: Tue 16 Mar\, 9pm ET\n👥 Team
+ s TBC (top three + play-in winner)\n📺 UK: Sky Sports Golf (TBC) · US T
+ V: ESPN (Sporting News)\n⛳ SoFi Center\, Palm Beach Gardens\, FL
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1535,13 +1624,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0dc39759-936f-46f2-8b50-7ce49ad48893@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271218
 DTEND;VALUE=DATE:20271220
 SUMMARY:⛳ ✨ 🇺🇸 PNC Championship · Exhibition
 LOCATION:Ritz-Carlton Golf Club Orlando\, Grande Lakes\n4040 Central Florid
  a Pkwy\, Orlando\, FL 32837\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4040 Central Florida Pkwy,
+  Orlando, FL 32837, United States";X-APPLE-RADIUS=1200;X-TITLE="Ritz-Carlt
+ on Golf Club Orlando, Grande Lakes":geo:28.40165,-81.42856
 DESCRIPTION:🏌️ Exhibition · family team event (pro + family member) 
  · 36-hole scramble\n🗓️ Sat 18 Dec – Sun 19 Dec 2027 (PGA Tour Cham
  pions schedule)\n📺 UK: Sky Sports Golf (TBC)\n👨‍👦 Field TBC\n

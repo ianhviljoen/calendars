@@ -26,13 +26,16 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:9e34c9f9-2728-41a0-9df7-13bb51b79b94@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:3
+SEQUENCE:4
+DTSTAMP:20270101T060721Z
 DTSTART:20261227T180000Z
 DTEND:20261227T193000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: 🇩🇪 Zverev vs Ruud 🇳
  🇴
-LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+LOCATION:ANB Arena\nBoulevard City\, Hittin\, Riyadh\, Saudi Arabia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Boulevard City, Hittin, Ri
+ yadh, Saudi Arabia";X-APPLE-RADIUS=800;X-TITLE="ANB Arena":geo:24.76842,46
+ .60447
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 · quarter-final\
  , second match\n🇬🇧 UK start: Sun 27 Dec\, not before 18:00 (9pm Riya
  dh) · after Medvedev vs Musetti\n🎾 Alexander Zverev 🇩🇪 vs Casper
@@ -51,13 +54,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94BFCF6F-8B47-4ECD-930F-812B9BA1CB8E
-DTSTAMP:20261229T044541Z
-SEQUENCE:5
+SEQUENCE:6
+DTSTAMP:20270101T060721Z
 DTSTART:20261228T163000Z
 DTEND:20261228T180000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇪🇸 Alcaraz vs Musetti 
  🇮🇹
-LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+LOCATION:ANB Arena\nBoulevard City\, Hittin\, Riyadh\, Saudi Arabia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Boulevard City, Hittin, Ri
+ yadh, Saudi Arabia";X-APPLE-RADIUS=800;X-TITLE="ANB Arena":geo:24.76842,46
+ .60447
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, f
  irst match\n🇬🇧 UK start: Mon 28 Dec\, 16:30 (7:30pm Riyadh)\n🎾 Ca
  rlos Alcaraz 🇪🇸 vs Lorenzo Musetti 🇮🇹 (beat Medvedev 7-5 6-3)\
@@ -76,13 +82,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:14BC18A2-E6D6-487C-BFC1-3B90A5521401
-DTSTAMP:20261231T043856Z
-SEQUENCE:6
+SEQUENCE:7
+DTSTAMP:20270101T060721Z
 DTSTART:20261230T163000Z
 DTEND:20261230T180000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam 3rd place 🥉: 🇪🇸 Alcaraz v
  s Zverev 🇩🇪
-LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+LOCATION:ANB Arena\nBoulevard City\, Hittin\, Riyadh\, Saudi Arabia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Boulevard City, Hittin, Ri
+ yadh, Saudi Arabia";X-APPLE-RADIUS=800;X-TITLE="ANB Arena":geo:24.76842,46
+ .60447
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Final night\, first match
  \n🇬🇧 UK start: Wed 30 Dec\, 16:30 (7:30pm Riyadh)\n🥉 Carlos Alcar
  az 🇪🇸 (lost to Musetti 4-6 5-7) vs Alexander Zverev 🇩🇪 (lost t
@@ -116,7 +125,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6525e65c-b54f-4ba6-a752-12db2e3ff978@claude-sports
-DTSTAMP:20261215T055047Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270315
 SUMMARY:🎾 🇺🇸 Indian Wells – BNP Paribas Open · 1000
@@ -124,7 +134,7 @@ LOCATION:Indian Wells Tennis Garden\n78200 Miles Ave\, Indian Wells\, CA 92
  210\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="78200 Miles Ave, Indian We
  lls, CA 92210, United States";X-APPLE-RADIUS=300;X-TITLE="Indian Wells Ten
- nis Garden":geo:33.7238,-116.3053
+ nis Garden":geo:33.72012,-116.30126
 DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Wed 03 Mar 
  – Sun 14 Mar\n🏆 Final: Sun 14 Mar\n📺 UK: Sky Sports Tennis\n🏟
  ️ Indian Wells Tennis Garden
@@ -283,12 +293,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8877651-f164-4e4d-8279-b2c404a0d33e@claude-sports
-DTSTAMP:20261215T055047Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271006
 DTEND;VALUE=DATE:20271018
 SUMMARY:🎾 🇨🇳 Rolex Shanghai Masters · 1000
 LOCATION:Qizhong Forest Sports City Arena\nMinhang District\, Shanghai\, Ch
  ina
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Minhang District, Shanghai
+ , China";X-APPLE-RADIUS=300;X-TITLE="Qizhong Forest Sports City Arena":geo
+ :31.04208,121.35559
 DESCRIPTION:🏆 ATP Masters 1000 · 🟦 Hard court\n🗓️ Wed 06 Oct 
  – Sun 17 Oct\n🏆 Final: Sun 17 Oct\n📺 UK: Sky Sports Tennis\n🏟
  ️ Qizhong Forest Sports City Arena
@@ -352,13 +366,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b373771-7b65-454b-ae77-7c15a2d924f2@claude-sports
-DTSTAMP:20261218T202642Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20261219T093000Z
 DTEND:20261219T143000Z
 SUMMARY:🎾 ✨ 🇮🇳 World Tennis League – Day 3 (Kyrgios · Bublik)
 LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
- nataka\, India
+ nataka 560001\, India
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Cubbon Park, Bengaluru, Ka
+ rnataka 560001, India";X-APPLE-RADIUS=300;X-TITLE="S.M. Krishna Tennis Sta
+ dium (KSLTA)":geo:12.97554,77.59458
 DESCRIPTION:🏆 Exhibition · mixed team league (4 teams) · last day of t
  he group stage\n🇬🇧 UK start: Sat 19 Dec\, 09:30 (3pm Bengaluru) · f
  inish time TBC\n🎾 Tie 1 (09:30 UK): Falcons vs Kites (Alexander Bublik)
@@ -377,13 +394,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:13111c24-8966-4de2-b35c-3d21dd42230b@claude-sports
-DTSTAMP:20261218T192401Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20261220T123000Z
 DTEND:20261220T153000Z
 SUMMARY:🎾 ✨ 🇮🇳 World Tennis League – Final 🏆
 LOCATION:S.M. Krishna Tennis Stadium (KSLTA)\nCubbon Park\, Bengaluru\, Kar
- nataka\, India
+ nataka 560001\, India
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Cubbon Park, Bengaluru, Ka
+ rnataka 560001, India";X-APPLE-RADIUS=300;X-TITLE="S.M. Krishna Tennis Sta
+ dium (KSLTA)":geo:12.97554,77.59458
 DESCRIPTION:🏆 Exhibition · World Tennis League championship final\n🇬
  🇧 UK start: Sun 20 Dec\, 12:30 (6pm Bengaluru) · finish time TBC\n👥
   Finalists: top two teams from the group stage\n👥 Eagles: Nick Kyrgios 
@@ -399,12 +419,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:58699e19-32c6-4643-a6a7-685fa4bc72ba@claude-sports
-DTSTAMP:20261225T050029Z
-SEQUENCE:4
+SEQUENCE:5
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270117
 SUMMARY:🎾 ✨ 🇦🇺 AO Opening Week exhibitions · Alcaraz\, Zverev
 LOCATION:Melbourne Park\nOlympic Blvd\, Melbourne VIC 3000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Olympic Blvd, Melbourne VI
+ C 3000, Australia";X-APPLE-RADIUS=300;X-TITLE="Melbourne Park":geo:-37.821
+ 6,144.9785
 DESCRIPTION:🏆 Exhibition / charity matches before the Australian Open\n
  📅 Tue 12 Jan: Carlos Alcaraz vs Casper Ruud · Alexander Zverev vs Ben 
  Shelton\n📅 Wed 13 Jan: AO 1 Point Slam (Alcaraz)\n📅 Thu 14 Jan: Carl
@@ -419,13 +442,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:279f35a1-198d-4bb7-83f3-4a279a5c0646@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270115
 SUMMARY:🎾 ✨ 🇦🇺 Kooyong Classic · Exhibition
 LOCATION:Kooyong Lawn Tennis Club\n489 Glenferrie Rd\, Kooyong VIC 3144\, A
  ustralia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="489 Glenferrie Rd, Kooyong
+  VIC 3144, Australia";X-APPLE-RADIUS=300;X-TITLE="Kooyong Lawn Tennis Club
+ ":geo:-37.83838,145.03015
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · warm-up for the Australia
  n Open\n🗓️ Tue 12 Jan – Thu 14 Jan\n👥 Players: Andrey Rublev · 
  Arthur Fils · Flavio Cobolli · Holger Rune · Learner Tien · Lorenzo Mu
@@ -438,13 +464,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b908bd6-5486-4cba-9dbc-e3377013b158@claude-sports
-DTSTAMP:20261217T044609Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270303T030000Z
 DTEND:20270303T060000Z
 SUMMARY:🎾 ✨ 🇺🇸 Eisenhower Cup · Exhibition
-LOCATION:Indian Wells Tennis Garden (Stadium 2)\n78200 Miles Ave\, Indian W
- ells\, CA 92210\, United States
+LOCATION:Indian Wells Tennis Garden\n78200 Miles Ave\, Indian Wells\, CA 92
+ 210\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="78200 Miles Ave, Indian We
+ lls, CA 92210, United States";X-APPLE-RADIUS=300;X-TITLE="Indian Wells Ten
+ nis Garden":geo:33.72012,-116.30126
 DESCRIPTION:🏆 Exhibition · mixed doubles tiebreak tournament on the eve
   of Indian Wells\n🇬🇧 UK start: Wed 3 Mar\, 03:00\n🕖 Local: Tue 2 
  Mar\, 7pm Indian Wells\n👥 Players: TBC\n📺 UK: TBC\n🏟️ Indian We
@@ -459,12 +488,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7bd89f9e-cf41-4b62-9fcb-807c3d27f637@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20261227T163000Z
 DTEND:20261227T180000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam QF: Medvedev vs Musetti 🇮🇹
-LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+LOCATION:ANB Arena\nBoulevard City\, Hittin\, Riyadh\, Saudi Arabia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Boulevard City, Hittin, Ri
+ yadh, Saudi Arabia";X-APPLE-RADIUS=800;X-TITLE="ANB Arena":geo:24.76842,46
+ .60447
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 1 · quarter-final\
  , first match\n🇬🇧 UK start: Sun 27 Dec\, 16:30 (7:30pm Riyadh)\n🎾
   Daniil Medvedev vs Lorenzo Musetti 🇮🇹 · winner plays Alcaraz\n⏭
@@ -483,13 +515,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b60ec6a3-1a7e-46c1-bf2c-9dc49a06787e@claude-sports
-DTSTAMP:20261229T044541Z
-SEQUENCE:3
+SEQUENCE:4
+DTSTAMP:20270101T060721Z
 DTSTART:20261228T180000Z
 DTEND:20261228T193000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam SF: 🇷🇸 Djokovic vs Zverev 
  🇩🇪
-LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+LOCATION:ANB Arena\nBoulevard City\, Hittin\, Riyadh\, Saudi Arabia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Boulevard City, Hittin, Ri
+ yadh, Saudi Arabia";X-APPLE-RADIUS=800;X-TITLE="ANB Arena":geo:24.76842,46
+ .60447
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · Night 2 · semi-final\, s
  econd match\n🇬🇧 UK start: Mon 28 Dec\, not before 18:00 (9pm Riyadh)
   · after the Alcaraz semi-final\n🎾 Novak Djokovic 🇷🇸 vs Alexande
@@ -508,13 +543,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:97d62b8e-504c-4753-9919-291a7a92b31f@claude-sports
-DTSTAMP:20261231T043856Z
-SEQUENCE:4
+SEQUENCE:5
+DTSTAMP:20270101T060721Z
 DTSTART:20261230T180000Z
 DTEND:20261230T200000Z
 SUMMARY:🎾 ✨ 🇸🇦 Six Kings Slam Final 🏆: 🇮🇹 Musetti vs Dj
  okovic 🇷🇸
-LOCATION:ANB Arena\nRiyadh\, Saudi Arabia
+LOCATION:ANB Arena\nBoulevard City\, Hittin\, Riyadh\, Saudi Arabia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Boulevard City, Hittin, Ri
+ yadh, Saudi Arabia";X-APPLE-RADIUS=800;X-TITLE="ANB Arena":geo:24.76842,46
+ .60447
 DESCRIPTION:🏆 Exhibition · 🟦 Hard court · the Final\n🇬🇧 UK st
  art: Wed 30 Dec\, not before 18:00 (9pm Riyadh) · after the 3rd-place mat
  ch\n🏆 Lorenzo Musetti 🇮🇹 (beat Medvedev and Alcaraz) vs Novak Djo
@@ -579,11 +617,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:609b6bc3-9cd0-4f90-8bf3-2975f5cdc258@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270215
 SUMMARY:🎾 🇺🇸 Dallas Open · 500
-LOCATION:Dallas\nDallas\, TX\, United States
+LOCATION:Dallas\nTX\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="TX, United States";X-APPLE
+ -RADIUS=8000;X-TITLE="Dallas":geo:32.77627,-96.79686
 DESCRIPTION:🏆 ATP 500 · 🟪 Indoor hard court\n🗓️ Mon 08 Feb – 
  Sun 14 Feb\n📺 UK: Sky Sports Tennis\n🏟️ Dallas
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -591,11 +632,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:41849a4c-1736-4521-8b82-01a21068c2f6@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎾 🇶🇦 Qatar ExxonMobil Open (Doha) · 500
 LOCATION:Khalifa International Tennis Complex\nDoha\, Qatar
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Doha, Qatar";X-APPLE-RADIU
+ S=300;X-TITLE="Khalifa International Tennis Complex":geo:25.31283,51.51471
 DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 15 Feb – Sun 21 
  Feb\n📺 UK: Sky Sports Tennis\n🏟️ Khalifa International Tennis Comp
  lex
@@ -604,11 +648,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4fe9f762-c8af-4480-bab8-e49387db407e@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎾 🇲🇽 Abierto Mexicano (Acapulco) · 500
-LOCATION:Acapulco\nAcapulco\, Guerrero\, Mexico
+LOCATION:Acapulco\nGuerrero\, Mexico
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Guerrero, Mexico";X-APPLE-
+ RADIUS=8000;X-TITLE="Acapulco":geo:16.86805,-99.89402
 DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 22 Feb – Sun 28 
  Feb\n📺 UK: Sky Sports Tennis\n🏟️ Acapulco
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -616,11 +663,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4b6e71f3-43c9-4410-bc0e-eaf2de82e74f@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270301
 SUMMARY:🎾 🇦🇪 Dubai Duty Free Tennis Championships · 500
-LOCATION:Dubai Duty Free Tennis Stadium\nDubai\, United Arab Emirates
+LOCATION:Dubai Duty Free Tennis Stadium\nAl Garhoud\, Dubai\, United Arab E
+ mirates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Al Garhoud, Dubai, United 
+ Arab Emirates";X-APPLE-RADIUS=300;X-TITLE="Dubai Duty Free Tennis Stadium"
+ :geo:25.24294,55.34248
 DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 22 Feb – Sun 28 
  Feb\n📺 UK: Sky Sports Tennis\n🏟️ Dubai Duty Free Tennis Stadium
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -644,11 +696,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0ba78182-64d5-4204-8694-120c531a9e60@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270419
 SUMMARY:🎾 🇩🇪 BMW Open (Munich) · 500
-LOCATION:MTTC Iphitos\nMunich\, Germany
+LOCATION:MTTC Iphitos\nAumeisterweg 10\, 80805 Munich\, Germany
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Aumeisterweg 10, 80805 Mun
+ ich, Germany";X-APPLE-RADIUS=300;X-TITLE="MTTC Iphitos":geo:48.18455,11.61
+ 484
 DESCRIPTION:🏆 ATP 500 · 🟧 Clay court\n🗓️ Mon 12 Apr – Sun 18 
  Apr\n📺 UK: Sky Sports Tennis\n🏟️ MTTC Iphitos
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -703,11 +759,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:84bf5c1d-9e68-4e62-a975-3492b74a01ec@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270726
 DTEND;VALUE=DATE:20270802
 SUMMARY:🎾 🇺🇸 Citi DC Open (Washington) · 500
-LOCATION:Rock Creek Park Tennis Center\nWashington\, DC\, United States
+LOCATION:Rock Creek Park Tennis Center\n5220 16th St NW\, Washington\, DC 2
+ 0011\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="5220 16th St NW, Washingto
+ n, DC 20011, United States";X-APPLE-RADIUS=300;X-TITLE="Rock Creek Park Te
+ nnis Center":geo:38.95422,-77.0379
 DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Mon 26 Jul – Sun 01 
  Aug\n📺 UK: Sky Sports Tennis\n🏟️ Rock Creek Park Tennis Center
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -728,14 +789,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c4e92d0-4e0f-4e7a-9139-813653d5042a@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270924
 DTEND;VALUE=DATE:20270927
 SUMMARY:🎾 🌍 🇪🇺 Laver Cup – Team Europe 🇪🇺 vs Team World
   🌎
 LOCATION:Intuit Dome\n3930 W Century Blvd\, Inglewood\, CA 90303\, United S
  tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3930 W Century Blvd, Ingle
+ wood, CA 90303, United States";X-APPLE-RADIUS=300;X-TITLE="Intuit Dome":ge
+ o:33.94426,-118.34217
 DESCRIPTION:🏆 Team event · 🟪 Indoor hard court\n🗓️ Fri 24 Sep 
  – Sun 26 Sep\n🌎 10th edition · Los Angeles\n📺 UK: TBC\n🏟️ In
  tuit Dome\, Inglewood (Los Angeles)
@@ -758,11 +822,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3ba5ea60-9b54-4095-97ce-76692daf8ac7@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270929
 DTEND;VALUE=DATE:20271006
 SUMMARY:🎾 🇨🇳 China Open (Beijing) · 500
-LOCATION:National Tennis Center\nBeijing\, China
+LOCATION:National Tennis Center\nChaoyang District\, Beijing\, China
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Chaoyang District, Beijing
+ , China";X-APPLE-RADIUS=300;X-TITLE="National Tennis Center":geo:40.01901,
+ 116.37219
 DESCRIPTION:🏆 ATP 500 · 🟦 Hard court\n🗓️ Wed 29 Sep – Tue 05 
  Oct\n📺 UK: Sky Sports Tennis\n🏟️ National Tennis Center
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -770,12 +838,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d49113e7-89f6-4407-a4c9-d16ccc543033@claude-sports
-DTSTAMP:20261215T060642Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271025
 DTEND;VALUE=DATE:20271101
 SUMMARY:🎾 🇨🇭 Swiss Indoors Basel · 500
 LOCATION:St. Jakobshalle\nBrüglingerstrasse 19\, 4142 Münchenstein\, Swit
  zerland
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Brüglingerstrasse 19, 414
+ 2 Münchenstein, Switzerland";X-APPLE-RADIUS=300;X-TITLE="St. Jakobshalle"
+ :geo:47.53986,7.61866
 DESCRIPTION:🏆 ATP 500 · 🟪 Indoor hard court\n🗓️ Mon 25 Oct – 
  Sun 31 Oct\n📺 UK: Sky Sports Tennis\n🏟️ St. Jakobshalle
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -798,12 +870,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0bc6d2bc-ce45-4f8a-acf8-64429ec4d5ab@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271129
 SUMMARY:🎾 🌍 🇮🇹 Davis Cup Finals
-LOCATION:Bologna (arena TBC)\nBologna\, Italy
+LOCATION:Bologna\nItaly
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Italy";X-APPLE-RADIUS=8000
+ ;X-TITLE="Bologna":geo:44.49382,11.34263
 DESCRIPTION:🏆 Team event · 🟪 Indoor hard court\n🗓️ Mon 22 Nov 
  – Sun 28 Nov\n🏆 Final 8 · exact dates TBC\n📺 UK: TBC\n🏟️ Bol
  ogna\, Italy (arena TBC)
@@ -812,12 +886,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a5860056-6159-4c15-aa71-e291f08dd020@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270101T020000Z
 DTEND:20270101T040000Z
 SUMMARY:🎾 🌍 🇭🇷 Prižmić vs Shevchenko 🇰🇿 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group A · Croatia 🇭🇷 v Kazakhstan 
  🇰🇿\n🎾 Men's singles: Dino Prižmić 🇭🇷 vs Aleksandr Shevche
  nko 🇰🇿 (named line-ups\; nations can change players)\n🇬🇧 UK st
@@ -834,12 +911,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c29570c-a024-4e0c-9ae8-5f8c5aecc41e@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270101T090000Z
 DTEND:20270101T110000Z
 SUMMARY:🎾 🌍 🇵🇱 Hurkacz vs Kym 🇨🇭 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group E · Poland 🇵🇱 v Switzerland 
  🇨🇭\n🎾 Men's singles: Hubert Hurkacz 🇵🇱 vs Jérôme Kym 🇨
  🇭 (named line-ups\; nations can change players)\n🇬🇧 Session start
@@ -857,12 +937,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5fc3f0b9-3dad-4350-9238-3b41cbdb1f7a@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270101T233000Z
 DTEND:20270102T013000Z
 SUMMARY:🎾 🌍 🇫🇷 Fils vs Fery 🇬🇧 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group D · France 🇫🇷 v Great Britain 
  🇬🇧\n🎾 Men's singles: Arthur Fils 🇫🇷 vs Arthur Fery 🇬🇧
   (named line-ups\; nations can change players)\n🇬🇧 Session starts Fr
@@ -880,12 +964,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d7df10a9-051c-47a5-afac-7aa500906285@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270102T020000Z
 DTEND:20270102T040000Z
 SUMMARY:🎾 🌍 🇮🇹 Cobolli vs Rune 🇩🇰 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group C · Italy 🇮🇹 v Denmark 🇩🇰
  \n🎾 Men's singles: Flavio Cobolli 🇮🇹 vs Holger Rune 🇩🇰 (nam
  ed line-ups\; nations can change players)\n🇬🇧 Session starts Sat 02 
@@ -903,12 +990,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:770edde7-9533-44d9-90c6-60b51b8381c3@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270102T063000Z
 DTEND:20270102T083000Z
 SUMMARY:🎾 🌍 🇨🇿 Lehečka vs Tsitsipas 🇬🇷 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group B · Czechia 🇨🇿 v Greece 🇬
  🇷\n🎾 Men's singles: Jiří Lehečka 🇨🇿 vs Stefanos Tsitsipas 
  🇬🇷 (named line-ups\; nations can change players)\n🇬🇧 Session s
@@ -927,12 +1018,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b19e8fc8-e189-4407-bf0d-540f5de26239@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270102T090000Z
 DTEND:20270102T110000Z
 SUMMARY:🎾 🌍 🇺🇸 Shelton vs Shevchenko 🇰🇿 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group A · USA 🇺🇸 v Kazakhstan 🇰
  🇿\n🎾 Men's singles: Ben Shelton 🇺🇸 vs Aleksandr Shevchenko 
  🇰🇿 (named line-ups\; nations can change players)\n🇬🇧 Session s
@@ -950,12 +1044,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e40c98b-57d7-4f46-aab7-8cf8c81dd705@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270102T233000Z
 DTEND:20270103T013000Z
 SUMMARY:🎾 🌍 🇧🇪 Blockx vs Etcheverry 🇦🇷 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group F · Belgium 🇧🇪 v Argentina 🇦
  🇷\n🎾 Men's singles: Alexander Blockx 🇧🇪 vs Tomás Martín Etch
  everry 🇦🇷 (named line-ups\; nations can change players)\n🇬🇧 UK
@@ -973,12 +1071,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f32518f-e9a6-44f1-84ac-e1be54906dc7@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:🎾 🌍 🇩🇪 Hanfmann vs Kym 🇨🇭 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group E · Germany 🇩🇪 v Switzerland 
  🇨🇭\n🎾 Men's singles: Yannick Hanfmann 🇩🇪 vs Jérôme Kym 
  🇨🇭 (named line-ups\; nations can change players)\n🇬🇧 UK start:
@@ -995,12 +1096,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:abf663b8-243e-4bc0-bcf3-a68409bc4210@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270103T080000Z
 DTEND:20270103T100000Z
 SUMMARY:🎾 🌍 🇦🇺 Hijikata vs Fery 🇬🇧 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group D · Australia 🇦🇺 v Great Britai
  n 🇬🇧\n🎾 Men's singles: Rinky Hijikata 🇦🇺 vs Arthur Fery 
  🇬🇧 (named line-ups\; nations can change players)\n🇬🇧 UK start:
@@ -1018,13 +1123,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4c856bc-7822-4c55-b08c-c5e26a1967cb@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270103T090000Z
 DTEND:20270103T110000Z
 SUMMARY:🎾 🌍 🇨🇦 Auger-Aliassime vs Cobolli 🇮🇹 · United Cu
  p
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group C · Canada 🇨🇦 v Italy 🇮🇹\
  n🎾 Men's singles: Félix Auger-Aliassime 🇨🇦 vs Flavio Cobolli 
  🇮🇹 (named line-ups\; nations can change players)\n🇬🇧 Session s
@@ -1042,12 +1150,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c1c863d9-4481-492f-9412-70d877739c16@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270103T233000Z
 DTEND:20270104T013000Z
 SUMMARY:🎾 🌍 🇨🇿 Lehečka vs Marozsán 🇭🇺 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group B · Czechia 🇨🇿 v Hungary 🇭
  🇺\n🎾 Men's singles: Jiří Lehečka 🇨🇿 vs Fábián Marozsán 
  🇭🇺 (named line-ups\; nations can change players)\n🇬🇧 UK start:
@@ -1065,12 +1177,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a158804-aa2f-4e2a-b54d-72345b7ebaca@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270104T020000Z
 DTEND:20270104T040000Z
 SUMMARY:🎾 🌍 🇵🇱 Hurkacz vs Hanfmann 🇩🇪 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group E · Poland 🇵🇱 v Germany 🇩
  🇪\n🎾 Men's singles: Hubert Hurkacz 🇵🇱 vs Yannick Hanfmann 🇩
  🇪 (named line-ups\; nations can change players)\n🇬🇧 UK start: Mon
@@ -1087,12 +1202,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2fdab8a2-4202-4b9d-a851-9d57ceee8a1f@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270104T063000Z
 DTEND:20270104T083000Z
 SUMMARY:🎾 🌍 🇪🇸 Jódar vs Etcheverry 🇦🇷 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group F · Spain 🇪🇸 v Argentina 🇦
  🇷\n🎾 Men's singles: Rafael Jódar 🇪🇸 vs Tomás Martín Etcheve
  rry 🇦🇷 (named line-ups\; nations can change players)\n🇬🇧 Sessi
@@ -1111,12 +1230,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af4361a0-d09a-4e67-a26f-382a45dea133@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270104T090000Z
 DTEND:20270104T110000Z
 SUMMARY:🎾 🌍 🇺🇸 Shelton vs Prižmić 🇭🇷 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group A · USA 🇺🇸 v Croatia 🇭🇷\n
  🎾 Men's singles: Ben Shelton 🇺🇸 vs Dino Prižmić 🇭🇷 (named
   line-ups\; nations can change players)\n🇬🇧 UK start: Mon 04 Jan\, 0
@@ -1133,12 +1255,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3d058754-00f0-498e-888d-7e985a64ebe1@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270104T233000Z
 DTEND:20270105T013000Z
 SUMMARY:🎾 🌍 🇬🇷 Tsitsipas vs Marozsán 🇭🇺 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group B · Greece 🇬🇷 v Hungary 🇭
  🇺\n🎾 Men's singles: Stefanos Tsitsipas 🇬🇷 vs Fábián Marozsá
  n 🇭🇺 (named line-ups\; nations can change players)\n🇬🇧 Session
@@ -1157,12 +1283,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fe385681-c319-42bb-a7c2-0a4f1a4a516d@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270105T020000Z
 DTEND:20270105T040000Z
 SUMMARY:🎾 🌍 🇨🇦 Auger-Aliassime vs Rune 🇩🇰 · United Cup
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Group C · Canada 🇨🇦 v Denmark 🇩
  🇰\n🎾 Men's singles: Félix Auger-Aliassime 🇨🇦 vs Holger Rune 
  🇩🇰 (named line-ups\; nations can change players)\n🇬🇧 Session s
@@ -1180,12 +1309,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5110ffb-f364-4903-a1f4-0a6af60b10d4@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270105T080000Z
 DTEND:20270105T100000Z
 SUMMARY:🎾 🌍 🇫🇷 Fils vs Hijikata 🇦🇺 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group D · France 🇫🇷 v Australia 🇦
  🇺\n🎾 Men's singles: Arthur Fils 🇫🇷 vs Rinky Hijikata 🇦🇺 
  (named line-ups\; nations can change players)\n🇬🇧 UK start: Tue 05 J
@@ -1203,12 +1336,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fbb92be0-731f-470c-92d3-6eb166c7dcf6@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270105T233000Z
 DTEND:20270106T013000Z
 SUMMARY:🎾 🌍 🇧🇪 Blockx vs Jódar 🇪🇸 · United Cup
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Group F · Belgium 🇧🇪 v Spain 🇪🇸
  \n🎾 Men's singles: Alexander Blockx 🇧🇪 vs Rafael Jódar 🇪🇸 
  (named line-ups\; nations can change players)\n🇬🇧 Session starts Tue
@@ -1226,12 +1363,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f0b5496-7532-4f4e-9b3b-4e06b72f8306@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270106T020000Z
 DTEND:20270106T040000Z
 SUMMARY:🎾 🌍 United Cup – Quarter-final 1
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Quarter-final 1\n👥 Group A winner vs best
   runner-up (Perth)\n🇬🇧 Session starts Wed 06 Jan\, 02:00 (10am Perth
  ) · order of matches TBC\n🔁 Each tie: one men's singles\, one women's 
@@ -1247,12 +1387,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08eca169-fda6-4388-b75a-f4b8232e56c2@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270106T090000Z
 DTEND:20270106T110000Z
 SUMMARY:🎾 🌍 United Cup – Quarter-final 2
-LOCATION:RAC Arena\nPerth\, Western Australia
+LOCATION:RAC Arena\n700 Wellington St\, Perth WA 6000\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="700 Wellington St, Perth W
+ A 6000, Australia";X-APPLE-RADIUS=300;X-TITLE="RAC Arena":geo:-31.94823,11
+ 5.85207
 DESCRIPTION:🏆 United Cup · Quarter-final 2\n👥 Group C winner vs Grou
  p E winner\n🇬🇧 Session starts Wed 06 Jan\, 09:00 (5pm Perth) · orde
  r of matches TBC\n🔁 Each tie: one men's singles\, one women's singles a
@@ -1268,12 +1411,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:135805f7-087e-41ee-bedf-758bcc233227@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270107T063000Z
 DTEND:20270107T083000Z
 SUMMARY:🎾 🌍 United Cup – Quarter-final 3
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Quarter-final 3\n👥 Group B winner vs best
   runner-up (Sydney)\n🇬🇧 Session starts Thu 07 Jan\, 06:30 (5:30pm Sy
  dney) · order of matches TBC\n🔁 Each tie: one men's singles\, one wome
@@ -1289,12 +1436,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:552e9c6b-9b15-4975-9bcd-33d9123f86ac@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270108T063000Z
 DTEND:20270108T083000Z
 SUMMARY:🎾 🌍 United Cup – Quarter-final 4
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Quarter-final 4\n👥 Group D winner vs Grou
  p F winner\n🇬🇧 Session starts Fri 08 Jan\, 06:30 (5:30pm Sydney) · 
  order of matches TBC\n🔁 Each tie: one men's singles\, one women's singl
@@ -1310,12 +1461,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c150c1a9-f22b-4e85-83b5-18621cb67770@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270108T233000Z
 DTEND:20270109T013000Z
 SUMMARY:🎾 🌍 United Cup – Semi-final 1
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Semi-final 1\n👥 Winner QF2 vs winner QF3\
  n🇬🇧 Session starts Fri 08 Jan\, 23:30 (10:30am Sydney) · order of m
  atches TBC\n🔁 Each tie: one men's singles\, one women's singles and a m
@@ -1331,12 +1486,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a56dc82d-3c15-4bd1-9762-5e889861416d@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T063000Z
 DTEND:20270109T083000Z
 SUMMARY:🎾 🌍 United Cup – Semi-final 2
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Semi-final 2\n👥 Winner QF1 vs winner QF4\
  n🇬🇧 Session starts Sat 09 Jan\, 06:30 (5:30pm Sydney) · order of ma
  tches TBC\n🔁 Each tie: one men's singles\, one women's singles and a mi
@@ -1352,12 +1511,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c3ae5007-f786-4f70-9ff0-3d4b7ef1d2f8@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270110T063000Z
 DTEND:20270110T093000Z
 SUMMARY:🎾 🌍 United Cup – Final 🏆
-LOCATION:Ken Rosewall Arena\nSydney Olympic Park\, NSW\, Australia
+LOCATION:Ken Rosewall Arena\nRod Laver Dr\, Sydney Olympic Park NSW 2127\, 
+ Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Rod Laver Dr, Sydney Olymp
+ ic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Ken Rosewall Aren
+ a":geo:-33.85506,151.07229
 DESCRIPTION:🏆 United Cup · Final 🏆\n👥 The two semi-final winners\
  n🇬🇧 Session starts Sun 10 Jan\, 06:30 (5:30pm Sydney) · order of ma
  tches TBC\n🔁 Each tie: one men's singles\, one women's singles and a mi
@@ -1373,12 +1536,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1bd12ab7-54b9-40c1-8650-635976e6eae2@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270222
 SUMMARY:🎾 🇧🇷 Rio Open · 500
-LOCATION:Jockey Club Brasileiro\nRio de Janeiro\, Brazil
+LOCATION:Jockey Club Brasileiro\nPraça Santos Dumont 31\, Gávea\, Rio de 
+ Janeiro\, Brazil
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Praça Santos Dumont 31, G
+ ávea, Rio de Janeiro, Brazil";X-APPLE-RADIUS=300;X-TITLE="Jockey Club Bra
+ sileiro":geo:-22.97207,-43.22094
 DESCRIPTION:🏆 ATP 500 · 🟧 Clay court\n🗓️ Mon 15 Feb – Sun 21 
  Feb\n📺 UK: Sky Sports Tennis (TBC)\n🏟️ Jockey Club Brasileiro\, Ri
  o de Janeiro

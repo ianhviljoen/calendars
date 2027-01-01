@@ -38,7 +38,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:783671e3-ad32-4871-98f6-eec8dbbdd720@claude-sports
-DTSTAMP:20261215T060043Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270124T010000Z
 DTEND:20270124T040000Z
 SUMMARY:🥊 UFC Fight Night: 🇺🇸 Sean Brady vs Gabriel Bonfim 🇧
@@ -46,8 +47,8 @@ SUMMARY:🥊 UFC Fight Night: 🇺🇸 Sean Brady vs Gabriel Bonfim 🇧
 LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
  s
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6650 El Camino Rd, Las Veg
- as, NV 89118, United States";X-APPLE-RADIUS=200;X-TITLE="Meta APEX":geo:36
- .0727,-115.1913
+ as, NV 89118, United States";X-APPLE-RADIUS=300;X-TITLE="Meta APEX":geo:36
+ .06844,-115.22807
 DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇺🇸 Sean Brady vs 
  🇧🇷 Gabriel Bonfim · Welterweight\n🇬🇧 UK main card: Sun 24 Jan
  \, 01:00\n🇺🇸 US main card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: 
@@ -87,8 +88,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9c6a985e-ca39-4079-9d20-2ad0096d98e1@claude-sports
-SEQUENCE:2
-DTSTAMP:20261231T043856Z
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270207T010000Z
 DTEND:20270207T040000Z
 SUMMARY:🥊 UFC Fight Night Sydney: 🇦🇺 Quillan Salkilld vs Benoît S
@@ -96,8 +97,8 @@ SUMMARY:🥊 UFC Fight Night Sydney: 🇦🇺 Quillan Salkilld vs Benoît S
 LOCATION:Afterpay Arena\n19 Edwin Flack Ave\, Sydney Olympic Park NSW 2127\
  , Australia
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="19 Edwin Flack Ave, Sydney
-  Olympic Park NSW 2127, Australia";X-APPLE-RADIUS=200;X-TITLE="Afterpay Ar
- ena":geo:-33.8524,151.0627
+  Olympic Park NSW 2127, Australia";X-APPLE-RADIUS=300;X-TITLE="Afterpay Ar
+ ena":geo:-33.84429,151.06224
 DESCRIPTION:🥊 UFC Fight Night Sydney\n👊 Main event: 🇦🇺 Quillan 
  Salkilld vs 🇫🇷 Benoît Saint Denis · Lightweight\n🇬🇧 UK main 
  card: Sun 07 Feb\, 01:00\n🇺🇸 US main card: 8pm ET\n🇦🇺 Local ti
@@ -167,8 +168,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ef9e236-154a-4a39-9936-a797da7b91a3@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART:20270228T010000Z
 DTEND:20270228T040000Z
 SUMMARY:🥊 UFC Fight Night: 🇦🇿 Rafael Fiziev vs Esteban Ribovics 
@@ -176,8 +177,8 @@ SUMMARY:🥊 UFC Fight Night: 🇦🇿 Rafael Fiziev vs Esteban Ribovics
 LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
  s
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6650 El Camino Rd, Las Veg
- as, NV 89118, United States";X-APPLE-RADIUS=200;X-TITLE="Meta APEX":geo:36
- .0727,-115.1913
+ as, NV 89118, United States";X-APPLE-RADIUS=300;X-TITLE="Meta APEX":geo:36
+ .06844,-115.22807
 DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇦🇿 Rafael Fiziev v
  s 🇦🇷 Esteban Ribovics · Lightweight\n🇬🇧 UK main card: Sun 28 
  Feb\, 01:00 · prelims 22:00 Sat\n🇺🇸 US main card: 8pm ET\n📺 UK: 
@@ -192,13 +193,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5a4cf872-93dc-4783-bb36-26a7e94cdcc7@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270307T010000Z
 DTEND:20270307T040000Z
 SUMMARY:🥊 UFC Fight Night – main event TBA
 LOCATION:Meta APEX\n6650 El Camino Rd\, Las Vegas\, NV 89118\, United State
  s
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="6650 El Camino Rd, Las Veg
+ as, NV 89118, United States";X-APPLE-RADIUS=300;X-TITLE="Meta APEX":geo:36
+ .06844,-115.22807
 DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: to be announced\n🇬
  🇧 UK main card: Sun 7 Mar\, 01:00 · prelims 22:00 Sat\n🇺🇸 US mai
  n card: 8pm ET\n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ Meta 
@@ -213,12 +217,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:523582d6-5072-41b1-aeb4-34c9e2589c57@claude-sports
-DTSTAMP:20261221T150000Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270320T200000Z
 DTEND:20270320T230000Z
 SUMMARY:🥊 🇬🇧 UFC Fight Night London – card TBA
 LOCATION:The O2 Arena\nPeninsula Square\, London SE10 0DX\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Peninsula Square, London S
+ E10 0DX, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="The O2 Arena":geo:51.
+ 50294,0.0032
 DESCRIPTION:🥊 UFC Fight Night · London\n🇬🇧 UK main card: Sat 20 M
  ar\, 20:00 · prelims 17:00 (ufc.com: 4pm / 1pm EDT)\n👊 Main event: to 
  be announced\n🎟️ Tickets: general sale from 29 Jan\n📺 UK: TNT Spor
@@ -233,12 +240,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd3b2b8d-40c6-4e04-87b5-dc97eb38fa4e@claude-sports
-DTSTAMP:20261217T044635Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270328T020000Z
 DTEND:20270328T050000Z
 SUMMARY:🥊 🇯🇵 UFC Fight Night Japan – main event TBA
-LOCATION:IG Arena\nNagoya\, Aichi\, Japan
+LOCATION:IG Arena\nKita Ward\, Nagoya\, Aichi\, Japan
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Kita Ward, Nagoya, Aichi, 
+ Japan";X-APPLE-RADIUS=300;X-TITLE="IG Arena":geo:35.19045,136.90267
 DESCRIPTION:🥊 UFC Fight Night · Nagoya\, Japan\n👊 Main event: to be 
  announced\n🇬🇧 UK main card: Sun 28 Mar\, 03:00 BST (UK clocks go for
  ward that night) · prelims 23:00 Sat 27 Mar\n🇯🇵 Local main card: Su

@@ -39,12 +39,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:25de3996-97f1-4c99-b3a4-4b9a2662739a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261223T083000
 DTEND;TZID=America/New_York:20261223T090000
 SUMMARY:📊 🇺🇸 GDP (Q3 2026 third) + PCE inflation (Nov 2026)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q3 2026 third estimate and 
  PCE inflation for Nov 2026 (the Fed's preferred inflation gauge)\, 8:30am 
  ET.\n🔗 bea.gov/news/schedule\nAlso at this time: Durable goods orders (
@@ -65,12 +69,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e376819c-d642-5431-ac8f-7a0def5abc9d@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261224T130000
 DTEND;TZID=America/New_York:20261224T131500
 SUMMARY:🔔 🇺🇸 US markets close early (1pm ET) · Christmas Eve
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq close at 1:00pm ET (Chri
  stmas Eve)\; eligible options 1:15pm ET.\n🔗 nyse.com/trade/hours-calend
  ars\nDaily signal and trading window move to 1pm New York today.\nBond mar
@@ -85,12 +93,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d3497e0d-ecc1-5903-bc26-e5e1b0e89b0a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🔒 🇺🇸 US markets closed · Christmas Day
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Chris
  tmas Day: no trading\, no daily signal.\n🔗 nyse.com/trade/hours-calenda
  rs
@@ -117,13 +129,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:309c6632-6119-5dcd-8298-6bf31724d584@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261229T130000
 DTEND;TZID=America/New_York:20261229T133000
 SUMMARY:🏛️ 🇺🇸 7-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n7-year auction (the closest auction to wh
  at ZN tracks)\, results 1:00pm ET\; weak demand can push yields up.\n🔗 
  home.treasury.gov (tentative auction schedule)
@@ -132,17 +147,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5ca0f005-6ce5-4b41-898e-7027a0be8a18@claude-sports
-DTSTAMP:20261228T044500Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20261230T140000
 DTEND;TZID=America/New_York:20261230T143000
 SUMMARY:🏦 🇺🇸 FOMC minutes (8–9 Dec meeting)
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution A
- ve NW\, Washington\, DC 20551
-DESCRIPTION:Tier 2: often matters\nMinutes of the 8–9 Dec 2026 meeting\,
-  2:00pm ET: the Fed raised rates by 0.25 points to 4.00–4.25% (unanimou
- s) and signalled more rises in 2027\, so look for how many and how soon.\
- n🔗 federalreserve.gov/newsevents/2026-december.htm
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
+DESCRIPTION:Tier 2: often matters\nMinutes of the 8–9 Dec 2026 meeting\, 
+ 2:00pm ET: the Fed raised rates by 0.25 points to 4.00–4.25% (unanimous)
+  and signalled more rises in 2027\, so look for how many and how soon.\n
+ 🔗 federalreserve.gov/newsevents/2026-december.htm
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -173,12 +191,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1523525d-b424-5152-b6e2-1315e9e39c14@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:🔒 🇺🇸 US markets closed · New Year's Day
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for New Y
  ear's Day: no trading\, no daily signal.\n🔗 nyse.com/trade/hours-calend
  ars
@@ -224,12 +246,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb70b71f-7c08-5626-8d17-2c4a8763032a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Nov 2026)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Nov 2026\, 10
  :00am ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_rele
  ase/jolts.htm\nAlso at this time: ISM manufacturing (Dec 2026) (Tier 2). I
@@ -245,13 +271,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05c25701-f570-5301-b6d3-ca98e85763c9@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:🎤 📱 CES 2027 (Las Vegas)
 LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
- 09
+ 09\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3150 Paradise Rd, Las Vega
+ s, NV 89109, United States";X-APPLE-RADIUS=500;X-TITLE="Las Vegas Conventi
+ on Center":geo:36.13102,-115.15018
 DESCRIPTION:Tier 2: often matters\nConsumer Electronics Show 6–9 Jan: AI 
  and chip news can move tech stocks. Nvidia's Jensen Huang is reported to g
  ive a livestreamed talk on Tue 5 Jan\, 3–4pm ET / 20:00–21:00 UK (Game
@@ -307,12 +336,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c283f54-83f5-5947-9e9c-a8be13546a57@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270108T083000
 DTEND;TZID=America/New_York:20270108T090000
 SUMMARY:💼 🇺🇸 Jobs report (Dec 2026)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Dec 2026\, 8:30am ET: the biggest monthly read on the economy 
  and the Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -375,13 +408,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9dcd8de8-f3d4-5c41-bea9-ac32f4305bee@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T133000
 SUMMARY:🏛️ 🇺🇸 10-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n10-year auction (reopening)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -390,12 +426,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:87f6bcc1-4cdb-50b6-b7bb-1539ba52d26d@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270113T083000
 DTEND;TZID=America/New_York:20270113T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Dec 2026)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Dec 2026\, 
  headline and core\, 8:30am ET: the inflation number markets react to most.
  \n🔗 bls.gov/schedule/news_release/cpi.htm
@@ -414,13 +454,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f24723e-c351-5bca-bb87-17855e327b39@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270113T130000
 DTEND;TZID=America/New_York:20270113T133000
 SUMMARY:🏛️ 🇺🇸 30-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n30-year auction (reopening)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -429,12 +472,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:75dfaf44-f4f2-5e10-b786-63113547b61c@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270114T070000
 DTEND;TZID=America/New_York:20270114T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q4 2026)
-LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="270 Park Ave, New York, NY
+  10017, United States";X-APPLE-RADIUS=300;X-TITLE="JPMorgan Chase":geo:40.
+ 75598,-73.97597
 DESCRIPTION:Tier 2: often matters\nJPMorgan Q4 2026 results ~7:00am ET\, ca
  ll 8:30am ET: kicks off bank earnings season.\n🔗 jpmorganchase.com/ir
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -447,12 +493,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:299f65ef-c79f-5ff9-9334-056094384a09@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270114T083000
 DTEND;TZID=America/New_York:20270114T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Dec 2026)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Dec 2026\, 8:30am ET
  : early sign of where consumer inflation is heading.\n🔗 bls.gov/schedul
  e/news_release/ppi.htm
@@ -505,12 +555,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4bc09610-387b-5677-be7c-c7f98177c0e2@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270115T083000
 DTEND;TZID=America/New_York:20270115T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Dec 2026)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Dec 2026\, 8:30
  am ET: how much US consumers are spending.\n🔗 census.gov/retail/release
  _schedule.html
@@ -524,12 +578,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1e1df0d5-b584-5738-92ff-0a8b2a12ae5d@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:🔒 🇺🇸 US markets closed · Martin Luther King Jr. Day
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Marti
  n Luther King Jr. Day: no trading\, no daily signal.\n🔗 nyse.com/trade/
  hours-calendars
@@ -561,12 +619,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f69453cc-8392-5d0d-a5d4-d0a4f10880fa@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -575,12 +637,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e8cfb3b1-ec2f-5845-9a9b-f62c1559bca6@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270121T160100
 DTEND;TZID=America/New_York:20270121T170000
 SUMMARY:💰 🎬 Netflix earnings (Q4 2026)
-LOCATION:Netflix\nLos Gatos\, CA
+LOCATION:Netflix\n121 Albright Way\, Los Gatos\, CA 95032\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="121 Albright Way, Los Gato
+ s, CA 95032, United States";X-APPLE-RADIUS=300;X-TITLE="Netflix":geo:37.25
+ 759,-121.96327
 DESCRIPTION:Tier 2: often matters\nNetflix Q4 2026 results 4:01pm ET (after
   the close)\, video interview 4:45pm ET\; confirmed by Netflix 14 Dec.\n
  🔗 ir.netflix.net
@@ -631,12 +696,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:293c0d51-f7d5-50c1-b56b-cb3184c59300@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270127T083000
 DTEND;TZID=America/New_York:20270127T090000
 SUMMARY:⚙️ 🇺🇸 Durable goods orders (Dec 2026)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 3: good to know\nAdvance durable goods orders for Dec 2026
  \, 8:30am ET: business investment.\n🔗 census.gov/manufacturing/m3/relea
  se_schedule.html
@@ -645,13 +714,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7617bb9f-f7d9-5d1f-907e-4dfe0bf2522d@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270127T140000
 DTEND;TZID=America/New_York:20270127T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 26–27 Jan). Rates reprice e
  very asset.\n🔗 federalreserve.gov/monetarypolicy/fomccalendars.htm
@@ -670,12 +742,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:37e94dd8-05bd-51ad-84e1-f3a6d08d3821@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270128T083000
 DTEND;TZID=America/New_York:20270128T090000
 SUMMARY:📊 🇺🇸 GDP (Q4 2026 advance) + PCE inflation (Dec 2026)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q4 2026 advance estimate an
  d PCE inflation for Dec 2026 (the Fed's preferred inflation gauge)\, 8:30a
  m ET.\n🔗 bea.gov/news/schedule
@@ -694,13 +770,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff1bbace-125f-5a0c-a8e9-fb6f1c4a1a0f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270128T130000
 DTEND;TZID=America/New_York:20270128T133000
 SUMMARY:🏛️ 🇺🇸 7-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n7-year auction (the closest auction to wh
  at ZN tracks)\, results 1:00pm ET\; weak demand can push yields up.\n🔗 
  home.treasury.gov (tentative auction schedule)
@@ -709,12 +788,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2d054f00-1ed7-598d-9459-0e56a9298fac@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -723,12 +806,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5a4af147-8105-52e4-9f3f-400fbf5cf359@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270129T083000
 DTEND;TZID=America/New_York:20270129T090000
 SUMMARY:💵 🇺🇸 Employment Cost Index (Q4 2026)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nWage and benefit costs for Q4 2026\, 8:3
  0am ET: the Fed's favourite read on wage inflation.\n🔗 bls.gov/schedule
  /news_release/eci.htm
@@ -799,12 +886,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8fc1eeb5-e63e-505f-b4a4-a6ae9f72c09e@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270202T100000
 DTEND;TZID=America/New_York:20270202T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Dec 2026)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Dec 2026\, 10
  :00am ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_rele
  ase/jolts.htm
@@ -818,13 +909,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:517779d4-f54d-59fd-85e0-5cfe0f418e96@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:🏛️ 🇺🇸 Treasury quarterly refunding
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 2: often matters\nTreasury announces how much long-term de
  bt it will sell next quarter (usually 8:30am ET): moves bond yields.\n🔗
   home.treasury.gov (4 Nov 2026 refunding statement)
@@ -868,12 +962,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d896ddca-0277-56f9-be7c-287da9bb3a53@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270205T083000
 DTEND;TZID=America/New_York:20270205T090000
 SUMMARY:💼 🇺🇸 Jobs report (Jan)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Jan\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm\nAlso t
@@ -915,13 +1013,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:424a5fd7-f3f5-5099-84d1-b3400671a931@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270210T130000
 DTEND;TZID=America/New_York:20270210T133000
 SUMMARY:🏛️ 🇺🇸 10-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n10-year auction (new issue)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -930,12 +1031,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8081f13c-9531-5869-b35c-102ba3e5fcaa@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270211T083000
 DTEND;TZID=America/New_York:20270211T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Jan)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Jan\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -954,13 +1059,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7428ebc4-15dd-5d06-b2c9-efa0b381d33e@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270211T130000
 DTEND;TZID=America/New_York:20270211T133000
 SUMMARY:🏛️ 🇺🇸 30-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n30-year auction (new issue)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -969,12 +1077,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ba8946f8-7972-53d8-8470-386e6cc6ca83@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270212T083000
 DTEND;TZID=America/New_York:20270212T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Jan)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Jan\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -1001,12 +1113,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b8453246-ad98-524e-ba46-88d92ded0041@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:🔒 🇺🇸 US markets closed · Washington's Birthday
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Washi
  ngton's Birthday: no trading\, no daily signal.\n🔗 nyse.com/trade/hours
  -calendars
@@ -1020,12 +1136,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea3092f5-efb0-54f9-b4ed-c86f2e3aeba5@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -1034,12 +1154,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a4a74f49-4826-54a1-85cb-842aaaa13ebe@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270217T083000
 DTEND;TZID=America/New_York:20270217T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Jan)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Jan\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -1065,12 +1189,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:366a670f-6a78-5e40-851c-0b927f7896e3@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:🔁 🇺🇸 Roll ZN today · March 10-year note
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nRoll the 10-year T-note future 
  (March (ZNH7)) to the next contract by today: first notice day is Fri 26 F
  eb.\n🔗 cmegroup.com (10-Year T-Note calendar)\nDates worked out from CM
@@ -1090,12 +1217,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be57f550-06c2-5824-801b-ec5c31c9bef5@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270225T083000
 DTEND;TZID=America/New_York:20270225T090000
 SUMMARY:📊 🇺🇸 GDP (Q4 2026 second) + PCE inflation (Jan)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q4 2026 second estimate and
   PCE inflation for Jan (the Fed's preferred inflation gauge)\, 8:30am ET.\
  n🔗 bea.gov/news/schedule\nAlso at this time: Durable goods orders (Jan)
@@ -1116,13 +1247,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:60fb4dc6-a9d2-5a12-a864-2555c86d9a8b@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270225T130000
 DTEND;TZID=America/New_York:20270225T133000
 SUMMARY:🏛️ 🇺🇸 7-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n7-year auction (the closest auction to wh
  at ZN tracks)\, results 1:00pm ET\; weak demand can push yields up.\n🔗 
  home.treasury.gov (tentative auction schedule)
@@ -1131,12 +1265,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:32b940a7-7cdc-5543-b13c-d8d8b7acda25@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -1145,12 +1283,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c00a78f1-fe98-5443-af1b-781e8a3528bd@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:📬 🇺🇸 ZN first notice day · March (ZNH7)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nFirst notice day for the March 
  (ZNH7) 10-year T-note future: longs still holding can be assigned delivery
  .\n🔗 cmegroup.com (Treasury futures delivery process)\nDates worked out
@@ -1207,12 +1348,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d8dad70-5412-5314-8d08-73cec77b9d22@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270305T083000
 DTEND;TZID=America/New_York:20270305T090000
 SUMMARY:💼 🇺🇸 Jobs report (Feb)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Feb\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -1231,12 +1376,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0d3181b4-056e-5494-b614-656189f6647b@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270309T100000
 DTEND;TZID=America/New_York:20270309T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Jan)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Jan\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -1250,12 +1399,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d95fb5ac-0a0c-5328-b421-6a19e3deba5d@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270310T083000
 DTEND;TZID=America/New_York:20270310T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Feb)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Feb\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -1274,13 +1427,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5023d3c1-c193-5b40-9618-8113e528a834@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270310T130000
 DTEND;TZID=America/New_York:20270310T133000
 SUMMARY:🏛️ 🇺🇸 10-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n10-year auction (reopening)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -1289,13 +1445,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:79efbe95-5568-5fee-93e7-cbb4eb89febb@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270311T130000
 DTEND;TZID=America/New_York:20270311T133000
 SUMMARY:🏛️ 🇺🇸 30-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n30-year auction (reopening)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -1304,12 +1463,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:84fe28c3-c5b9-5bb2-82a2-659b338e16e6@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270312T083000
 DTEND;TZID=America/New_York:20270312T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Feb)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Feb\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -1336,13 +1499,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2bd2e08c-01c2-5289-b6b7-50e429926202@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 SUMMARY:🎤 🟩 Nvidia GTC 2027 (San Jose)
 LOCATION:San Jose McEnery Convention Center\n150 W San Carlos St\, San Jose
- \, CA 95113
+ \, CA 95113\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="150 W San Carlos St, San J
+ ose, CA 95113, United States";X-APPLE-RADIUS=300;X-TITLE="San Jose McEnery
+  Convention Center":geo:37.32895,-121.88902
 DESCRIPTION:Tier 2: often matters\nNvidia's AI conference 15–18 Mar\; Jen
  sen Huang keynote Mon 15 Mar at SAP Center (time not yet published).\n🔗
   nvidia.com/gtc
@@ -1356,12 +1522,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e8ee8dff-de6e-5966-b987-1b499684eb90@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:🔁 🇺🇸 MES / MNQ roll this week (March)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nCME roll date for S&P 500 and N
  asdaq-100 futures: move MES and MNQ to the next quarter this week (expiry 
  Fri 19 Mar).\n🔗 cmegroup.com/trading/equity-index/rolldates.html
@@ -1380,12 +1549,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f89acc8-667d-526d-87d1-72e013ebeb3f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270316T083000
 DTEND;TZID=America/New_York:20270316T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Feb)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Feb\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -1399,12 +1572,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:96eae3ac-f025-5ddd-b106-6e2f2bee05da@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -1413,13 +1590,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:773e01d1-85cd-5742-acdf-d716e5b971b0@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270317T140000
 DTEND;TZID=America/New_York:20270317T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 16–17 Mar)\; new projection
  s and dot plot. Rates reprice every asset.\n🔗 federalreserve.gov/moneta
@@ -1470,12 +1650,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d1566e09-57c9-5bde-8070-0c30cf8900ee@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:⌛ 🇺🇸 MES / MNQ quarterly expiry (March)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nMarch Micro E-mini S&P 500 and 
  Nasdaq-100 futures expire at the open (special opening quotation).\n🔗 c
  megroup.com (Micro E-mini FAQ)
@@ -1539,12 +1722,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:afc4c0c5-e337-5937-93f1-8b41be6105fe@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270325T083000
 DTEND;TZID=America/New_York:20270325T090000
 SUMMARY:⚙️ 🇺🇸 Durable goods orders (Feb)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 3: good to know\nAdvance durable goods orders for Feb\, 8:
  30am ET: business investment.\n🔗 census.gov/manufacturing/m3/release_sc
  hedule.html
@@ -1553,13 +1740,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0b7d47ff-628c-50ae-ac0e-f520f7db8952@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270325T130000
 DTEND;TZID=America/New_York:20270325T133000
 SUMMARY:🏛️ 🇺🇸 7-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n7-year auction (new quarterly issue)\, re
  sults 1:00pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov 
  (tentative auction schedule)
@@ -1568,12 +1758,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6a4e86bc-7551-56b2-98e3-78eb5fca6625@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:🔒 🇺🇸 US markets closed · Good Friday
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Good 
  Friday: no trading\, no daily signal.\n🔗 nyse.com/trade/hours-calendars
  \nGood Friday: crypto still trades (Deribit expiry today).
@@ -1600,12 +1794,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b02c62ec-a42d-5731-af74-478f5c7b54c5@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270330T100000
 DTEND;TZID=America/New_York:20270330T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Feb)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Feb\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -1638,12 +1836,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:043301e0-f734-5462-a50e-825f7d1320f3@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270331T083000
 DTEND;TZID=America/New_York:20270331T090000
 SUMMARY:📊 🇺🇸 GDP (Q4 2026 third) + PCE inflation (Feb)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q4 2026 third estimate and 
  PCE inflation for Feb (the Fed's preferred inflation gauge)\, 8:30am ET.\n
  🔗 bea.gov/news/schedule
@@ -1680,12 +1882,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:608738e4-a6b8-5e8d-a0ad-15d053422098@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270402T083000
 DTEND;TZID=America/New_York:20270402T090000
 SUMMARY:💼 🇺🇸 Jobs report (Mar)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Mar\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -1758,13 +1964,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e30fc3bb-cb26-5189-8b5a-1dfa8080ce31@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270412T130000
 DTEND;TZID=America/New_York:20270412T133000
 SUMMARY:🏛️ 🇺🇸 10-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n10-year auction (reopening\, unusually on
   a Monday)\, results 1:00pm ET\; weak demand can push yields up.\n🔗 hom
  e.treasury.gov (tentative auction schedule)
@@ -1773,12 +1982,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e7b9d8dc-c53b-5b85-b038-5b0ad72858e5@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270413T064500
 DTEND;TZID=America/New_York:20270413T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q1 2027)
-LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="270 Park Ave, New York, NY
+  10017, United States";X-APPLE-RADIUS=300;X-TITLE="JPMorgan Chase":geo:40.
+ 75598,-73.97597
 DESCRIPTION:Tier 2: often matters\nJPMorgan Q1 2027 results ~6:45am ET\, ca
  ll 8:30am ET: kicks off bank earnings season. Time per JPM's 27 Oct 2026 n
  otice\; may be revised nearer the date.\n🔗 jpmorganchase.com/ir
@@ -1792,12 +2004,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebe754c2-a7e6-5c44-a82b-48ae36373b06@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270413T083000
 DTEND;TZID=America/New_York:20270413T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Mar)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Mar\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -1816,13 +2032,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af675021-1c37-5965-b91b-c775f25c38b6@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270413T130000
 DTEND;TZID=America/New_York:20270413T133000
 SUMMARY:🏛️ 🇺🇸 30-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n30-year auction (reopening)\, results 1:0
  0pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentativ
  e auction schedule)
@@ -1831,12 +2050,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:af4cd7fc-56b7-5519-a7f9-401fcd04d77c@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270414T083000
 DTEND;TZID=America/New_York:20270414T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Mar)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Mar\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -1885,12 +2108,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0a3e502c-c162-55e0-9822-bba95cd9b2de@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270416T083000
 DTEND;TZID=America/New_York:20270416T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Mar)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Mar\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -1904,12 +2131,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb787b1-9188-583e-adba-f8b15e6711ba@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -1918,12 +2149,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:910832f8-413c-542d-8749-7b6a7608a5d4@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270427T083000
 DTEND;TZID=America/New_York:20270427T090000
 SUMMARY:⚙️ 🇺🇸 Durable goods orders (Mar)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 3: good to know\nAdvance durable goods orders for Mar\, 8:
  30am ET: business investment.\n🔗 census.gov/manufacturing/m3/release_sc
  hedule.html
@@ -1932,13 +2167,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee70636a-7768-5163-80e1-c9dc5e01e084@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270427T130000
 DTEND;TZID=America/New_York:20270427T133000
 SUMMARY:🏛️ 🇺🇸 7-year Treasury auction
 LOCATION:U.S. Department of the Treasury\n1500 Pennsylvania Ave NW\, Washin
- gton\, DC 20220
+ gton\, DC 20220\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1500 Pennsylvania Ave NW, 
+ Washington, DC 20220, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Depa
+ rtment of the Treasury":geo:38.89761,-77.03435
 DESCRIPTION:Tier 3: good to know\n7-year auction (reopening)\, results 1:00
  pm ET\; weak demand can push yields up.\n🔗 home.treasury.gov (tentative
   auction schedule)
@@ -1966,13 +2204,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:94b64e66-04b9-515d-926b-050db0a996eb@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270428T140000
 DTEND;TZID=America/New_York:20270428T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 27–28 Apr). Rates reprice e
  very asset.\n🔗 federalreserve.gov/monetarypolicy/fomccalendars.htm
@@ -2003,12 +2244,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b776a225-ac79-51ad-8e44-99c3a21d1b03@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270429T083000
 DTEND;TZID=America/New_York:20270429T090000
 SUMMARY:📊 🇺🇸 GDP (Q1 advance) + PCE inflation (Mar)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q1 advance estimate and PCE
   inflation for Mar (the Fed's preferred inflation gauge)\, 8:30am ET.\n
  🔗 bea.gov/news/schedule
@@ -2027,12 +2272,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:232fafd7-f130-5590-8d85-f0c6a9a58970@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -2041,12 +2290,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9dce89b3-a02e-5fc6-9f0b-1a165a0280b2@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270430T083000
 DTEND;TZID=America/New_York:20270430T090000
 SUMMARY:💵 🇺🇸 Employment Cost Index (Q1)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nWage and benefit costs for Q1\, 8:30am E
  T: the Fed's favourite read on wage inflation.\n🔗 bls.gov/schedule/news
  _release/eci.htm
@@ -2078,12 +2331,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3b5b431-7196-5e3d-a940-978cfe481f90@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270504T100000
 DTEND;TZID=America/New_York:20270504T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Mar)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Mar\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -2115,12 +2372,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ddceafed-d2eb-5604-a07b-55d1bd5cab62@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270507T083000
 DTEND;TZID=America/New_York:20270507T090000
 SUMMARY:💼 🇺🇸 Jobs report (Apr)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Apr\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -2152,12 +2413,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:23794541-a257-5a0a-bcd0-c76c47a84fee@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270512T083000
 DTEND;TZID=America/New_York:20270512T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Apr)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Apr\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -2176,12 +2441,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:44724151-3e3b-5ed7-b699-9e9561e328be@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270513T083000
 DTEND;TZID=America/New_York:20270513T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Apr)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Apr\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -2195,12 +2464,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9a00a11-7ba0-5957-8304-440c0fb71dcb@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270514T083000
 DTEND;TZID=America/New_York:20270514T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Apr)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Apr\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -2214,12 +2487,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91d62ec2-65c5-5cd2-9df4-544fe49d671b@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today. Tuesday this month\, moved for Juneteenth.\n🔗 cboe
  .com/products/futures/vx-cboe-volatility-index-vix-futures
@@ -2240,12 +2517,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9a8a8577-0237-5a58-b841-52a16b1294d2@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:🔁 🇺🇸 Roll ZN today · June 10-year note
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nRoll the 10-year T-note future 
  (June (ZNM7)) to the next contract by today: first notice day is Fri 28 Ma
  y.\n🔗 cmegroup.com (10-Year T-Note calendar)\nDates worked out from CME
@@ -2265,12 +2545,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:373aef36-106a-5b7e-b867-9d93b16b02e9@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270527T083000
 DTEND;TZID=America/New_York:20270527T090000
 SUMMARY:📊 🇺🇸 GDP (Q1 second) + PCE inflation (Apr)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q1 second estimate and PCE 
  inflation for Apr (the Fed's preferred inflation gauge)\, 8:30am ET.\n🔗
   bea.gov/news/schedule\nAlso at this time: Durable goods orders (Apr) (Tie
@@ -2291,12 +2575,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f2db1814-30b6-5441-af84-38313b78a707@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -2305,12 +2593,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0453843-34cd-58eb-a8cf-fa34d97fa217@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:📬 🇺🇸 ZN first notice day · June (ZNM7)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nFirst notice day for the June (
  ZNM7) 10-year T-note future: longs still holding can be assigned delivery.
  \n🔗 cmegroup.com (Treasury futures delivery process)\nDates worked out 
@@ -2331,12 +2622,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f05b6733-7179-5173-af7d-94f64f9a07fc@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:🔒 🇺🇸 US markets closed · Memorial Day
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Memor
  ial Day: no trading\, no daily signal.\n🔗 nyse.com/trade/hours-calendar
  s
@@ -2368,12 +2663,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3145b45-c854-5d2f-8349-bcf759d83775@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270602T100000
 DTEND;TZID=America/New_York:20270602T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Apr)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Apr\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -2405,12 +2704,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6984d32c-4d7a-5449-948c-5e7e305601bb@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270604T083000
 DTEND;TZID=America/New_York:20270604T090000
 SUMMARY:💼 🇺🇸 Jobs report (May)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for May\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -2465,13 +2768,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5dbeef4-a4d8-56f7-bf8a-c349bdc17f7c@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270609T140000
 DTEND;TZID=America/New_York:20270609T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 8–9 Jun)\; new projections 
  and dot plot. Rates reprice every asset.\n🔗 federalreserve.gov/monetary
@@ -2503,12 +2809,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aa8c2417-7eda-521f-b342-365c17484e78@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270610T083000
 DTEND;TZID=America/New_York:20270610T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (May)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for May\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -2546,12 +2856,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d586740b-9080-5666-8bd0-e39c2daccc94@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270611T083000
 DTEND;TZID=America/New_York:20270611T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (May)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for May\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -2591,12 +2905,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b43a5eb1-e909-540c-992b-5f34c59b30cf@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:🔁 🇺🇸 MES / MNQ roll this week (June)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nCME roll date for S&P 500 and N
  asdaq-100 futures: move MES and MNQ to the next quarter this week (expiry 
  Thu 17 Jun).\n🔗 cmegroup.com/trading/equity-index/rolldates.html
@@ -2637,12 +2954,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:02473cd9-7a3c-55bc-8621-823d857b1399@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -2651,12 +2972,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8c6897b-a3e4-52f0-8c8c-71cc5d5bc897@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270616T083000
 DTEND;TZID=America/New_York:20270616T090000
 SUMMARY:🛒 🇺🇸 Retail sales (May)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for May\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -2670,12 +2995,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8f6f0aa2-db5b-5828-8f7d-37e0e9d16f93@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 SUMMARY:⌛ 🇺🇸 MES / MNQ quarterly expiry (June)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nJune Micro E-mini S&P 500 and N
  asdaq-100 futures expire at the open (special opening quotation).\n🔗 cm
  egroup.com (Micro E-mini FAQ)\nCME's roll table shows 18 Jun\, which is th
@@ -2716,12 +3044,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:39e56316-03df-5f25-8e73-12b7aeeccdc7@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270618
 DTEND;VALUE=DATE:20270619
 SUMMARY:🔒 🇺🇸 US markets closed · Juneteenth (observed)
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Junet
  eenth (observed): no trading\, no daily signal.\n🔗 nyse.com/trade/hours
  -calendars
@@ -2748,12 +3080,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2c7cd13c-de0a-513d-b2ab-3a537731df11@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270625T083000
 DTEND;TZID=America/New_York:20270625T090000
 SUMMARY:📊 🇺🇸 GDP (Q1 third) + PCE inflation (May)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q1 third estimate and PCE i
  nflation for May (the Fed's preferred inflation gauge)\, 8:30am ET.\n🔗 
  bea.gov/news/schedule\nAlso at this time: Durable goods orders (May) (Tier
@@ -2774,12 +3110,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4a5f9745-d4fe-587f-9539-51080ce60e9a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270629T100000
 DTEND;TZID=America/New_York:20270629T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (May)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for May\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -2830,12 +3170,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4a13977e-6235-5d25-afeb-eb181b55f3ff@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270702T083000
 DTEND;TZID=America/New_York:20270702T090000
 SUMMARY:💼 🇺🇸 Jobs report (Jun)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Jun\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -2854,12 +3198,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:181f4c29-6277-51cf-aa42-0136de58fb6c@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270706
 SUMMARY:🔒 🇺🇸 US markets closed · Independence Day (observed)
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Indep
  endence Day (observed): no trading\, no daily signal.\n🔗 nyse.com/trade
  /hours-calendars
@@ -2891,12 +3239,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5be82a33-10a3-5ff4-b925-3f5385105f13@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270713T064500
 DTEND;TZID=America/New_York:20270713T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q2 2027)
-LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="270 Park Ave, New York, NY
+  10017, United States";X-APPLE-RADIUS=300;X-TITLE="JPMorgan Chase":geo:40.
+ 75598,-73.97597
 DESCRIPTION:Tier 2: often matters\nJPMorgan Q2 2027 results ~6:45am ET\, ca
  ll 8:30am ET: kicks off bank earnings season. Time per JPM's 27 Oct 2026 n
  otice\; may be revised nearer the date.\n🔗 jpmorganchase.com/ir
@@ -2910,12 +3261,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f4918bc3-d904-58e9-b360-7a4b0ea7e1f9@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270714T083000
 DTEND;TZID=America/New_York:20270714T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Jun)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Jun\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -2934,12 +3289,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b1923dc5-75f9-502a-b6af-aeff853cb825@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270715T083000
 DTEND;TZID=America/New_York:20270715T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Jun)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Jun\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -2965,12 +3324,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f579d0aa-dbe0-53b7-8cf0-07fdea79593f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270716T083000
 DTEND;TZID=America/New_York:20270716T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Jun)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Jun\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -2997,12 +3360,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1d74b431-1a03-502e-b0bb-3133c660f3be@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -3042,12 +3409,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:72aaa52c-fa22-5597-b450-5a2cf09bd790@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270728T083000
 DTEND;TZID=America/New_York:20270728T090000
 SUMMARY:⚙️ 🇺🇸 Durable goods orders (Jun)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 3: good to know\nAdvance durable goods orders for Jun\, 8:
  30am ET: business investment.\n🔗 census.gov/manufacturing/m3/release_sc
  hedule.html
@@ -3056,13 +3427,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e949ea8d-359c-58b8-905b-54634448b985@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270728T140000
 DTEND;TZID=America/New_York:20270728T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC)
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 27–28 Jul). Rates reprice e
  very asset.\n🔗 federalreserve.gov/monetarypolicy/fomccalendars.htm
@@ -3081,12 +3455,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e89d53c6-7a3c-56f8-b3f2-5590daca6c3c@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270729T083000
 DTEND;TZID=America/New_York:20270729T090000
 SUMMARY:📊 🇺🇸 GDP (Q2 advance) + PCE inflation (Jun)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q2 advance estimate and PCE
   inflation for Jun (the Fed's preferred inflation gauge)\, 8:30am ET.\n
  🔗 bea.gov/news/schedule
@@ -3105,12 +3483,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2c05f4db-0f79-569b-9223-aa2400faa70d@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -3119,12 +3501,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:97bf0d93-920a-5567-b644-db6589b892cc@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270730T083000
 DTEND;TZID=America/New_York:20270730T090000
 SUMMARY:💵 🇺🇸 Employment Cost Index (Q2)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nWage and benefit costs for Q2\, 8:30am E
  T: the Fed's favourite read on wage inflation.\n🔗 bls.gov/schedule/news
  _release/eci.htm
@@ -3156,12 +3542,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef9d4876-f228-5832-a37f-3e12ecdb4429@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270803T100000
 DTEND;TZID=America/New_York:20270803T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Jun)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Jun\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -3193,12 +3583,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b31378c-b253-55ca-ab70-9ce6132427c8@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270806T083000
 DTEND;TZID=America/New_York:20270806T090000
 SUMMARY:💼 🇺🇸 Jobs report (Jul)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Jul\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -3217,12 +3611,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3991ed80-b507-5918-858b-19ef7fc4a121@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270810T083000
 DTEND;TZID=America/New_York:20270810T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Jul)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Jul\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -3236,12 +3634,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:01f19cbe-ec72-5599-b035-47529721c93f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270811T083000
 DTEND;TZID=America/New_York:20270811T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Jul)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Jul\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -3273,12 +3675,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2ef74c34-dead-511d-a1c9-d426b8b33778@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270816T083000
 DTEND;TZID=America/New_York:20270816T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Jul)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Jul\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -3292,12 +3698,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e0fbc5ea-f762-595c-a5b9-73e231826c51@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -3318,12 +3728,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d2e96573-6f84-5cf5-8920-97397381e2c5@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270825T083000
 DTEND;TZID=America/New_York:20270825T090000
 SUMMARY:📊 🇺🇸 GDP (Q2 second) + PCE inflation (Jul)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q2 second estimate and PCE 
  inflation for Jul (the Fed's preferred inflation gauge)\, 8:30am ET.\n🔗
   bea.gov/news/schedule\nAlso at this time: Durable goods orders (Jul) (Tie
@@ -3344,12 +3758,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d14c10-e711-5878-929e-1909733ae44a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270826T100000
 DTEND;TZID=America/New_York:20270826T103000
 SUMMARY:📉 🇺🇸 Payroll benchmark revision (preliminary)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nBLS preliminary estimate of how far payr
  oll counts to March 2027 will be revised\, 10:00am ET\; big revisions move
   rate bets.\n🔗 bls.gov/schedule/2027/home.htm
@@ -3363,12 +3781,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:03538a58-f968-5a12-b543-dfa0f28e3eb3@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:🔁 🇺🇸 Roll ZN today · September 10-year note
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nRoll the 10-year T-note future 
  (September (ZNU7)) to the next contract by today: first notice day is Tue 
  31 Aug.\n🔗 cmegroup.com (10-Year T-Note calendar)\nDates worked out fro
@@ -3388,12 +3809,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:83698a01-20c5-5978-a305-639b4f0eebdd@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -3402,12 +3827,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ddfc10bc-368d-509a-8a1e-b25504271c82@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:📬 🇺🇸 ZN first notice day · September (ZNU7)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nFirst notice day for the Septem
  ber (ZNU7) 10-year T-note future: longs still holding can be assigned deli
  very.\n🔗 cmegroup.com (Treasury futures delivery process)\nDates worked
@@ -3428,12 +3856,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f5e53565-837f-56bd-abb8-44942750b421@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270831T100000
 DTEND;TZID=America/New_York:20270831T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Jul)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Jul\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -3465,12 +3897,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b3101e8-9dde-5389-b41f-8c88723b2184@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270903T083000
 DTEND;TZID=America/New_York:20270903T090000
 SUMMARY:💼 🇺🇸 Jobs report (Aug)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Aug\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -3507,12 +3943,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:87f07fae-b74a-598c-a2d1-70108b90a8bf@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270906
 DTEND;VALUE=DATE:20270907
 SUMMARY:🔒 🇺🇸 US markets closed · Labor Day
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Labor
   Day: no trading\, no daily signal.\n🔗 nyse.com/trade/hours-calendars
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -3560,12 +4000,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b4181a63-5575-58d3-91be-71b01ab9d28f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270910T083000
 DTEND;TZID=America/New_York:20270910T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Aug)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Aug\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -3592,12 +4036,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a696d232-80e5-54d3-88a8-d5d8203b2b9a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270914
 SUMMARY:🔁 🇺🇸 MES / MNQ roll this week (September)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nCME roll date for S&P 500 and N
  asdaq-100 futures: move MES and MNQ to the next quarter this week (expiry 
  Fri 17 Sep).\n🔗 cmegroup.com/trading/equity-index/rolldates.html
@@ -3616,12 +4063,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11144f5a-7859-5006-b9eb-05f01900b44e@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270914T083000
 DTEND;TZID=America/New_York:20270914T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Aug)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Aug\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -3640,12 +4091,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5ec7c25f-af0f-5629-abb0-e46a65e53318@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:🌡️ 🇺🇸 VIX expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nVIX futures and options settle at the ope
  n (9:30am ET) today.\n🔗 cboe.com/products/futures/vx-cboe-volatility-in
  dex-vix-futures
@@ -3676,13 +4131,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91235a35-7f6f-5d62-b4f2-5b92674e50cd@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270915T140000
 DTEND;TZID=America/New_York:20270915T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 14–15 Sep)\; new projection
  s and dot plot. Rates reprice every asset.\n🔗 federalreserve.gov/moneta
@@ -3702,12 +4160,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:049ba975-950f-5065-89d1-876641f7baff@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270916T083000
 DTEND;TZID=America/New_York:20270916T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Aug)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Aug\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -3721,12 +4183,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b53251-3fd2-5889-82ba-7903a139f65a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270917
 DTEND;VALUE=DATE:20270918
 SUMMARY:⌛ 🇺🇸 MES / MNQ quarterly expiry (September)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nSeptember Micro E-mini S&P 500 
  and Nasdaq-100 futures expire at the open (special opening quotation).\n
  🔗 cmegroup.com (Micro E-mini FAQ)
@@ -3796,12 +4261,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eae622b7-5ba9-5da8-8f7e-add5d313bdaa@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270927T083000
 DTEND;TZID=America/New_York:20270927T090000
 SUMMARY:⚙️ 🇺🇸 Durable goods orders (Aug)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 3: good to know\nAdvance durable goods orders for Aug\, 8:
  30am ET: business investment.\n🔗 census.gov/manufacturing/m3/release_sc
  hedule.html
@@ -3829,12 +4298,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:812a6ba1-458a-5d79-a8d9-21ccbe41450f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270930T083000
 DTEND;TZID=America/New_York:20270930T090000
 SUMMARY:📊 🇺🇸 GDP (Q2 third) + PCE inflation (Aug)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q2 third estimate and PCE i
  nflation for Aug (the Fed's preferred inflation gauge)\, 8:30am ET.\n🔗 
  bea.gov/news/schedule
@@ -3871,12 +4344,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc980c37-0b33-57c4-aded-626487a429a8@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271005T100000
 DTEND;TZID=America/New_York:20271005T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Aug)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Aug\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm\nAlso at this time: ISM services (Sep) (Tier 2). ISM services PMI
@@ -3891,12 +4368,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:46700593-ea73-5cf8-9434-af13c0467763@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271008T083000
 DTEND;TZID=America/New_York:20271008T090000
 SUMMARY:💼 🇺🇸 Jobs report (Sep)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Sep\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -3928,12 +4409,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:96bf4040-c118-572c-8143-c03da3f126a4@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271012T064500
 DTEND;TZID=America/New_York:20271012T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q3 2027)
-LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="270 Park Ave, New York, NY
+  10017, United States";X-APPLE-RADIUS=300;X-TITLE="JPMorgan Chase":geo:40.
+ 75598,-73.97597
 DESCRIPTION:Tier 2: often matters\nJPMorgan Q3 2027 results ~6:45am ET\, ca
  ll 8:30am ET: kicks off bank earnings season. Time per JPM's 27 Oct 2026 n
  otice\; may be revised nearer the date.\n🔗 jpmorganchase.com/ir
@@ -3947,12 +4431,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f62b1cf1-62ee-5f97-8e63-5e985f520517@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271014T083000
 DTEND;TZID=America/New_York:20271014T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Sep)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Sep\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -3983,12 +4471,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:4a5d5b1a-583e-50a9-ae1d-c88f79e717a4@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271015T083000
 DTEND;TZID=America/New_York:20271015T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Sep)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Sep\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm\nAlso at this time: Retail sales (Sep) (Tier 2). Advance
@@ -4003,13 +4495,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9adf3f40-2d8f-58a0-87df-c818d807ef19@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271028
 SUMMARY:🏦 🇺🇸 Fed strategy meeting (no rate decision)
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 3: good to know\n26–27 Oct: the Fed's 'Monetary Policy S
  trategy Meeting' on broad strategy\; no rate decision\, statement or press
   conference scheduled.\n🔗 federalreserve.gov/newsevents/pressreleases/m
@@ -4019,12 +4514,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c68a868b-5fbd-57d2-9744-b625e329b951@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271027T083000
 DTEND;TZID=America/New_York:20271027T090000
 SUMMARY:⚙️ 🇺🇸 Durable goods orders (Sep)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 3: good to know\nAdvance durable goods orders for Sep\, 8:
  30am ET: business investment.\n🔗 census.gov/manufacturing/m3/release_sc
  hedule.html
@@ -4045,12 +4544,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9279b16d-c2ac-5af4-b22f-b5f2fffb0a1f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271028T083000
 DTEND;TZID=America/New_York:20271028T090000
 SUMMARY:📊 🇺🇸 GDP (Q3 advance) + PCE inflation (Sep)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q3 advance estimate and PCE
   inflation for Sep (the Fed's preferred inflation gauge)\, 8:30am ET.\n
  🔗 bea.gov/news/schedule
@@ -4088,12 +4591,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:86ccd5ce-e1bd-5e46-b542-1138e0c5a664@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -4102,12 +4609,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c9bdd547-0f21-5224-a99a-fba77d0140dc@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271029T083000
 DTEND;TZID=America/New_York:20271029T090000
 SUMMARY:💵 🇺🇸 Employment Cost Index (Q3)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nWage and benefit costs for Q3\, 8:30am E
  T: the Fed's favourite read on wage inflation.\n🔗 bls.gov/schedule/news
  _release/eci.htm
@@ -4139,12 +4650,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb53c183-9c3c-5d69-af6e-ecff124d3372@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271102T100000
 DTEND;TZID=America/New_York:20271102T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Sep)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Sep\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm
@@ -4176,12 +4691,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2ec6ea93-e920-55a7-8f15-c84cf8b5c078@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271105T083000
 DTEND;TZID=America/New_York:20271105T090000
 SUMMARY:💼 🇺🇸 Jobs report (Oct)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Oct\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -4213,12 +4732,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6431eca8-ce56-5177-ac01-8fc94905a031@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271110T083000
 DTEND;TZID=America/New_York:20271110T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Oct)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Oct\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -4237,12 +4760,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:841354be-30b9-52b7-a46e-5508f0fcd29a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271112T083000
 DTEND;TZID=America/New_York:20271112T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Oct)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Oct\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm
@@ -4256,12 +4783,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:31d504a9-8e2e-5d2f-a956-4e0d3731a82a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271116T083000
 DTEND;TZID=America/New_York:20271116T090000
 SUMMARY:🛒 🇺🇸 Retail sales (Oct)
-LOCATION:U.S. Census Bureau\nSuitland\, MD
+LOCATION:U.S. Census Bureau\n4600 Silver Hill Rd\, Suitland\, MD 20746\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="U.S. Census Bure
+ au":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nAdvance retail sales for Oct\, 8:30am ET
  : how much US consumers are spending.\n🔗 census.gov/retail/release_sche
  dule.html
@@ -4275,13 +4806,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c51c8e-6b2b-5c15-9609-a7eff9970f45@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:2
+SEQUENCE:3
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271117T140000
 DTEND;TZID=America/New_York:20271117T153000
 SUMMARY:🏦 🇺🇸 Fed rate decision (FOMC) · dot plot
-LOCATION:Federal Reserve Board\nEccles Building\, 20th St & Constitution Av
- e NW\, Washington\, DC 20551
+LOCATION:Federal Reserve Board\n2001 Constitution Ave NW\, Washington\, DC 
+ 20551\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2001 Constitution Ave NW, 
+ Washington, DC 20551, United States";X-APPLE-RADIUS=300;X-TITLE="Federal R
+ eserve Board":geo:38.89305,-77.0458
 DESCRIPTION:Tier 1: moves the whole market\nRate decision and statement 2:0
  0pm ET\, press conference 2:30pm ET (meeting 16–17 Nov)\; new projection
  s and dot plot. Rates reprice every asset.\n🔗 federalreserve.gov/moneta
@@ -4327,12 +4861,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:17f81626-515a-55ac-bb14-ffe90ae52c48@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271124T083000
 DTEND;TZID=America/New_York:20271124T090000
 SUMMARY:📊 🇺🇸 GDP (Q3 second) + PCE inflation (Oct)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q3 second estimate and PCE 
  inflation for Oct (the Fed's preferred inflation gauge)\, 8:30am ET.\n🔗
   bea.gov/news/schedule\nAlso at this time: Durable goods orders (Oct) (Tie
@@ -4353,12 +4891,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a3f45bda-9da5-5b92-9875-2603b6450a17@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271125
 DTEND;VALUE=DATE:20271126
 SUMMARY:🔒 🇺🇸 US markets closed · Thanksgiving Day
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Thank
  sgiving Day: no trading\, no daily signal.\n🔗 nyse.com/trade/hours-cale
  ndars
@@ -4372,12 +4914,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c08e751d-70c7-5f04-bd22-5651761ed121@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271126
 DTEND;VALUE=DATE:20271127
 SUMMARY:🔁 🇺🇸 Roll ZN today · December 10-year note
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nRoll the 10-year T-note future 
  (December (ZNZ7)) to the next contract by today: first notice day is Tue 3
  0 Nov.\n🔗 cmegroup.com (10-Year T-Note calendar)\nDates worked out from
@@ -4397,13 +4942,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c27ff936-6b1d-5235-a262-1953338a63bb@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271126T130000
 DTEND;TZID=America/New_York:20271126T131500
 SUMMARY:🔔 🇺🇸 US markets close early (1pm ET) · day after Thanksgi
  ving
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq close at 1:00pm ET (day 
  after Thanksgiving)\; eligible options 1:15pm ET.\n🔗 nyse.com/trade/hou
  rs-calendars\nDaily signal and trading window move to 1pm New York today.
@@ -4417,12 +4966,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fae5e215-e2d3-58e2-9bac-587c07e4003a@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:📅 🇺🇸 Month-end S&P 500 options expiry
-LOCATION:Cboe Global Markets\nChicago\, IL
+LOCATION:Cboe Global Markets\n433 W Van Buren St\, Chicago\, IL 60607\, Uni
+ ted States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="433 W Van Buren St, Chicag
+ o, IL 60607, United States";X-APPLE-RADIUS=300;X-TITLE="Cboe Global Market
+ s":geo:41.87599,-87.63876
 DESCRIPTION:Tier 3: good to know\nEnd-of-month SPX options expire at today'
  s close (last business day of the month).\n🔗 cboe.com/tradable_products
  /sp_500/spx_end_of_month_options
@@ -4431,12 +4984,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5151370f-332a-5ec2-8e6b-e5137ee2fa26@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
 SUMMARY:📬 🇺🇸 ZN first notice day · December (ZNZ7)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nFirst notice day for the Decemb
  er (ZNZ7) 10-year T-note future: longs still holding can be assigned deliv
  ery.\n🔗 cmegroup.com (Treasury futures delivery process)\nDates worked 
@@ -4457,12 +5013,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb0c6fc8-7622-5040-b6cc-27333c90554b@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271201T100000
 DTEND;TZID=America/New_York:20271201T103000
 SUMMARY:📋 🇺🇸 JOLTS job openings (Oct)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nJob openings and quits for Oct\, 10:00am
   ET: how tight the labour market is.\n🔗 bls.gov/schedule/news_release/j
  olts.htm\nAlso at this time: ISM manufacturing (Nov) (Tier 2). ISM manufac
@@ -4477,12 +5037,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f0f7f865-3dad-57bb-b713-271f9f9818fc@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271203T083000
 DTEND;TZID=America/New_York:20271203T090000
 SUMMARY:💼 🇺🇸 Jobs report (Nov)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nPayrolls\, unemployment rate an
  d wages for Nov\, 8:30am ET: the biggest monthly read on the economy and t
  he Fed's next move.\n🔗 bls.gov/schedule/news_release/empsit.htm
@@ -4521,12 +5085,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a248c979-fc9d-51e6-b88b-3812469c8a70@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271210T083000
 DTEND;TZID=America/New_York:20271210T090000
 SUMMARY:🔥 🇺🇸 CPI inflation (Nov)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nConsumer prices for Nov\, headl
  ine and core\, 8:30am ET: the inflation number markets react to most.\n
  🔗 bls.gov/schedule/news_release/cpi.htm
@@ -4545,12 +5113,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c7e6033a-bc33-5fba-81dc-4725013a5e4f@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271214
 SUMMARY:🔁 🇺🇸 MES / MNQ roll this week (December)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nCME roll date for S&P 500 and N
  asdaq-100 futures: move MES and MNQ to the next quarter this week (expiry 
  Fri 17 Dec).\n🔗 cmegroup.com/trading/equity-index/rolldates.html
@@ -4569,12 +5140,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:017d61f8-95d7-58e8-bd7d-2565af1304d3@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271215T083000
 DTEND;TZID=America/New_York:20271215T090000
 SUMMARY:🏭 🇺🇸 PPI producer prices (Nov)
-LOCATION:Bureau of Labor Statistics\nWashington\, DC
+LOCATION:Bureau of Labor Statistics\n4600 Silver Hill Rd\, Suitland\, MD 20
+ 746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Labor 
+ Statistics":geo:38.84718,-76.93062
 DESCRIPTION:Tier 2: often matters\nProducer prices for Nov\, 8:30am ET: ear
  ly sign of where consumer inflation is heading.\n🔗 bls.gov/schedule/new
  s_release/ppi.htm\nAlso at this time: Retail sales (Nov) (Tier 2). Advance
@@ -4601,12 +5176,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c3f6e1bc-b62d-5316-8bac-996d93b41d93@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271217
 DTEND;VALUE=DATE:20271218
 SUMMARY:⌛ 🇺🇸 MES / MNQ quarterly expiry (December)
-LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606
+LOCATION:CME Group\n20 S Wacker Dr\, Chicago\, IL 60606\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="20 S Wacker Dr, Chicago, I
+ L 60606, United States";X-APPLE-RADIUS=300;X-TITLE="CME Group":geo:41.8812
+ 4,-87.63741
 DESCRIPTION:Tier 1: moves the whole market\nDecember Micro E-mini S&P 500 a
  nd Nasdaq-100 futures expire at the open (special opening quotation).\n
  🔗 cmegroup.com (Micro E-mini FAQ)
@@ -4687,12 +5265,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:981116b3-a460-52f0-9139-1dcb8d890997@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20271222T083000
 DTEND;TZID=America/New_York:20271222T090000
 SUMMARY:📊 🇺🇸 GDP (Q3 third) + PCE inflation (Nov)
-LOCATION:Bureau of Economic Analysis\nSuitland\, MD
+LOCATION:Bureau of Economic Analysis\n4600 Silver Hill Rd\, Suitland\, MD 2
+ 0746\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4600 Silver Hill Rd, Suitl
+ and, MD 20746, United States";X-APPLE-RADIUS=300;X-TITLE="Bureau of Econom
+ ic Analysis":geo:38.84718,-76.93062
 DESCRIPTION:Tier 1: moves the whole market\nGDP Q3 third estimate and PCE i
  nflation for Nov (the Fed's preferred inflation gauge)\, 8:30am ET.\n🔗 
  bea.gov/news/schedule\nAlso at this time: Durable goods orders (Nov) (Tier
@@ -4713,12 +5295,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:88fcd4b7-0640-53d8-80fd-a7a17872c2f6@claude-sports
-DTSTAMP:20261221T232844Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271224
 DTEND;VALUE=DATE:20271225
 SUMMARY:🔒 🇺🇸 US markets closed · Christmas Day (observed)
-LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005
+LOCATION:New York Stock Exchange\n11 Wall St\, New York\, NY 10005\, United
+  States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="11 Wall St, New York, NY 1
+ 0005, United States";X-APPLE-RADIUS=300;X-TITLE="New York Stock Exchange":
+ geo:40.70707,-74.01118
 DESCRIPTION:Tier 2: often matters\nNYSE and Nasdaq closed all day for Chris
  tmas Day (observed): no trading\, no daily signal.\n🔗 nyse.com/trade/ho
  urs-calendars
@@ -4808,12 +5394,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7bf4f0b5-cae4-4767-88b5-f29fa58c2ee2@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎤 📈 MoneyShow + TradersEXPO 2027 (Las Vegas)
-LOCATION:Paris Las Vegas\n3655 S Las Vegas Blvd\, Las Vegas\, NV 89109
+LOCATION:Paris Las Vegas\n3655 S Las Vegas Blvd\, Las Vegas\, NV 89109\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3655 S Las Vegas Blvd, Las
+  Vegas, NV 89109, United States";X-APPLE-RADIUS=300;X-TITLE="Paris Las Veg
+ as":geo:36.11216,-115.17064
 DESCRIPTION:Tier 3: good to know\nBig show for retail traders and investors
  : talks\, live trading and brokers · 22–24 Feb\, in person\n🔗 moneys
  how.com
@@ -4822,12 +5412,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a4e0aca4-24e6-4565-8f3c-4aa369f1396b@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270225
 SUMMARY:🎤 💳 Fintech Meetup 2027 (Las Vegas)
-LOCATION:The Venetian\, Las Vegas
+LOCATION:The Venetian Las Vegas\n3355 S Las Vegas Blvd\, Las Vegas\, NV 891
+ 09\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3355 S Las Vegas Blvd, Las
+  Vegas, NV 89109, United States";X-APPLE-RADIUS=300;X-TITLE="The Venetian 
+ Las Vegas":geo:36.12171,-115.16934
 DESCRIPTION:Tier 3: good to know\nLarge US fintech and payments conference 
  · 22–24 Feb\n🔗 fintechmeetup.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4835,12 +5429,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5d0df289-f83c-40ce-9d7d-0f38c3663e7b@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270402
 SUMMARY:🎤 ₿ Digital Asset Summit 2027 (New York)
-LOCATION:Javits Center North\n445 11th Ave\, New York\, NY 10001
+LOCATION:Javits Center North\n445 11th Ave\, New York\, NY 10001\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="445 11th Ave, New York, NY
+  10001, United States";X-APPLE-RADIUS=300;X-TITLE="Javits Center North":ge
+ o:40.75747,-74.00062
 DESCRIPTION:Tier 3: good to know\nBlockworks' conference on crypto and Wall
   Street · 30 Mar–1 Apr\n🔗 blockworks.com/events
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4848,12 +5446,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cd223a1f-588b-450c-ab76-c903ed9b62f7@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:🎤 🏛️ Berkshire Hathaway annual meeting (Omaha)
-LOCATION:CHI Health Center\n455 N 10th St\, Omaha\, NE 68102
+LOCATION:CHI Health Center\n455 N 10th St\, Omaha\, NE 68102\, United State
+ s
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="455 N 10th St, Omaha, NE 6
+ 8102, United States";X-APPLE-RADIUS=300;X-TITLE="CHI Health Center":geo:41
+ .26367,-95.92794
 DESCRIPTION:Tier 3: good to know\nShareholder meeting\, Sat 1 May\, with a 
  tribute to Warren Buffett. Berkshire gave this date in its 2026 guide\; th
  e 2027 notice\, times and venue are still TBC\n📡 CNBC streamed it in 20
@@ -4863,12 +5465,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f1a92166-9d0e-4d55-a3b8-8bd697ae2b95@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:🎤 ₿ Consensus 2027 (Miami)
-LOCATION:Miami Beach Convention Center\nMiami Beach\, FL
+LOCATION:Miami Beach Convention Center\n1901 Convention Center Dr\, Miami B
+ each\, FL 33139\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1901 Convention Center Dr,
+  Miami Beach, FL 33139, United States";X-APPLE-RADIUS=300;X-TITLE="Miami B
+ each Convention Center":geo:25.79553,-80.13352
 DESCRIPTION:Tier 3: good to know\nCoinDesk's big US crypto conference · 4
  –6 May\n🔗 consensus.coindesk.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4876,12 +5482,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:966f5d91-f947-4d8e-899d-5d588f2f6d1f@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270507
 SUMMARY:🎤 📈 Options Industry Conference 2027 (Texas)
-LOCATION:Omni PGA Frisco Resort\nFrisco\, TX
+LOCATION:Omni PGA Frisco Resort\nPGA Pkwy\, Frisco\, TX 75033\, United Stat
+ es
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="PGA Pkwy, Frisco, TX 75033
+ , United States";X-APPLE-RADIUS=1500;X-TITLE="Omni PGA Frisco Resort":geo:
+ 33.20686,-96.84302
 DESCRIPTION:Tier 3: good to know\nThe US options industry's yearly meeting:
   exchanges\, brokers and the OCC · 4–6 May\n🔗 optionsconference.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4889,12 +5499,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:01f389b0-d612-441f-96ae-53f3a4b32296@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270618
 SUMMARY:🎤 ₿ TOKEN2049 New York 2027
-LOCATION:New York\, NY\nVenue TBC
+LOCATION:New York\nNY\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="NY, United States";X-APPLE
+ -RADIUS=8000;X-TITLE="New York":geo:40.71273,-74.00602
 DESCRIPTION:Tier 3: good to know\nFirst US edition of the biggest global cr
  ypto conference · 16–17 Jun\n🔗 token2049.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4902,12 +5514,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:30bab940-b644-40a3-b957-0466f947f676@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270718
 SUMMARY:🎤 ₿ Bitcoin 2027 (Nashville)
-LOCATION:Music City Center\nNashville\, TN
+LOCATION:Music City Center\n201 Rep. John Lewis Way S\, Nashville\, TN 3720
+ 3\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="201 Rep. John Lewis Way S,
+  Nashville, TN 37203, United States";X-APPLE-RADIUS=300;X-TITLE="Music Cit
+ y Center":geo:36.15684,-86.77845
 DESCRIPTION:Tier 3: good to know\nThe main bitcoin conference\; politicians
   and big holders often speak · 15–17 Jul\n🔗 conference.b.tc
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4915,12 +5531,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:98a51d83-0941-4523-8def-22a8064caa9a@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270916
 SUMMARY:🎤 🔷 Schwab IMPACT 2027 (San Diego)
-LOCATION:San Diego Convention Center\nSan Diego\, CA
+LOCATION:San Diego Convention Center\n111 Harbor Dr\, San Diego\, CA 92101\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="111 Harbor Dr, San Diego, 
+ CA 92101, United States";X-APPLE-RADIUS=300;X-TITLE="San Diego Convention 
+ Center":geo:32.70638,-117.16193
 DESCRIPTION:Tier 3: good to know\nCharles Schwab's yearly conference for in
  vestment advisers · 13–15 Sep\n🔗 impact.schwab.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4928,12 +5548,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5e81d3e8-1e6d-451b-8b2a-fc154e5aea51@claude-sports
-DTSTAMP:20261222T020912Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20271019
 DTEND;VALUE=DATE:20271022
 SUMMARY:🎤 💳 Money20/20 USA 2027 (Las Vegas)
-LOCATION:Las Vegas Convention Center and Resorts World\nLas Vegas\, NV
+LOCATION:Las Vegas Convention Center\n3150 Paradise Rd\, Las Vegas\, NV 891
+ 09\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3150 Paradise Rd, Las Vega
+ s, NV 89109, United States";X-APPLE-RADIUS=500;X-TITLE="Las Vegas Conventi
+ on Center":geo:36.13102,-115.15018
 DESCRIPTION:Tier 3: good to know\nThe biggest US fintech and payments show 
  · 19–21 Oct\n🔗 us.money2020.com
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -4962,16 +5586,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cfd008df-2ff3-42c8-9f19-a1c449477147@claude-sports
-DTSTAMP:20261226T043832Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20280113T064500
 DTEND;TZID=America/New_York:20280113T093000
 SUMMARY:💰 🏦 JPMorgan earnings (Q4 2027)
-LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017
-DESCRIPTION:Tier 2: often matters\nJPMorgan Q4 2027 results ~6:45am ET\, c
- all 8:30am ET: kicks off bank earnings season. Time per JPM's 27 Oct 2026
-  notice\; may be revised nearer the date.\n🔗 jpmorganchase.com/ir\nAdd
- ed by daily check on 26 Dec 2026
+LOCATION:JPMorgan Chase\n270 Park Ave\, New York\, NY 10017\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="270 Park Ave, New York, NY
+  10017, United States";X-APPLE-RADIUS=300;X-TITLE="JPMorgan Chase":geo:40.
+ 75598,-73.97597
+DESCRIPTION:Tier 2: often matters\nJPMorgan Q4 2027 results ~6:45am ET\, ca
+ ll 8:30am ET: kicks off bank earnings season. Time per JPM's 27 Oct 2026 n
+ otice\; may be revised nearer the date.\n🔗 jpmorganchase.com/ir\nAdded 
+ by daily check on 26 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -4982,12 +5609,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1604dac8-2265-4520-ba79-9b7969447147@claude-sports
-DTSTAMP:20261227T043945Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;TZID=America/New_York:20270114T010000
 DTEND;TZID=America/New_York:20270114T023000
 SUMMARY:💰 🧩 TSMC earnings (Q4 2026)
-LOCATION:TSMC\nMandarin Oriental\, Taipei
+LOCATION:Mandarin Oriental\, Taipei\n158 Dunhua N Rd\, Songshan District\, 
+ Taipei 10548\, Taiwan
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="158 Dunhua N Rd, Songshan 
+ District, Taipei 10548, Taiwan";X-APPLE-RADIUS=300;X-TITLE="Mandarin Orien
+ tal, Taipei":geo:25.05567,121.54824
 DESCRIPTION:Tier 2: often matters\nTSMC Q4 2026 results conference\, 1:00am
   ET (06:00 UK\, 2pm Taipei): makes the chips for Nvidia\, Apple and AMD\, 
  so its sales and spending outlook moves AI and chip stocks.\n🔗 investor

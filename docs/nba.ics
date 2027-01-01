@@ -9,11 +9,15 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:7039a9ba-abe8-4f8e-91d1-e2a11b8e25d7@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270102T220000Z
 DTEND:20270103T003000Z
 SUMMARY:🏀 🗽 Knicks @ Nuggets ⛏️
+LOCATION:Ball Arena\n1000 Chopper Cir\, Denver\, CO 80204\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1000 Chopper Cir, Denver, 
+ CO 80204, United States";X-APPLE-RADIUS=300;X-TITLE="Ball Arena":geo:39.74
+ 868,-105.00754
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 02 Jan\, 22:0
  0\n📺 US TV: NBA TV\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Lea
  gue Pass\n🔗 usagametime.com · nba.com
@@ -27,11 +31,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fccd230e-3057-478a-a1bf-ab9cb622e290@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270103T003000Z
 DTEND:20270103T030000Z
 SUMMARY:🏀 🐴 Mavericks @ Hawks 🦅
+LOCATION:State Farm Arena\n1 State Farm Dr\, Atlanta\, GA 30303\, United St
+ ates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 State Farm Dr, Atlanta, 
+ GA 30303, United States";X-APPLE-RADIUS=300;X-TITLE="State Farm Arena":geo
+ :33.75737,-84.39638
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sun 03 Jan\, 00:3
  0\n📺 US TV: NBA TV\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Lea
  gue Pass\n🔗 usagametime.com · nba.com
@@ -40,11 +49,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:95916006-141f-4e31-96df-165911a5fde3@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270103T030000Z
 DTEND:20270103T053000Z
 SUMMARY:🏀 ☘️ Celtics @ Trail Blazers 🌲
+LOCATION:Moda Center\n1 N Center Court St\, Portland\, OR 97227\, United St
+ ates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 N Center Court St, Portl
+ and, OR 97227, United States";X-APPLE-RADIUS=300;X-TITLE="Moda Center":geo
+ :45.53158,-122.66683
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sun 03 Jan\, 03:0
  0\n📺 US TV: NBA TV\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Lea
  gue Pass\n🔗 usagametime.com · nba.com
@@ -53,11 +67,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:57e5fdbf-4db2-412e-a3db-b3f8b0922286@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270105T000000Z
 DTEND:20270105T023000Z
 SUMMARY:🏀 🐂 Bulls @ Pacers 🏎️
+LOCATION:Gainbridge Fieldhouse\n125 S Pennsylvania St\, Indianapolis\, IN 4
+ 6204\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="125 S Pennsylvania St, Ind
+ ianapolis, IN 46204, United States";X-APPLE-RADIUS=300;X-TITLE="Gainbridge
+  Fieldhouse":geo:39.76393,-86.1555
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Tue 05 Jan\, 00:0
  0\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Le
  ague Pass\n🔗 usagametime.com · nba.com
@@ -66,11 +85,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9c8b17a4-1419-49b1-8c2c-b8c73c7a08f5@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270106T010000Z
 DTEND:20270106T033000Z
 SUMMARY:🏀 🐺 Timberwolves @ Rockets 🚀
+LOCATION:Toyota Center\n1510 Polk St\, Houston\, TX 77002\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1510 Polk St, Houston, TX 
+ 77002, United States";X-APPLE-RADIUS=300;X-TITLE="Toyota Center":geo:29.75
+ 075,-95.36223
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 06 Jan\, 01:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -79,11 +102,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbeb4826-f459-4672-a820-2739ae5d6dc0@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270106T030000Z
 DTEND:20270106T053000Z
 SUMMARY:🏀 ☀️ Suns @ Nuggets ⛏️
+LOCATION:Ball Arena\n1000 Chopper Cir\, Denver\, CO 80204\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1000 Chopper Cir, Denver, 
+ CO 80204, United States";X-APPLE-RADIUS=300;X-TITLE="Ball Arena":geo:39.74
+ 868,-105.00754
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 06 Jan\, 03:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -92,11 +119,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:43dbfe15-8fe3-4719-9e0a-4b44a39228d5@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270107T003000Z
 DTEND:20270107T030000Z
 SUMMARY:🏀 ⛈️ Thunder @ 76ers 🔔
+LOCATION:Xfinity Mobile Arena\n3601 S Broad St\, Philadelphia\, PA 19148\, 
+ United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3601 S Broad St, Philadelp
+ hia, PA 19148, United States";X-APPLE-RADIUS=300;X-TITLE="Xfinity Mobile A
+ rena":geo:39.9011,-75.17202
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 07 Jan\, 00:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -105,11 +137,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c6bcb264-c1dc-4887-a939-5df739e3e287@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270107T030000Z
 DTEND:20270107T053000Z
 SUMMARY:🏀 🗽 Knicks @ Warriors 🌉
+LOCATION:Chase Center\n1 Warriors Way\, San Francisco\, CA 94158\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Warriors Way, San Franci
+ sco, CA 94158, United States";X-APPLE-RADIUS=300;X-TITLE="Chase Center":ge
+ o:37.7679,-122.38742
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 07 Jan\, 03:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -118,11 +155,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:507ab2df-9cc2-4e80-a85f-129cbee2d282@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270108T003000Z
 DTEND:20270108T030000Z
 SUMMARY:🏀 🐺 Timberwolves @ Raptors 🦖
+LOCATION:Scotiabank Arena\n40 Bay St\, Toronto\, ON M5J 2X2\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Bay St, Toronto, ON M5J
+  2X2, Canada";X-APPLE-RADIUS=300;X-TITLE="Scotiabank Arena":geo:43.6435,-7
+ 9.3791
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Fri 08 Jan\, 00:3
  0\n📺 US TV: Prime Video\n📺 UK: Sky Sports or Prime Video (TBC) · NB
  A League Pass\n🔗 usagametime.com · nba.com
@@ -131,11 +172,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0c55495-6391-418a-9188-adb587383edf@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270108T030000Z
 DTEND:20270108T053000Z
 SUMMARY:🏀 ☘️ Celtics @ Lakers 💜
+LOCATION:Crypto.com Arena\n1111 S Figueroa St\, Los Angeles\, CA 90015\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1111 S Figueroa St, Los An
+ geles, CA 90015, United States";X-APPLE-RADIUS=300;X-TITLE="Crypto.com Are
+ na":geo:34.043,-118.26714
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Fri 08 Jan\, 03:0
  0\n📺 US TV: Prime Video\n📺 UK: Sky Sports or Prime Video (TBC) · NB
  A League Pass\n🔗 usagametime.com · nba.com
@@ -144,11 +190,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eac0d05e-44aa-43e8-8ce3-1865815c7d01@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T000000Z
 DTEND:20270109T023000Z
 SUMMARY:🏀 🔥 Heat @ 76ers 🔔
+LOCATION:Xfinity Mobile Arena\n3601 S Broad St\, Philadelphia\, PA 19148\, 
+ United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3601 S Broad St, Philadelp
+ hia, PA 19148, United States";X-APPLE-RADIUS=300;X-TITLE="Xfinity Mobile A
+ rena":geo:39.9011,-75.17202
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 09 Jan\, 00:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -157,11 +208,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:37d3a707-84e1-45db-972b-4e48a98bde8b@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270109T023000Z
 DTEND:20270109T050000Z
 SUMMARY:🏀 ☀️ Suns @ Mavericks 🐴
+LOCATION:American Airlines Center\n2500 Victory Ave\, Dallas\, TX 75219\, U
+ nited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2500 Victory Ave, Dallas, 
+ TX 75219, United States";X-APPLE-RADIUS=300;X-TITLE="American Airlines Cen
+ ter":geo:32.7905,-96.8103
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 09 Jan\, 02:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -170,11 +226,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:465fc70a-8bbf-4dee-a8ce-a0f3ff575cfa@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270112T003000Z
 DTEND:20270112T030000Z
 SUMMARY:🏀 ⛏️ Nuggets @ Knicks 🗽
+LOCATION:Madison Square Garden\n4 Pennsylvania Plaza\, New York\, NY 10001\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4 Pennsylvania Plaza, New 
+ York, NY 10001, United States";X-APPLE-RADIUS=300;X-TITLE="Madison Square 
+ Garden":geo:40.75051,-73.99352
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Tue 12 Jan\, 00:3
  0\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Le
  ague Pass\n🔗 usagametime.com · nba.com
@@ -183,11 +244,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d0679c3e-6e29-463c-b2e7-24350ff0eaae@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270112T010000Z
 DTEND:20270112T033000Z
 SUMMARY:🏀 ⚔️ Cavaliers @ Timberwolves 🐺
+LOCATION:Target Center\n600 1st Ave N\, Minneapolis\, MN 55403\, United Sta
+ tes
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 1st Ave N, Minneapolis
+ , MN 55403, United States";X-APPLE-RADIUS=300;X-TITLE="Target Center":geo:
+ 44.97959,-93.27598
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Tue 12 Jan\, 01:0
  0\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Le
  ague Pass\n🔗 usagametime.com · nba.com
@@ -196,11 +262,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5658ba29-7373-4f86-9d5e-44473b18b157@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270112T030000Z
 DTEND:20270112T053000Z
 SUMMARY:🏀 💜 Lakers @ Clippers ⛵
+LOCATION:Intuit Dome\n3930 W Century Blvd\, Inglewood\, CA 90303\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3930 W Century Blvd, Ingle
+ wood, CA 90303, United States";X-APPLE-RADIUS=300;X-TITLE="Intuit Dome":ge
+ o:33.94426,-118.34217
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Tue 12 Jan\, 03:0
  0\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Le
  ague Pass\n🔗 usagametime.com · nba.com
@@ -209,11 +280,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:043f673c-0f49-4345-affb-bfc146878ca0@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270113T010000Z
 DTEND:20270113T033000Z
 SUMMARY:🏀 🧙 Wizards @ 76ers 🔔
+LOCATION:Xfinity Mobile Arena\n3601 S Broad St\, Philadelphia\, PA 19148\, 
+ United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3601 S Broad St, Philadelp
+ hia, PA 19148, United States";X-APPLE-RADIUS=300;X-TITLE="Xfinity Mobile A
+ rena":geo:39.9011,-75.17202
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 13 Jan\, 01:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -222,11 +298,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f58ad177-9164-4e9d-9ade-f2b0a51c7f83@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270113T040000Z
 DTEND:20270113T063000Z
 SUMMARY:🏀 👑 Kings @ Warriors 🌉
+LOCATION:Chase Center\n1 Warriors Way\, San Francisco\, CA 94158\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Warriors Way, San Franci
+ sco, CA 94158, United States";X-APPLE-RADIUS=300;X-TITLE="Chase Center":ge
+ o:37.7679,-122.38742
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 13 Jan\, 04:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -235,11 +316,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:c7bd942a-e349-40e6-802d-ec95df6cba96@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270114T000000Z
 DTEND:20270114T023000Z
 SUMMARY:🏀 🗽 Knicks @ Celtics ☘️
+LOCATION:TD Garden\n100 Legends Way\, Boston\, MA 02114\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Legends Way, Boston, M
+ A 02114, United States";X-APPLE-RADIUS=300;X-TITLE="TD Garden":geo:42.3663
+ ,-71.06216
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 14 Jan\, 00:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -248,11 +333,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:08d623d5-abae-4efd-92ab-8b0b2239819e@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270114T023000Z
 DTEND:20270114T050000Z
 SUMMARY:🏀 🚀 Rockets @ Thunder ⛈️
+LOCATION:Paycom Center\n100 W Reno Ave\, Oklahoma City\, OK 73102\, United 
+ States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 W Reno Ave, Oklahoma C
+ ity, OK 73102, United States";X-APPLE-RADIUS=300;X-TITLE="Paycom Center":g
+ eo:35.4634,-97.51508
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 14 Jan\, 02:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -261,11 +351,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3e91790a-9c21-41fc-8c36-1d549e19d03f@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270114T190000Z
 DTEND:20270114T213000Z
 SUMMARY:🏀 🇫🇷 NBA Paris: 🐦 Pelicans vs Spurs 🤠
+LOCATION:Accor Arena\n8 Blvd de Bercy\, 75012 Paris\, France
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="8 Blvd de Bercy, 75012 Par
+ is, France";X-APPLE-RADIUS=300;X-TITLE="Accor Arena":geo:48.83871,2.37877
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 14 Jan\, 19:0
  0\n🏟️ Accor Arena\, Paris\n📺 US TV: Prime Video\n📺 UK: Sky Spor
  ts or Prime Video (TBC) · NBA League Pass\n🔗 usagametime.com · nba.co
@@ -280,11 +373,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4f1c7580-b620-463c-b2c2-1931a8c2e09b@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270117T153000Z
 DTEND:20270117T180000Z
 SUMMARY:🏀 🇬🇧 NBA Manchester: 🤠 Spurs vs Pelicans 🐦
+LOCATION:Co-op Live\nEtihad Campus\, Manchester M11 3DU\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Etihad Campus, Manchester 
+ M11 3DU, United Kingdom";X-APPLE-RADIUS=300;X-TITLE="Co-op Live":geo:53.48
+ 4,-2.197
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sun 17 Jan\, 15:3
  0\n🏟️ Co-op Live\, Manchester\n📺 US TV: Prime Video\n📺 UK: Sky 
  Sports or Prime Video (TBC) · NBA League Pass\n🔗 usagametime.com · nb
@@ -299,11 +396,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bae6e596-609f-4b51-bdf7-aecfc3696ac4@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270118T170000Z
 DTEND:20270118T193000Z
 SUMMARY:🏀 🔧 Pistons @ Cavaliers ⚔️
+LOCATION:Rocket Arena\n1 Center Ct\, Cleveland\, OH 44115\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Center Ct, Cleveland, OH
+  44115, United States";X-APPLE-RADIUS=300;X-TITLE="Rocket Arena":geo:41.49
+ 65,-81.6882
 DESCRIPTION:🏆 NBA regular season · MLK Day\n🇬🇧 UK tip-off: Mon 18
   Jan\, 17:00\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) ·
   NBA League Pass\n🔗 usagametime.com · nba.com
@@ -317,11 +418,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:15d3bc73-acc6-4e1a-84d0-2bb0722f8f6e@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270118T193000Z
 DTEND:20270118T220000Z
 SUMMARY:🏀 🔔 76ers @ Hawks 🦅
+LOCATION:State Farm Arena\n1 State Farm Dr\, Atlanta\, GA 30303\, United St
+ ates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 State Farm Dr, Atlanta, 
+ GA 30303, United States";X-APPLE-RADIUS=300;X-TITLE="State Farm Arena":geo
+ :33.75737,-84.39638
 DESCRIPTION:🏆 NBA regular season · MLK Day\n🇬🇧 UK tip-off: Mon 18
   Jan\, 19:30\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) ·
   NBA League Pass\n🔗 usagametime.com · nba.com
@@ -335,11 +441,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb3dc88-f483-4053-ad56-04f6c2059c29@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270118T220000Z
 DTEND:20270119T003000Z
 SUMMARY:🏀 🐺 Timberwolves @ Knicks 🗽
+LOCATION:Madison Square Garden\n4 Pennsylvania Plaza\, New York\, NY 10001\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4 Pennsylvania Plaza, New 
+ York, NY 10001, United States";X-APPLE-RADIUS=300;X-TITLE="Madison Square 
+ Garden":geo:40.75051,-73.99352
 DESCRIPTION:🏆 NBA regular season · MLK Day\n🇬🇧 UK tip-off: Mon 18
   Jan\, 22:00\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) ·
   NBA League Pass\n🔗 usagametime.com · nba.com
@@ -353,11 +464,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de14cc4e-9975-400d-9012-9f51e1d6bc1f@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270119T003000Z
 DTEND:20270119T030000Z
 SUMMARY:🏀 🚀 Rockets @ Grizzlies 🐻
+LOCATION:FedExForum\n191 Beale St\, Memphis\, TN 38103\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="191 Beale St, Memphis, TN 
+ 38103, United States";X-APPLE-RADIUS=300;X-TITLE="FedExForum":geo:35.13823
+ ,-90.05077
 DESCRIPTION:🏆 NBA regular season · MLK Day\n🇬🇧 UK tip-off: Tue 19
   Jan\, 00:30\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC
  ) · NBA League Pass\n🔗 usagametime.com · nba.com
@@ -366,11 +481,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d20eba2d-fe68-47da-a750-8dffb4dc6920@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270120T010000Z
 DTEND:20270120T033000Z
 SUMMARY:🏀 🐝 Hornets @ Mavericks 🐴
+LOCATION:American Airlines Center\n2500 Victory Ave\, Dallas\, TX 75219\, U
+ nited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2500 Victory Ave, Dallas, 
+ TX 75219, United States";X-APPLE-RADIUS=300;X-TITLE="American Airlines Cen
+ ter":geo:32.7905,-96.8103
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 20 Jan\, 01:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -379,11 +499,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5274348c-1578-4971-b6d0-8ac2ef940f06@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270120T030000Z
 DTEND:20270120T053000Z
 SUMMARY:🏀 🎷 Jazz @ Nuggets ⛏️
+LOCATION:Ball Arena\n1000 Chopper Cir\, Denver\, CO 80204\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1000 Chopper Cir, Denver, 
+ CO 80204, United States";X-APPLE-RADIUS=300;X-TITLE="Ball Arena":geo:39.74
+ 868,-105.00754
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 20 Jan\, 03:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -392,11 +516,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:74aa0c56-69e0-486e-8bf2-482c04e069f2@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270121T000000Z
 DTEND:20270121T023000Z
 SUMMARY:🏀 🐂 Bulls @ Nets 🕸️
+LOCATION:Barclays Center\n620 Atlantic Ave\, Brooklyn\, NY 11217\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="620 Atlantic Ave, Brooklyn
+ , NY 11217, United States";X-APPLE-RADIUS=300;X-TITLE="Barclays Center":ge
+ o:40.68251,-73.97525
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 21 Jan\, 00:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -405,11 +534,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:960e1752-12f9-4fb8-9b26-a55e2e60a994@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270121T023000Z
 DTEND:20270121T050000Z
 SUMMARY:🏀 🔥 Heat @ Spurs 🤠
+LOCATION:Frost Bank Center\n1 Frost Bank Center Dr\, San Antonio\, TX 78219
+ \, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Frost Bank Center Dr, Sa
+ n Antonio, TX 78219, United States";X-APPLE-RADIUS=300;X-TITLE="Frost Bank
+  Center":geo:29.42692,-98.43751
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 21 Jan\, 02:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -418,11 +552,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e5515af1-e9e4-4635-9eb3-ffc74c4bc1b6@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270122T003000Z
 DTEND:20270122T030000Z
 SUMMARY:🏀 🔔 76ers @ Celtics ☘️
+LOCATION:TD Garden\n100 Legends Way\, Boston\, MA 02114\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Legends Way, Boston, M
+ A 02114, United States";X-APPLE-RADIUS=300;X-TITLE="TD Garden":geo:42.3663
+ ,-71.06216
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Fri 22 Jan\, 00:3
  0\n📺 US TV: Prime Video\n📺 UK: Sky Sports or Prime Video (TBC) · NB
  A League Pass\n🔗 usagametime.com · nba.com
@@ -431,11 +569,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:18dd58af-1de1-486c-8dc7-1cead451df94@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270122T030000Z
 DTEND:20270122T053000Z
 SUMMARY:🏀 💜 Lakers @ Warriors 🌉
+LOCATION:Chase Center\n1 Warriors Way\, San Francisco\, CA 94158\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Warriors Way, San Franci
+ sco, CA 94158, United States";X-APPLE-RADIUS=300;X-TITLE="Chase Center":ge
+ o:37.7679,-122.38742
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Fri 22 Jan\, 03:0
  0\n📺 US TV: Prime Video\n📺 UK: Sky Sports or Prime Video (TBC) · NB
  A League Pass\n🔗 usagametime.com · nba.com
@@ -444,11 +587,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a4302a69-4445-4c54-9fbc-c50cf8203c5a@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270123T000000Z
 DTEND:20270123T023000Z
 SUMMARY:🏀 🗽 Knicks @ Hawks 🦅
+LOCATION:State Farm Arena\n1 State Farm Dr\, Atlanta\, GA 30303\, United St
+ ates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 State Farm Dr, Atlanta, 
+ GA 30303, United States";X-APPLE-RADIUS=300;X-TITLE="State Farm Arena":geo
+ :33.75737,-84.39638
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 23 Jan\, 00:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -457,11 +605,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9ba3cb16-b10d-42a1-a974-48a104bf9419@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270123T023000Z
 DTEND:20270123T050000Z
 SUMMARY:🏀 🐺 Timberwolves @ Spurs 🤠
+LOCATION:Frost Bank Center\n1 Frost Bank Center Dr\, San Antonio\, TX 78219
+ \, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Frost Bank Center Dr, Sa
+ n Antonio, TX 78219, United States";X-APPLE-RADIUS=300;X-TITLE="Frost Bank
+  Center":geo:29.42692,-98.43751
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 23 Jan\, 02:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -470,11 +623,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e139f9a8-1a43-4901-a3a5-4573605393b4@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270125T013000Z
 DTEND:20270125T040000Z
 SUMMARY:🏀 ⛈️ Thunder @ Warriors 🌉
+LOCATION:Chase Center\n1 Warriors Way\, San Francisco\, CA 94158\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Warriors Way, San Franci
+ sco, CA 94158, United States";X-APPLE-RADIUS=300;X-TITLE="Chase Center":ge
+ o:37.7679,-122.38742
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Mon 25 Jan\, 01:3
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -483,11 +641,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:54acee5d-6bc4-4305-9d20-833b930bcb0e@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270126T000000Z
 DTEND:20270126T023000Z
 SUMMARY:🏀 🦖 Raptors @ Celtics ☘️
+LOCATION:TD Garden\n100 Legends Way\, Boston\, MA 02114\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 Legends Way, Boston, M
+ A 02114, United States";X-APPLE-RADIUS=300;X-TITLE="TD Garden":geo:42.3663
+ ,-71.06216
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Tue 26 Jan\, 00:0
  0\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Le
  ague Pass\n🔗 usagametime.com · nba.com
@@ -496,11 +658,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a395c880-371e-4b25-aca4-c997ab7ca8f4@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270126T023000Z
 DTEND:20270126T050000Z
 SUMMARY:🏀 👑 Kings @ Nuggets ⛏️
+LOCATION:Ball Arena\n1000 Chopper Cir\, Denver\, CO 80204\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1000 Chopper Cir, Denver, 
+ CO 80204, United States";X-APPLE-RADIUS=300;X-TITLE="Ball Arena":geo:39.74
+ 868,-105.00754
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Tue 26 Jan\, 02:3
  0\n📺 US TV: Peacock\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Le
  ague Pass\n🔗 usagametime.com · nba.com
@@ -509,11 +675,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fbd5f8d8-37e5-4b5c-a6d3-535d2511fa3b@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T010000Z
 DTEND:20270127T033000Z
 SUMMARY:🏀 🚀 Rockets @ Spurs 🤠
+LOCATION:Frost Bank Center\n1 Frost Bank Center Dr\, San Antonio\, TX 78219
+ \, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Frost Bank Center Dr, Sa
+ n Antonio, TX 78219, United States";X-APPLE-RADIUS=300;X-TITLE="Frost Bank
+  Center":geo:29.42692,-98.43751
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 27 Jan\, 01:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -522,11 +693,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:fb300c9e-f924-4f3a-83a2-2362775390eb@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270127T040000Z
 DTEND:20270127T063000Z
 SUMMARY:🏀 ⛈️ Thunder @ Lakers 💜
+LOCATION:Crypto.com Arena\n1111 S Figueroa St\, Los Angeles\, CA 90015\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1111 S Figueroa St, Los An
+ geles, CA 90015, United States";X-APPLE-RADIUS=300;X-TITLE="Crypto.com Are
+ na":geo:34.043,-118.26714
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Wed 27 Jan\, 04:0
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -535,11 +711,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8bd7ccbd-2825-4403-bbd7-7f753d22dcea@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270128T000000Z
 DTEND:20270128T023000Z
 SUMMARY:🏀 🔧 Pistons @ Cavaliers ⚔️
+LOCATION:Rocket Arena\n1 Center Ct\, Cleveland\, OH 44115\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Center Ct, Cleveland, OH
+  44115, United States";X-APPLE-RADIUS=300;X-TITLE="Rocket Arena":geo:41.49
+ 65,-81.6882
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 28 Jan\, 00:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -548,11 +728,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:49fe1b5d-ae45-4090-a66f-e1be53c1fb4c@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270128T023000Z
 DTEND:20270128T050000Z
 SUMMARY:🏀 ⛏️ Nuggets @ Timberwolves 🐺
+LOCATION:Target Center\n600 1st Ave N\, Minneapolis\, MN 55403\, United Sta
+ tes
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 1st Ave N, Minneapolis
+ , MN 55403, United States";X-APPLE-RADIUS=300;X-TITLE="Target Center":geo:
+ 44.97959,-93.27598
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Thu 28 Jan\, 02:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -561,11 +746,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2676eeef-4240-40aa-b339-7690cdf25bb1@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270129T000000Z
 DTEND:20270129T023000Z
 SUMMARY:🏀 🦅 Hawks @ Knicks 🗽
+LOCATION:Madison Square Garden\n4 Pennsylvania Plaza\, New York\, NY 10001\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4 Pennsylvania Plaza, New 
+ York, NY 10001, United States";X-APPLE-RADIUS=300;X-TITLE="Madison Square 
+ Garden":geo:40.75051,-73.99352
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Fri 29 Jan\, 00:0
  0\n📺 US TV: Prime Video\n📺 UK: Sky Sports or Prime Video (TBC) · NB
  A League Pass\n🔗 usagametime.com · nba.com
@@ -574,11 +764,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:735a5a03-2267-48cf-83d0-91a3c56bfc07@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270129T023000Z
 DTEND:20270129T050000Z
 SUMMARY:🏀 🔥 Heat @ Bucks 🦌
+LOCATION:Fiserv Forum\n1111 Vel R. Phillips Ave\, Milwaukee\, WI 53203\, Un
+ ited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1111 Vel R. Phillips Ave, 
+ Milwaukee, WI 53203, United States";X-APPLE-RADIUS=300;X-TITLE="Fiserv For
+ um":geo:43.04501,-87.91749
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Fri 29 Jan\, 02:3
  0\n📺 US TV: Prime Video\n📺 UK: Sky Sports or Prime Video (TBC) · NB
  A League Pass\n🔗 usagametime.com · nba.com
@@ -587,11 +782,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:934ceced-0c84-4ad7-8362-6aef710651af@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270130T000000Z
 DTEND:20270130T023000Z
 SUMMARY:🏀 ⚔️ Cavaliers @ Raptors 🦖
+LOCATION:Scotiabank Arena\n40 Bay St\, Toronto\, ON M5J 2X2\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="40 Bay St, Toronto, ON M5J
+  2X2, Canada";X-APPLE-RADIUS=300;X-TITLE="Scotiabank Arena":geo:43.6435,-7
+ 9.3791
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 30 Jan\, 00:0
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -600,11 +799,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d30daa53-0b3f-4431-a4a3-095b492bf798@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270130T023000Z
 DTEND:20270130T050000Z
 SUMMARY:🏀 🐝 Hornets @ Timberwolves 🐺
+LOCATION:Target Center\n600 1st Ave N\, Minneapolis\, MN 55403\, United Sta
+ tes
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="600 1st Ave N, Minneapolis
+ , MN 55403, United States";X-APPLE-RADIUS=300;X-TITLE="Target Center":geo:
+ 44.97959,-93.27598
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 30 Jan\, 02:3
  0\n📺 US TV: ESPN\n📺 UK: Sky Sports or Prime Video (TBC) · NBA Leagu
  e Pass\n🔗 usagametime.com · nba.com
@@ -613,11 +817,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2a4755ba-a94a-4cc2-9dd1-0f2d355b4c52@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270130T173000Z
 DTEND:20270130T200000Z
 SUMMARY:🏀 🔔 76ers @ Heat 🔥
+LOCATION:Kaseya Center\n601 Biscayne Blvd\, Miami\, FL 33132\, United State
+ s
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="601 Biscayne Blvd, Miami, 
+ FL 33132, United States";X-APPLE-RADIUS=300;X-TITLE="Kaseya Center":geo:25
+ .78136,-80.18794
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 30 Jan\, 17:3
  0\n📺 US TV: ABC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -631,11 +840,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c9519a6e-559c-4149-8893-b5d8b01fb29b@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270130T200000Z
 DTEND:20270130T223000Z
 SUMMARY:🏀 ⛏️ Nuggets @ Thunder ⛈️
+LOCATION:Paycom Center\n100 W Reno Ave\, Oklahoma City\, OK 73102\, United 
+ States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="100 W Reno Ave, Oklahoma C
+ ity, OK 73102, United States";X-APPLE-RADIUS=300;X-TITLE="Paycom Center":g
+ eo:35.4634,-97.51508
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 30 Jan\, 20:0
  0\n📺 US TV: ABC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -649,11 +863,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2448e902-58d2-4211-a549-862567c47baa@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270130T223000Z
 DTEND:20270131T010000Z
 SUMMARY:🏀 🤠 Spurs @ Warriors 🌉
+LOCATION:Chase Center\n1 Warriors Way\, San Francisco\, CA 94158\, United S
+ tates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1 Warriors Way, San Franci
+ sco, CA 94158, United States";X-APPLE-RADIUS=300;X-TITLE="Chase Center":ge
+ o:37.7679,-122.38742
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sat 30 Jan\, 22:3
  0\n📺 US TV: ABC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -667,11 +886,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:80125e5b-0ddf-4b55-874b-8d51bd62cba0@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270131T013000Z
 DTEND:20270131T040000Z
 SUMMARY:🏀 💜 Lakers @ Knicks 🗽
+LOCATION:Madison Square Garden\n4 Pennsylvania Plaza\, New York\, NY 10001\
+ , United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="4 Pennsylvania Plaza, New 
+ York, NY 10001, United States";X-APPLE-RADIUS=300;X-TITLE="Madison Square 
+ Garden":geo:40.75051,-73.99352
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Sun 31 Jan\, 01:3
  0\n📺 US TV: ABC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -680,11 +904,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:98fb9c90-3b2b-4b44-b26e-54cf310a8414@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270201T013000Z
 DTEND:20270201T040000Z
 SUMMARY:🏀 🚀 Rockets @ Mavericks 🐴
+LOCATION:American Airlines Center\n2500 Victory Ave\, Dallas\, TX 75219\, U
+ nited States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2500 Victory Ave, Dallas, 
+ TX 75219, United States";X-APPLE-RADIUS=300;X-TITLE="American Airlines Cen
+ ter":geo:32.7905,-96.8103
 DESCRIPTION:🏆 NBA regular season\n🇬🇧 UK tip-off: Mon 01 Feb\, 01:3
  0\n📺 US TV: NBC\n📺 UK: Sky Sports or Prime Video (TBC) · NBA League
   Pass\n🔗 usagametime.com · nba.com
@@ -710,11 +939,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d33ed76-3022-4244-a125-e6bdc63f9ee5@claude-sports
-DTSTAMP:20270101T054500Z
-SEQUENCE:0
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 SUMMARY:🏀 ⭐ NBA All-Star Weekend · Phoenix
+LOCATION:Phoenix\nAZ\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="AZ, United States";X-APPLE
+ -RADIUS=8000;X-TITLE="Phoenix":geo:33.44844,-112.07414
 DESCRIPTION:⭐ All-Star Game on Sun 21 February (overnight UK time\, exact
   time TBC)\n🔗 hoopsnightly.com · wikipedia.org
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED

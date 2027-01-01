@@ -604,7 +604,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4bba93e5-d1b5-44da-9ef6-21578a9e7d8b@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270521T163000Z
 DTEND:20270521T173000Z
 SUMMARY:🏎️ 🇨🇦 Canadian GP – Practice
@@ -612,7 +613,7 @@ LOCATION:Circuit Gilles Villeneuve\nÎle Notre-Dame\, Montréal\, QC\, Cana
  da
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Île Notre-Dame, Montréal
  , QC, Canada";X-APPLE-RADIUS=800;X-TITLE="Circuit Gilles Villeneuve":geo:4
- 5.5,-73.5228
+ 5.50904,-73.52815
 DESCRIPTION:🏁 Formula 1 · Round 7 of 24 · Sprint weekend\n🇬🇧 UK 
  time: Fri 21 May\, 17:30\n🕐 Local time: Fri 12:30\n📺 UK: Sky Sports 
  F1\n🏟️ Circuit Gilles Villeneuve
@@ -621,7 +622,8 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9b86d278-1c24-41ef-a0b9-b2b5590694a4@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270521T203000Z
 DTEND:20270521T211500Z
 SUMMARY:🏎️ 🇨🇦 Canadian GP – Sprint Qualifying ⏱️
@@ -629,7 +631,7 @@ LOCATION:Circuit Gilles Villeneuve\nÎle Notre-Dame\, Montréal\, QC\, Cana
  da
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Île Notre-Dame, Montréal
  , QC, Canada";X-APPLE-RADIUS=800;X-TITLE="Circuit Gilles Villeneuve":geo:4
- 5.5,-73.5228
+ 5.50904,-73.52815
 DESCRIPTION:🏁 Formula 1 · Round 7 of 24 · Sprint weekend\n🇬🇧 UK 
  time: Fri 21 May\, 21:30\n🕐 Local time: Fri 16:30\n📺 UK: Sky Sports 
  F1\n🏟️ Circuit Gilles Villeneuve
@@ -643,7 +645,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:11d117f4-66a5-46b0-99cb-ae33cce85a8c@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270522T160000Z
 DTEND:20270522T170000Z
 SUMMARY:🏎️ 🇨🇦 Canadian GP – Sprint ⚡
@@ -651,7 +654,7 @@ LOCATION:Circuit Gilles Villeneuve\nÎle Notre-Dame\, Montréal\, QC\, Cana
  da
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Île Notre-Dame, Montréal
  , QC, Canada";X-APPLE-RADIUS=800;X-TITLE="Circuit Gilles Villeneuve":geo:4
- 5.5,-73.5228
+ 5.50904,-73.52815
 DESCRIPTION:🏁 Formula 1 · Round 7 of 24 · Sprint weekend\n🇬🇧 UK 
  time: Sat 22 May\, 17:00\n🕐 Local time: Sat 12:00\n📺 UK: Sky Sports 
  F1\n🏟️ Circuit Gilles Villeneuve
@@ -665,7 +668,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d752be32-2c1b-4410-8ecd-f8adbe67eeb7@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270522T200000Z
 DTEND:20270522T210000Z
 SUMMARY:🏎️ 🇨🇦 Canadian GP – Qualifying ⏱️
@@ -673,7 +677,7 @@ LOCATION:Circuit Gilles Villeneuve\nÎle Notre-Dame\, Montréal\, QC\, Cana
  da
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Île Notre-Dame, Montréal
  , QC, Canada";X-APPLE-RADIUS=800;X-TITLE="Circuit Gilles Villeneuve":geo:4
- 5.5,-73.5228
+ 5.50904,-73.52815
 DESCRIPTION:🏁 Formula 1 · Round 7 of 24 · Sprint weekend\n🇬🇧 UK 
  time: Sat 22 May\, 21:00\n🕐 Local time: Sat 16:00\n📺 UK: Sky Sports 
  F1\n🏟️ Circuit Gilles Villeneuve
@@ -687,7 +691,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f56a0a1-dc68-4c1d-ab86-a1f3690dc132@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270523T190000Z
 DTEND:20270523T210000Z
 SUMMARY:🏎️ 🇨🇦 Canadian GP – Race 🏁
@@ -695,7 +700,7 @@ LOCATION:Circuit Gilles Villeneuve\nÎle Notre-Dame\, Montréal\, QC\, Cana
  da
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Île Notre-Dame, Montréal
  , QC, Canada";X-APPLE-RADIUS=800;X-TITLE="Circuit Gilles Villeneuve":geo:4
- 5.5,-73.5228
+ 5.50904,-73.52815
 DESCRIPTION:🏁 Formula 1 · Round 7 of 24 · Sprint weekend\n🇬🇧 UK 
  time: Sun 23 May\, 20:00\n🕐 Local time: Sun 15:00\n📺 UK: Sky Sports 
  F1\n🏟️ Circuit Gilles Villeneuve
@@ -1359,11 +1364,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49ad32c8-aa16-4760-a30b-1bfa7bb32310@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270910T113000Z
 DTEND:20270910T123000Z
 SUMMARY:🏎️ 🇪🇸 Spanish GP (Madrid) – Practice 1
 LOCATION:Madring\nIFEMA\, Madrid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="IFEMA, Madrid, Spain";X-AP
+ PLE-RADIUS=800;X-TITLE="Madring":geo:40.47309,-3.62446
 DESCRIPTION:🏁 Formula 1 · Round 15 of 24\n🇬🇧 UK time: Fri 10 Sep\
  , 12:30\n🕐 Local time: Fri 13:30\n📺 UK: Sky Sports F1\n🏟️ Madri
  ng
@@ -1372,11 +1380,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e1108ccf-482e-4234-a108-09040d193cf2@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270910T150000Z
 DTEND:20270910T160000Z
 SUMMARY:🏎️ 🇪🇸 Spanish GP (Madrid) – Practice 2
 LOCATION:Madring\nIFEMA\, Madrid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="IFEMA, Madrid, Spain";X-AP
+ PLE-RADIUS=800;X-TITLE="Madring":geo:40.47309,-3.62446
 DESCRIPTION:🏁 Formula 1 · Round 15 of 24\n🇬🇧 UK time: Fri 10 Sep\
  , 16:00\n🕐 Local time: Fri 17:00\n📺 UK: Sky Sports F1\n🏟️ Madri
  ng
@@ -1385,11 +1396,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e73b5959-6ec9-4758-94fe-d94683e695d3@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270911T103000Z
 DTEND:20270911T113000Z
 SUMMARY:🏎️ 🇪🇸 Spanish GP (Madrid) – Practice 3
 LOCATION:Madring\nIFEMA\, Madrid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="IFEMA, Madrid, Spain";X-AP
+ PLE-RADIUS=800;X-TITLE="Madring":geo:40.47309,-3.62446
 DESCRIPTION:🏁 Formula 1 · Round 15 of 24\n🇬🇧 UK time: Sat 11 Sep\
  , 11:30\n🕐 Local time: Sat 12:30\n📺 UK: Sky Sports F1\n🏟️ Madri
  ng
@@ -1398,11 +1412,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ce943a16-5053-4852-8390-53fa4e0a42ef@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270911T140000Z
 DTEND:20270911T150000Z
 SUMMARY:🏎️ 🇪🇸 Spanish GP (Madrid) – Qualifying ⏱️
 LOCATION:Madring\nIFEMA\, Madrid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="IFEMA, Madrid, Spain";X-AP
+ PLE-RADIUS=800;X-TITLE="Madring":geo:40.47309,-3.62446
 DESCRIPTION:🏁 Formula 1 · Round 15 of 24\n🇬🇧 UK time: Sat 11 Sep\
  , 15:00\n🕐 Local time: Sat 16:00\n📺 UK: Sky Sports F1\n🏟️ Madri
  ng
@@ -1416,11 +1433,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d1ba19c0-6f8b-4620-80f8-f1a175458146@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20270912T130000Z
 DTEND:20270912T150000Z
 SUMMARY:🏎️ 🇪🇸 Spanish GP (Madrid) – Race 🏁
 LOCATION:Madring\nIFEMA\, Madrid\, Spain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="IFEMA, Madrid, Spain";X-AP
+ PLE-RADIUS=800;X-TITLE="Madring":geo:40.47309,-3.62446
 DESCRIPTION:🏁 Formula 1 · Round 15 of 24\n🇬🇧 UK time: Sun 12 Sep\
  , 14:00\n🕐 Local time: Sun 15:00\n📺 UK: Sky Sports F1\n🏟️ Madri
  ng
@@ -1519,13 +1539,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b9a586fb-2066-46e1-9a0b-60c1d0b5bee6@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271001T103000Z
 DTEND:20271001T113000Z
 SUMMARY:🏎️ 🇹🇷 Turkish GP – Practice 1
 LOCATION:Istanbul Park\nTuzla\, Istanbul\, Türkiye
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Tuzla, Istanbul, Türkiye"
- ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.9517,29.405
+ ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.95721,29.41282
 DESCRIPTION:🏁 Formula 1 · Round 17 of 24\n🇬🇧 UK time: Fri 01 Oct\
  , 11:30\n🕐 Local time: Fri 13:30\n📺 UK: Sky Sports F1\n🏟️ Istan
  bul Park
@@ -1534,13 +1555,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2f9f2a5c-9a60-49f9-b10a-c3b513b88d3b@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271001T140000Z
 DTEND:20271001T150000Z
 SUMMARY:🏎️ 🇹🇷 Turkish GP – Practice 2
 LOCATION:Istanbul Park\nTuzla\, Istanbul\, Türkiye
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Tuzla, Istanbul, Türkiye"
- ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.9517,29.405
+ ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.95721,29.41282
 DESCRIPTION:🏁 Formula 1 · Round 17 of 24\n🇬🇧 UK time: Fri 01 Oct\
  , 15:00\n🕐 Local time: Fri 17:00\n📺 UK: Sky Sports F1\n🏟️ Istan
  bul Park
@@ -1549,13 +1571,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3aa8596e-b19f-433a-8ba1-6111507cb470@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271002T093000Z
 DTEND:20271002T103000Z
 SUMMARY:🏎️ 🇹🇷 Turkish GP – Practice 3
 LOCATION:Istanbul Park\nTuzla\, Istanbul\, Türkiye
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Tuzla, Istanbul, Türkiye"
- ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.9517,29.405
+ ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.95721,29.41282
 DESCRIPTION:🏁 Formula 1 · Round 17 of 24\n🇬🇧 UK time: Sat 02 Oct\
  , 10:30\n🕐 Local time: Sat 12:30\n📺 UK: Sky Sports F1\n🏟️ Istan
  bul Park
@@ -1564,13 +1587,14 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:35b45a30-8b7b-4cb8-a76e-c4288bb4d2de@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271002T130000Z
 DTEND:20271002T140000Z
 SUMMARY:🏎️ 🇹🇷 Turkish GP – Qualifying ⏱️
 LOCATION:Istanbul Park\nTuzla\, Istanbul\, Türkiye
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Tuzla, Istanbul, Türkiye"
- ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.9517,29.405
+ ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.95721,29.41282
 DESCRIPTION:🏁 Formula 1 · Round 17 of 24\n🇬🇧 UK time: Sat 02 Oct\
  , 14:00\n🕐 Local time: Sat 16:00\n📺 UK: Sky Sports F1\n🏟️ Istan
  bul Park
@@ -1584,13 +1608,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:73187983-0f2f-4ca2-b211-d4cbc406a71f@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271003T120000Z
 DTEND:20271003T140000Z
 SUMMARY:🏎️ 🇹🇷 Turkish GP – Race 🏁
 LOCATION:Istanbul Park\nTuzla\, Istanbul\, Türkiye
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Tuzla, Istanbul, Türkiye"
- ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.9517,29.405
+ ;X-APPLE-RADIUS=800;X-TITLE="Istanbul Park":geo:40.95721,29.41282
 DESCRIPTION:🏁 Formula 1 · Round 17 of 24\n🇬🇧 UK time: Sun 03 Oct\
  , 13:00\n🕐 Local time: Sun 15:00\n📺 UK: Sky Sports F1\n🏟️ Istan
  bul Park
@@ -1979,14 +2004,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a056e940-2fa1-4a57-a931-72af20cc7336@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271119T003000Z
 DTEND:20271119T013000Z
 SUMMARY:🏎️ 🇺🇸 Las Vegas GP – Practice 1
 LOCATION:Las Vegas Strip Circuit\nLas Vegas\, NV\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Las Vegas, NV, United Stat
- es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.1147,-115.
- 1728
+ es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.11021,-115
+ .16166
 DESCRIPTION:🏁 Formula 1 · Round 22 of 24\n🇬🇧 UK time: Fri 19 Nov\
  , 00:30\n🕐 Local time: Thu 16:30\n📺 UK: Sky Sports F1\n🏟️ Las V
  egas Strip Circuit
@@ -1995,14 +2021,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb3525cd-f693-4370-abec-7b3753c7a36f@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271119T040000Z
 DTEND:20271119T050000Z
 SUMMARY:🏎️ 🇺🇸 Las Vegas GP – Practice 2
 LOCATION:Las Vegas Strip Circuit\nLas Vegas\, NV\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Las Vegas, NV, United Stat
- es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.1147,-115.
- 1728
+ es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.11021,-115
+ .16166
 DESCRIPTION:🏁 Formula 1 · Round 22 of 24\n🇬🇧 UK time: Fri 19 Nov\
  , 04:00\n🕐 Local time: Thu 20:00\n📺 UK: Sky Sports F1\n🏟️ Las V
  egas Strip Circuit
@@ -2011,14 +2038,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9ff55c9f-e8f4-425c-8731-f0846ac3a09e@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271120T003000Z
 DTEND:20271120T013000Z
 SUMMARY:🏎️ 🇺🇸 Las Vegas GP – Practice 3
 LOCATION:Las Vegas Strip Circuit\nLas Vegas\, NV\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Las Vegas, NV, United Stat
- es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.1147,-115.
- 1728
+ es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.11021,-115
+ .16166
 DESCRIPTION:🏁 Formula 1 · Round 22 of 24\n🇬🇧 UK time: Sat 20 Nov\
  , 00:30\n🕐 Local time: Fri 16:30\n📺 UK: Sky Sports F1\n🏟️ Las V
  egas Strip Circuit
@@ -2027,14 +2055,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:24607f78-c786-4fee-8976-4135cfe28bac@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271120T040000Z
 DTEND:20271120T050000Z
 SUMMARY:🏎️ 🇺🇸 Las Vegas GP – Qualifying ⏱️
 LOCATION:Las Vegas Strip Circuit\nLas Vegas\, NV\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Las Vegas, NV, United Stat
- es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.1147,-115.
- 1728
+ es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.11021,-115
+ .16166
 DESCRIPTION:🏁 Formula 1 · Round 22 of 24\n🇬🇧 UK time: Sat 20 Nov\
  , 04:00\n🕐 Local time: Fri 20:00\n📺 UK: Sky Sports F1\n🏟️ Las V
  egas Strip Circuit
@@ -2048,14 +2077,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:acd0565f-d15b-40f1-8ed0-bc8688d6b09b@claude-sports
-DTSTAMP:20261215T055856Z
+SEQUENCE:1
+DTSTAMP:20270101T060721Z
 DTSTART:20271121T040000Z
 DTEND:20271121T060000Z
 SUMMARY:🏎️ 🇺🇸 Las Vegas GP – Race 🏁
 LOCATION:Las Vegas Strip Circuit\nLas Vegas\, NV\, United States
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Las Vegas, NV, United Stat
- es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.1147,-115.
- 1728
+ es";X-APPLE-RADIUS=800;X-TITLE="Las Vegas Strip Circuit":geo:36.11021,-115
+ .16166
 DESCRIPTION:🏁 Formula 1 · Round 22 of 24\n🌙 Saturday-night race in L
  as Vegas (early Sunday UK time)\n🇬🇧 UK time: Sun 21 Nov\, 04:00\n
  🕐 Local time: Sat 20:00\n📺 UK: Sky Sports F1\n🏟️ Las Vegas Stri
@@ -2290,12 +2320,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d52a86-deb4-46e1-8f16-85611650eff6@claude-sports
-DTSTAMP:20270101T044500Z
-SEQUENCE:3
+SEQUENCE:4
+DTSTAMP:20270101T060721Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270228
 SUMMARY:🏎️ 🇧🇭 F1 pre-season testing · Bahrain
 LOCATION:Bahrain International Circuit\nSakhir\, Bahrain
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Sakhir, Bahrain";X-APPLE-R
+ ADIUS=800;X-TITLE="Bahrain International Circuit":geo:26.0325,50.5106
 DESCRIPTION:🏁 Formula 1 · the only pre-season test of 2027 (4 days)\n
  🗓️ Wed 24 – Sat 27 Feb\n🕐 Session times: TBC\n📺 UK: Sky Sport
  s F1 (TBC)\n🏟️ Bahrain International Circuit\nℹ️ F1 could still m

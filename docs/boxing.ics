@@ -29,12 +29,15 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ac387676-e087-4eb9-9dea-acaa646a6fe6@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:4
+SEQUENCE:5
+DTSTAMP:20270101T060721Z
 DTSTART:20261224T190000Z
 DTEND:20261224T230000Z
 SUMMARY:🥊 🇺🇸 Jake Paul vs Cédric Doumbé 🇫🇷
 LOCATION:Coca-Cola Arena\nCity Walk\, Dubai\, United Arab Emirates
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="City Walk, Dubai, United A
+ rab Emirates";X-APPLE-RADIUS=300;X-TITLE="Coca-Cola Arena":geo:25.20365,55
+ .26581
 DESCRIPTION:🥊 Celebrity mega-fight · 8 rounds · cruiserweight\n🇬
  🇧 UK: Thu 24 Dec (Christmas Eve) · main card from 19:00 (11pm Dubai) 
  · Paul ring walk ~22:00 (estimate)\n📺 UK: DAZN PPV & Prime Video PPV 
@@ -53,12 +56,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f6bebc19-e503-4498-82b8-482e85e5c978@claude-sports
-DTSTAMP:20261224T043945Z
-SEQUENCE:1
+SEQUENCE:2
+DTSTAMP:20270101T060721Z
 DTSTART:20270309T073500Z
 DTEND:20270309T123500Z
 SUMMARY:🥊 🏆 🇯🇵 Naoya Inoue vs Bruce Carrington 🇺🇸
 LOCATION:Tokyo Dome\n1-3-61 Koraku\, Bunkyo City\, Tokyo 112-0004\, Japan
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="1-3-61 Koraku, Bunkyo City
+ , Tokyo 112-0004, Japan";X-APPLE-RADIUS=300;X-TITLE="Tokyo Dome":geo:35.70
+ 557,139.75197
 DESCRIPTION:🏆 WBC World Featherweight Title · Carrington (18-0) defends
   · Inoue (33-0) goes for a 5th weight-division world title\n🗓️ Tue 9
   Mar 2027 (Japan)\n🇬🇧 UK: Tue 9 Mar\, show starts 07:35 (4:35pm Toky
