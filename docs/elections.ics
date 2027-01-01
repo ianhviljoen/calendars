@@ -1,0 +1,330 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🗳️ Elections
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:f3fb3a2b-942a-499f-8c79-073bf913e553@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART:20270130T110000Z
+DTEND:20270130T140000Z
+SUMMARY:🗳️ 🇩🇪 Germany elects its Federal President
+DESCRIPTION:👥 The Federal Convention: the Bundestag plus delegates chose
+ n by the states\n🇬🇧 UK: Sat 30 Jan\, 11:00 · 12:00 in Berlin\n🏛
+ ️ Bundestag plenary chamber · the current term ends on 18 March\n🔁 U
+ p to three rounds of voting\, so the end time varies\n🔗 bundestag.de
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Reminder
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:be7f297e-3e9e-4808-8c78-ec4079a1065b@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🗳️ 🇿🇦 South Africa · first by-elections since the 2026 
+ local elections
+DESCRIPTION:🏘️ Six wards: Raymond Mhlaba\, Dihlabeng\, Merafong City\,
+  uMlalazi\, Johannes Phumani Pungula and Stellenbosch\n🕖 Polls 7am–9p
+ m there (05:00–19:00 UK)\n🔗 elections.org.za
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:614f1e64-c76c-4c4c-8db8-66b67068297b@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:🗳️ 🇺🇸 Chicago elects its mayor and city council
+DESCRIPTION:🌆 City election\, with police district councils on the same 
+ ballot\n🔁 A runoff follows if nobody wins outright: date to be added fr
+ om an official page\n🔗 ccpsa.chicago.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:35ffc63f-37e9-47a3-ab3c-6d60cbab0faa@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:🗳️ 🇦🇺 New South Wales state election
+DESCRIPTION:🏛️ Australia's largest state votes for its parliament and 
+ government\n🕗 Polls 8am–6pm in Sydney = Fri 12 Mar 21:00 to Sat 13 Ma
+ r 07:00 UK\, so results come on Saturday morning UK time\n🗓️ Early vo
+ ting Sat 6 to Fri 12 Mar\n🔗 elections.nsw.gov.au
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c99fefe2-2e99-4e4b-b54b-0db55bbed9c5@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:🗳️ 🇩🇪 Saarland state election
+DESCRIPTION:🏛️ Landtagswahl\n🔗 bundeswahlleiterin.de · bundesrat.d
+ e
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8483e244-b8c9-4d1d-98a2-a33513034e71@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:🗳️ 🇩🇪 Schleswig-Holstein state election
+DESCRIPTION:🏛️ Landtagswahl\n🔗 bundeswahlleiterin.de · bundesrat.d
+ e
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:245a26d6-f3cf-4c8f-a616-6378a5394aba@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:🗳️ 🇬🇧 Last day to register to vote (England\, 6 May)
+DESCRIPTION:📝 Before midnight\, for the local elections on 6 May\n📮 P
+ ostal vote: apply by 5pm Tue 20 April\n🪪 Free photo ID certificate and 
+ new proxy votes: by 5pm Tue 27 April\nℹ️ Dates from an English council
+ 's page\; Scotland\, Wales and Northern Ireland can differ\n🔗 gov.uk/re
+ gister-to-vote · southoxon.gov.uk
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca0de35e-ad5c-4ef9-b17f-ffd64c3439c6@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:🗳️ 🇩🇪 North Rhine-Westphalia state election
+DESCRIPTION:🏛️ Landtagswahl in Germany's most populous state\n🔗 bun
+ deswahlleiterin.de · bundesrat.de
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0695f66-d92c-4b01-89c1-1a3e9246cbb2@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:🗳️ 🇬🇧 UK elections · councils and Northern Ireland Asse
+ mbly
+DESCRIPTION:🏴󠁧󠁢󠁥󠁮󠁧󠁿 Many English councils (not every a
+ rea votes)\n🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scottish councils · 🏴󠁧󠁢
+ 󠁷󠁬󠁳󠁿 Welsh councils\n🗳️ Northern Ireland: Assembly and co
+ uncils together\n🕖 Polls 7am–10pm (England)\n🔗 electoralcommission
+ .org.uk · eoni.org.uk · highland.gov.uk · cardiff.gov.uk
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:046cce28-573c-4a63-b924-d9f7b69b39d0@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:🗳️ 🇺🇸 Kentucky primary · governor
+DESCRIPTION:🏛️ Parties choose candidates for governor and other statew
+ ide offices\n🕕 Polls 6am–6pm local time\n🔗 elect.ky.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d06fd6b6-6a1c-4e1b-905f-998ab3d8475b@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:🗳️ 🇺🇸 Pennsylvania municipal primary
+DESCRIPTION:🌆 City and local offices across the state\n🔗 pa.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:caf339dd-d671-418b-86e4-1eac93691dd6@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:🗳️ 🇩🇪 Bremen state election
+DESCRIPTION:🏛️ Bürgerschaftswahl\n🔗 bundeswahlleiterin.de · bunde
+ srat.de
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd98bb83-d864-4478-9732-707c7896791d@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:🗳️ 🇺🇸 Virginia primary (where one is held)
+DESCRIPTION:🏛️ Candidates for the state Senate and House of Delegates\
+ n🔗 elections.virginia.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee424f9a-c49a-4f2b-9632-6d371d120403@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:🗳️ 🇺🇸 Mississippi primary · governor
+DESCRIPTION:🏛️ Governor\, statewide offices and legislature\n🕖 Poll
+ s 7am–7pm local time\n🔁 Runoff on 31 August if needed\n🔗 sos.ms.go
+ v
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:942316ba-e304-4ecf-b494-0cfec52722f4@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:🗳️ 🇦🇺 Earliest date for a normal Australian federal elec
+ tion
+DESCRIPTION:ℹ️ Not an election day: from today the House and half the S
+ enate can be elected together\n⏳ Latest date for that: 20 May 2028 · th
+ e Prime Minister picks the day\n🔗 aph.gov.au (Parliamentary Library)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2db78bdc-0773-4261-9524-a4f7c2ca141c@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:🗳️ 🇺🇸 Mississippi primary runoff (if needed)
+DESCRIPTION:🏛️ Only for races where nobody won outright on 3 August\n
+ 🕖 Polls 7am–7pm local time\n🔗 sos.ms.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef11b33f-f3c2-48a1-bae4-507ebec7b56d@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:🗳️ 🇩🇪 Lower Saxony state election
+DESCRIPTION:🏛️ Landtagswahl\n🔗 bundeswahlleiterin.de · bundesrat.d
+ e
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb70c0d3-2517-451e-aae9-be86e856f8b3@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:🗳️ 🇺🇸 Louisiana primary · governor
+DESCRIPTION:🏛️ Governor\, statewide offices and legislature\nℹ️ Da
+ te worked out from state law (R.S. 18:402): a week earlier than usual beca
+ use the final falls on Thanksgiving weekend · the legislature can change 
+ it\n🔗 legis.la.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7fa5efd3-b4d9-49ec-b290-db5386ee140d@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271103
+SUMMARY:🗳️ 🇺🇸 US state elections · Kentucky and Mississippi gov
+ ernors
+DESCRIPTION:🏛️ Governors: Kentucky and Mississippi\n🏛️ Legislatur
+ es: Virginia and Mississippi\n🌆 Local elections in Pennsylvania\, New J
+ ersey and many other states\n🕕 Polls: Kentucky 6am–6pm\, Mississippi 
+ 7am–7pm\, New Jersey 6am–8pm local time · first results around midnig
+ ht UK\n🔗 elect.ky.gov · sos.ms.gov · elections.virginia.gov · nj.gov
+  · pa.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1a2a461-78a9-4064-b9e3-3da37d2dbb7a@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:🗳️ 🇺🇸 Louisiana final · governor
+DESCRIPTION:🏛️ Governor\, statewide offices and legislature\nℹ️ Da
+ te worked out from state law (R.S. 18:402): moved a week earlier to avoid 
+ Thanksgiving weekend · the legislature can change it\n🔗 legis.la.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01c2abd2-bcec-4190-9394-0da1e2cba4f8@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:🗳️ 🇺🇸 Mississippi general runoff (if needed)
+DESCRIPTION:🏛️ Only for races still undecided after 2 November\n🕖 P
+ olls 7am–7pm local time\n🔗 sos.ms.gov
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79365af8-3b2c-4596-a496-bd633b57134d@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20280520
+DTEND;VALUE=DATE:20280521
+SUMMARY:🗳️ 🇦🇺 Latest date for a normal Australian federal electi
+ on
+DESCRIPTION:ℹ️ Not a set date: the last day the House and half the Sena
+ te can be elected together\n🗓️ A House-only election could be as late
+  as 23 September 2028\n🔗 aph.gov.au (Parliamentary Library)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3383b6a-6e51-4da1-ba5d-67dbd861fcd1@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20281107
+DTEND;VALUE=DATE:20281108
+SUMMARY:🗳️ 🇺🇸 US presidential election
+DESCRIPTION:🏛️ President\, the whole House and a third of the Senate\n
+ 🔗 elections.virginia.gov (five-year calendar)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fb3c5a02-de28-4467-a137-dea9cc36c723@claude-sports
+DTSTAMP:20270101T052000Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20290815
+DTEND;VALUE=DATE:20290816
+SUMMARY:🗳️ 🇬🇧 Latest date for the next UK general election
+DESCRIPTION:ℹ️ Not a set date: the Prime Minister can call it earlier\n
+ 🏛️ Parliament dissolves automatically on 9 July 2029\n🔗 commonslib
+ rary.parliament.uk
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
