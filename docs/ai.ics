@@ -1,0 +1,237 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Sports Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:🤖 AI Releases
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:b77167ee-add6-4d6e-bc2c-6e823c6e901b@claude-sports
+DTSTAMP:20270101T044500Z
+SEQUENCE:6
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:🤖 🚀 xAI Grok 5 beta opens (Ultra plan)
+LOCATION:
+DESCRIPTION:✅ Out as a beta since Thu 31 Dec 2026: for Ultra subscribers 
+ ($200 a month) and invited testers\n🙋 Anyone else can ask for access on
+  grok.com/grok-5-beta\n⏰ Release for everyone: no date announced\n🤖 T
+ he next big Grok model\, from SpaceX's AI arm (formerly xAI)\nℹ️ It se
+ ems to be the model that was going to be Grok 4.8 (not confirmed)\n🔗 9t
+ o5mac.com (31 Dec) · theoutpost.ai (1 Jan)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbc70e03-f1d8-45a7-8ea1-f55b449e1f19@claude-sports
+DTSTAMP:20270101T044500Z
+SEQUENCE:5
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🤖 🔮 EST: OpenAI GPT-6.3 Sol release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 OpenAI's next 'Sol' model (6.3 or higher)\; 
+ GPT-6.3 Astra came out on 11 Dec\, GPT-6.2 Sol is the current one\n📊 Ka
+ lshi 1 Jan: ~63–89% by 8 Jan (few bets) · ~70–91% by 15 Jan · ~86–
+ 89% by 31 Jan\n🗣️ Leakers say partners are already testing it and exp
+ ect it in January (TestingCatalog\, 27 Dec) · OpenAI has confirmed nothin
+ g\n🔄 I re-check the odds in the daily run and move this to the real dat
+ e once it's announced\n🔗 kalshi.com/markets/kxgpt
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
+DTSTAMP:20270101T044500Z
+SEQUENCE:9
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:🤖 🔮 EST: Anthropic Claude Fable 5.3+ release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
+ )\n📊 Kalshi: ~38–58% by 1 Feb (1 Jan\, few bets\; ~63–68% on 31 Dec
+ ) · ~35–44% by 22 Jan (30 Dec) · on 22 Dec: ~13–22% by 15 Jan · ~67
+ –77% by 1 Mar\n🔄 I re-check the odds in the daily run and move this t
+ o the real date once it's announced\n🔗 kalshi.com/markets/kxclaude
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
+DTSTAMP:20270101T044500Z
+SEQUENCE:10
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🤖 🔮 EST: OpenAI next model (Astra 6.4+)
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
+ igher)\n📊 Kalshi: ~40–41% by 1 Feb · ~82–83% by 1 Mar (1 Jan)\n
+ 🔄 I re-check the odds in the daily run and move this to the real date o
+ nce it's announced\n🔗 kalshi.com/markets/kxgpt
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:435b81a5-fb87-43c7-8f7a-1434da044796@claude-sports
+DTSTAMP:20270101T044500Z
+SEQUENCE:5
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+SUMMARY:🤖 🔮 EST: Anthropic Claude 6 / Opus 6 release
+LOCATION:
+DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
+ on-market odds pass 50%\n🤖 First Claude 6-generation model (any family\
+ , e.g. Opus 6)\n📊 Kalshi · Claude 6: ~24–26% by 31 Mar (30 Dec) · ~
+ 72–73% by 30 Jun (31 Dec) · ~92–93% by 30 Sep (22 Dec)\n📊 Opus 6 s
+ pecifically: ~14–16% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Ap
+ r\n🔄 I re-check the odds in the daily run and move this to the real dat
+ e once it's announced\n🔗 kalshi.com/markets/kxclaude
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:691414ef-a31b-4483-8f2d-2deda14eb631@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:🤖 🚀 Anthropic Claude Fable 5.2 out
+DESCRIPTION:✅ Released\n🔗 platform.claude.com (release notes)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05846d8e-5ff4-4f37-b3fe-845174d1caac@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:🤖 🚀 OpenAI GPT-6.3 Astra out
+DESCRIPTION:✅ Released
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1fdb9449-9b37-42c9-b617-41c4f67f7947@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:🤖 🚀 Anthropic Claude Opus 5.6 and Sonnet 5.6 out
+DESCRIPTION:✅ Released\n🔗 platform.claude.com (release notes)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74edc2af-9cc6-4c08-b204-7a05dc2b07ab@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:🤖 🌇 OpenAI retires its older text-to-speech models (API)
+DESCRIPTION:🔇 tts-1\, tts-1-hd and gpt-4o-mini-tts stop working\nℹ️ 
+ For apps and scripts using the API\; the ChatGPT app is separate\n🔗 dev
+ elopers.openai.com (Deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a311ec0-e924-452a-812a-7ce1d6a32ac8@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:🤖 🌇 OpenAI retires GPT-4o and GPT-4.1 (API)
+DESCRIPTION:⛔ GPT-4o\, GPT-4o mini\, GPT-4.1 and GPT-4.1 mini stop workin
+ g · suggested replacement: GPT-6 Luna\nℹ️ For apps and scripts using 
+ the API\; the ChatGPT app is separate\n🔗 developers.openai.com (Depreca
+ tions)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80c0a60c-468f-451c-9323-8281f9d60e46@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:🤖 🌇 OpenAI retires older realtime and audio models (API)
+DESCRIPTION:⛔ gpt-realtime\, gpt-audio and the GPT-4o voice models stop w
+ orking · replacements: gpt-realtime-2.1\, gpt-audio-1.5\nℹ️ For apps 
+ and scripts using the API\; the ChatGPT app is separate\n🔗 developers.o
+ penai.com (Deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1838ac9-d65e-4522-8976-22863f7f0a3b@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:🤖 🌇 Anthropic retires Claude Opus 4.5 (API)
+DESCRIPTION:⛔ Tentative date given by Anthropic · suggested replacement:
+  Claude Opus 5.6 or 5.5\n🔗 platform.claude.com (Model deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7c6698eb-c7d7-495b-85d6-93b20130c9e0@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:🤖 🌇 OpenAI retires gpt-image-2 (API)
+DESCRIPTION:⛔ Replacement: the gpt-image-2.6 models\nℹ️ For apps and 
+ scripts using the API\; the ChatGPT app is separate\n🔗 developers.opena
+ i.com (Deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9de2818-dce6-4e66-ac2f-975c94795a54@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:🤖 🌇 OpenAI retires Whisper and GPT-4o transcription (API)
+DESCRIPTION:⛔ whisper-1 and the GPT-4o transcribe models stop working · 
+ replacements: gpt-transcribe or gpt-live-transcribe\nℹ️ For apps and s
+ cripts using the API\; the ChatGPT app is separate\n🔗 developers.openai
+ .com (Deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f3556389-135a-43f4-b2d3-be0e26dfe3e2@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🤖 🌇 OpenAI retires GPT-5.1\, GPT-5.3 Codex and GPT-5.4 nano (
+ API)
+DESCRIPTION:⛔ Replacements: GPT-6.2 Sol or GPT-6 Luna\nℹ️ For apps an
+ d scripts using the API\; the ChatGPT app is separate\n🔗 developers.ope
+ nai.com (Deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26e4ded5-d175-4863-8180-99b7d8afb013@claude-sports
+DTSTAMP:20270101T054500Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:🤖 🌇 OpenAI retires gpt-realtime-2 and gpt-live-1 (API)
+DESCRIPTION:⛔ Replacements: gpt-realtime-2.1 and gpt-live-1.1\nℹ️ For
+  apps and scripts using the API\; the ChatGPT app is separate\n🔗 develo
+ pers.openai.com (Deprecations)
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
