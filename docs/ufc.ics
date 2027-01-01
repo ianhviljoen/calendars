@@ -9,7 +9,8 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:f94f2302-d8ce-409f-9902-ccc8ab94f37f@claude-sports
-DTSTAMP:20261215T060043Z
+DTSTAMP:20270101T044500Z
+SEQUENCE:1
 DTSTART:20270117T010000Z
 DTEND:20270117T040000Z
 SUMMARY:🥊 UFC Fight Night: 🇲🇽 Yair Rodríguez vs Steve Garcia 🇺
@@ -20,9 +21,13 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="2500 Victory Ave, Dallas,
  TX 75219, United States";X-APPLE-RADIUS=200;X-TITLE="American Airlines Cen
  ter":geo:32.7905,-96.8103
 DESCRIPTION:🥊 UFC Fight Night\n👊 Main event: 🇲🇽 Yair Rodríguez
-  vs 🇺🇸 Steve Garcia · Featherweight\n🇬🇧 UK main card: Sun 17 
- Jan\, 01:00\n🇺🇸 US main card: 8pm ET\n📺 UK: TNT Sports (TBC) · U
- S: Paramount+\n🏟️ American Airlines Center\, Dallas\, TX
+  vs 🇺🇸 Steve Garcia · Featherweight\n🥈 Also on the main card: Da
+ niel Rodriguez vs Roberto Soldić · Chidi Njokuani vs Ignacio Bahamondes 
+ · Geoff Neal vs Chris Curtis · Diego Ferreira vs MarQuel Mederos · Mago
+ med Zaynukov vs Piero Guaylupo\n🇬🇧 UK main card: Sun 17 Jan\, 01:00 
+ · prelims 22:00 Sat\n🇺🇸 US main card: 8pm ET · prelims 5pm ET (ufc
+ .com)\n📺 UK: TNT Sports (TBC) · US: Paramount+\n🏟️ American Airli
+ nes Center\, Dallas\, TX
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

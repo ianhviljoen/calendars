@@ -5032,8 +5032,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1e64ad-02ba-4f0f-bd6f-05c14806a3b3@claude-sports
-DTSTAMP:20261231T043856Z
-SEQUENCE:2
+DTSTAMP:20270101T044500Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:🇨🇳 🇺🇸 US pauses on China measures end unless extended
@@ -5041,11 +5041,11 @@ DESCRIPTION:Tier 2: often matters\nLast day of the 178 Section 301 tariff e
  xclusions for Chinese goods (until 11:59pm ET). The pause on port fees for
   Chinese ships and the export-control (Affiliates Rule) pause end on Sun 1
  0 Jan.\nThe truce was extended to 10 Jul on 23 Dec\, but no formal US noti
- ce extending these three was found by 31 Dec (Federal Register and USTR se
- arched). A lapse would raise import costs and tension with China. US marke
- ts are closed at the weekend\, so any reaction comes on Mon 11 Jan.\n🔗 
- govinfo.gov (Federal Register\, 10 Nov 2026: 91 FR 72609–72611)\nAdded b
- y daily check on 29 Dec 2026
+ ce extending these three was found by 1 Jan (Federal Register and USTR sea
+ rched). A lapse would raise import costs and tension with China. US market
+ s are closed at the weekend\, so any reaction comes on Mon 11 Jan.\n🔗 g
+ ovinfo.gov (Federal Register\, 10 Nov 2026: 91 FR 72609–72611)\nAdded by
+  daily check on 29 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

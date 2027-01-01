@@ -67,6 +67,31 @@ TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 END:VEVENT
 BEGIN:VEVENT
+UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@claude-sports
+DTSTAMP:20270101T043303Z
+SEQUENCE:1
+SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-05)
+DTSTART:20270107T235900Z
+DTEND:20270108T035900Z
+LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
+DESCRIPTION:🛰️ Mission: Amazon Leo (LF-05) · Low Earth Orbit\n🇬
+ 🇧 UK launch time: Thu 07 Jan\, 23:59\n🪟 Window: 23:59–04:10 UK\n
+ 🕘 Local time: Thu 07 Jan\, 18:59 (Cape Canaveral SFS)\n✅ Go for launc
+ h\n🔁 Booster B1080 · landing: A Shortfall of Gravitas\n📺 Webcast: h
+ ttps://www.youtube.com/watch?v=OieIynvKKUs\nℹ️ Amazon Leo\, formerly k
+ nown as Project Kuiper\, is a mega constellation of satellites in Low Eart
+ h Orbit designed to offer broadband internet access managed by Kuiper Syst
+ ems LLC\, a subsidiary of Ama…\n🏟️ Space Launch Complex 40\, Cape C
+ anaveral SFS\, FL\, USA\n🔗 Source: The Space Devs Launch Library
+TRANSP:TRANSPARENT
+X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Launch in 30 minutes
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:0825dab9-0f0f-4855-818e-3e88038d5799@claude-sports
 DTSTAMP:20261231T043258Z
 SEQUENCE:6
@@ -82,32 +107,6 @@ DESCRIPTION:🛰️ Mission: USSF-494 · Low Earth Orbit\n🇬🇧 UK launc
  tes Space Force\, with a batch of Starshield satellites for the SDN Backbo
  ne program.\n🏟️ Space Launch Complex 4E\, Vandenberg SFB\, CA\, USA\n
  🔗 Source: The Space Devs Launch Library
-TRANSP:TRANSPARENT
-X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Launch in 30 minutes
-TRIGGER:-PT30M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c277ebf9-3ce3-49d6-b212-2f350a2b89ee@claude-sports
-DTSTAMP:20261231T043258Z
-SEQUENCE:0
-SUMMARY:🚀 Falcon 9 · Amazon Leo (LF-05)
-DTSTART:20270107T234900Z
-DTEND:20270108T030600Z
-LOCATION:Space Launch Complex 40\nCape Canaveral SFS\, FL\, USA
-DESCRIPTION:🛰️ Mission: Amazon Leo (LF-05) · Low Earth Orbit\n🇬
- 🇧 UK launch time: Thu 07 Jan\, 23:49 (TBC)\n🪟 Window: 23:49–03:06 
- UK\n🕘 Local time: Thu 07 Jan\, 18:49 (Cape Canaveral SFS)\n⏳ Date/tim
- e to be confirmed\n🔁 Booster Unknown F9 · landing: A Shortfall of Grav
- itas\n📺 Webcast: usually live on X (@SpaceX) and spacex.com · TBC\nℹ
- ️ Amazon Leo\, formerly known as Project Kuiper\, is a mega constellatio
- n of satellites in Low Earth Orbit designed to offer broadband internet ac
- cess managed by Kuiper Systems LLC\, a subsidiary of Ama…\n🏟️ Space
-  Launch Complex 40\, Cape Canaveral SFS\, FL\, USA\n🔗 Source: The Space
-  Devs Launch Library
 TRANSP:TRANSPARENT
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 BEGIN:VALARM

@@ -2290,8 +2290,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2d52a86-deb4-46e1-8f16-85611650eff6@claude-sports
-DTSTAMP:20261230T044040Z
-SEQUENCE:2
+DTSTAMP:20270101T044500Z
+SEQUENCE:3
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270228
 SUMMARY:🏎️ 🇧🇭 F1 pre-season testing · Bahrain
@@ -2303,7 +2303,9 @@ DESCRIPTION:🏁 Formula 1 · the only pre-season test of 2027 (4 days)\n
   decision was reported due by the end of 2026\n🔗 bahraingp.com · racin
  gnews365.com\n⚠️ 28 Dec: still no decision reported\; Barcelona is nam
  ed as a back-up for the test and Malaysia for the opening race (SportBible
- ) · 29 Dec: F1 says the calendar "remains as announced" (GPFans)
+ ) · 29 Dec: F1 says the calendar "remains as announced" (GPFans) · 31 De
+ c: still no change announced\; Malaysia's Sepang circuit says it is not in
+  talks (Yahoo Sports)
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
