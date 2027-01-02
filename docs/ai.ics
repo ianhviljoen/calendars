@@ -25,48 +25,49 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bbc70e03-f1d8-45a7-8ea1-f55b449e1f19@claude-sports
-SEQUENCE:6
-DTSTAMP:20270101T060721Z
+SEQUENCE:7
+DTSTAMP:20270102T045000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:🤖 🔮 EST: OpenAI GPT-6.3 Sol release
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 OpenAI's next 'Sol' model (6.3 or higher)\; 
  GPT-6.3 Astra came out on 11 Dec\, GPT-6.2 Sol is the current one\n📊 Ka
- lshi 1 Jan: ~63–89% by 8 Jan (few bets) · ~70–91% by 15 Jan · ~86–
- 89% by 31 Jan\n🗣️ Leakers say partners are already testing it and exp
- ect it in January (TestingCatalog\, 27 Dec) · OpenAI has confirmed nothin
- g\n🔄 I re-check the odds in the daily run and move this to the real dat
- e once it's announced\n🔗 kalshi.com/markets/kxgpt
+ lshi 2 Jan: ~39–48% by 8 Jan · ~62–65% by 15 Jan · ~78–80% by 22 J
+ an (few bets) · ~88–89% by 31 Jan\, so now nearer 9–10 Jan\n🗣️ L
+ eakers say partners are already testing it and expect it in January (Testi
+ ngCatalog\, 27 Dec) · OpenAI has confirmed nothing\n🔄 I re-check the o
+ dds in the daily run and move this to the real date once it's announced\n
+ 🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7e9d59-cf1e-49ad-8a7a-49245e8937cb@claude-sports
-SEQUENCE:10
-DTSTAMP:20270101T060721Z
+SEQUENCE:11
+DTSTAMP:20270102T045000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:🤖 🔮 EST: Anthropic Claude Fable 5.3+ release
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 Anthropic's next Fable update (5.3 or higher
- )\n📊 Kalshi: ~38–58% by 1 Feb (1 Jan\, few bets\; ~63–68% on 31 Dec
- ) · ~35–44% by 22 Jan (30 Dec) · on 22 Dec: ~13–22% by 15 Jan · ~67
- –77% by 1 Mar\n🔄 I re-check the odds in the daily run and move this t
- o the real date once it's announced\n🔗 kalshi.com/markets/kxclaude
+ )\n📊 Kalshi 2 Jan: ~4–11% by 15 Jan · ~23–32% by 22 Jan · ~59–6
+ 3% by 1 Feb · ~79–87% by 16 Feb · ~90–97% by 1 Mar\n🔄 I re-check 
+ the odds in the daily run and move this to the real date once it's announc
+ ed\n🔗 kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cc2859a2-385a-4695-b5df-23b695887191@claude-sports
-SEQUENCE:11
-DTSTAMP:20270101T060721Z
+SEQUENCE:12
+DTSTAMP:20270102T045000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:🤖 🔮 EST: OpenAI next model (Astra 6.4+)
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 OpenAI's next GPT-6 'Astra' update (6.4 or h
- igher)\n📊 Kalshi: ~40–41% by 1 Feb · ~82–83% by 1 Mar (1 Jan)\n
+ igher)\n📊 Kalshi: ~40–41% by 1 Feb · ~82–83% by 1 Mar (2 Jan)\n
  🔄 I re-check the odds in the daily run and move this to the real date o
  nce it's announced\n🔗 kalshi.com/markets/kxgpt
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
@@ -74,18 +75,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:435b81a5-fb87-43c7-8f7a-1434da044796@claude-sports
-SEQUENCE:6
-DTSTAMP:20270101T060721Z
+SEQUENCE:7
+DTSTAMP:20270102T045000Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:🤖 🔮 EST: Anthropic Claude 6 / Opus 6 release
 DESCRIPTION:🔮 ESTIMATE · not announced · date is roughly when predicti
  on-market odds pass 50%\n🤖 First Claude 6-generation model (any family\
  , e.g. Opus 6)\n📊 Kalshi · Claude 6: ~24–26% by 31 Mar (30 Dec) · ~
- 72–73% by 30 Jun (31 Dec) · ~92–93% by 30 Sep (22 Dec)\n📊 Opus 6 s
- pecifically: ~14–16% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Ap
- r\n🔄 I re-check the odds in the daily run and move this to the real dat
- e once it's announced\n🔗 kalshi.com/markets/kxclaude
+ 72–73% by 30 Jun (2 Jan) · ~92–93% by 30 Sep (22 Dec)\n📊 Opus 6 sp
+ ecifically: ~14–16% by 1 Feb · ~23–24% by 1 Mar · ~34–35% by 1 Apr
+ \n🔄 I re-check the odds in the daily run and move this to the real date
+  once it's announced\n🔗 kalshi.com/markets/kxclaude
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

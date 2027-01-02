@@ -158,8 +158,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cde8d0ac-6b26-4da7-8c96-58666b0ab26d@claude-sports
-DTSTAMP:20270101T060654Z
-SEQUENCE:2
+DTSTAMP:20270102T043301Z
+SEQUENCE:3
 SUMMARY:🚀 Falcon 9 · NROL-159
 DTSTART:20270112T182000Z
 DTEND:20270112T185000Z
@@ -170,7 +170,7 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="Vandenberg SFB, CA, United
 DESCRIPTION:🛰️ Mission: NROL-159 · Low Earth Orbit\n🇬🇧 UK launc
  h time: Tue 12 Jan\, 18:20\n🪟 Window: 18:20–18:50 UK\n🕘 Local time
  : Tue 12 Jan\, 10:20 (Vandenberg SFB)\n✅ Go for launch\n🔁 Booster B10
- 88 · landing: Landing Zone 4\n📺 Webcast: https://www.youtube.com/watch
+ 93 · landing: Landing Zone 4\n📺 Webcast: https://www.youtube.com/watch
  ?v=ebi99gdATvY\nℹ️ Seventeenth batch of satellites for a reconnaissanc
  e satellite constellation built by SpaceX and Northrop Grumman for the Nat
  ional Reconnaissance Office to provide imaging and other reconnaissance 

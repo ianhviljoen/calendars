@@ -1530,37 +1530,43 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:724b567e-c790-4140-a912-c92c00c6b67e@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20270102T045000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:🏈 🏆 NFL Playoffs – Wild Card Saturday
-DESCRIPTION:🏆 NFL Playoffs · Wild Card Saturday\n🏈 3 games\n⏰ Matc
- hups\, kick-off times and TV announced after the previous round\n🇬🇧 
- UK: every game on DAZN NFL Game Pass
+DESCRIPTION:🏆 NFL Playoffs · Wild Card Saturday\n🏈 2 games\n⏰ Matc
+ hups and exact times announced after the previous round\n🇬🇧 Expected
+  UK kick-offs: Sat 21:30 · Sun 01:00 (reported slots\, not final)\n🇬
+ 🇧 UK: every game on DAZN NFL Game Pass
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5bc72965-dcde-4dcb-86aa-e1a154a13793@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20270102T045000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:🏈 🏆 NFL Playoffs – Wild Card Sunday
 DESCRIPTION:🏆 NFL Playoffs · Wild Card Sunday\n🏈 3 games\n⏰ Matchu
- ps\, kick-off times and TV announced after the previous round\n🇬🇧 UK
- : every game on DAZN NFL Game Pass
+ ps and exact times announced after the previous round\n🇬🇧 Expected U
+ K kick-offs: Sun 18:00 · 21:30 · Mon 01:15 (reported slots\, not final)\
+ n🇬🇧 UK: every game on DAZN NFL Game Pass
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:413d996d-6284-4ef3-9559-1822cb50fd8a@claude-sports
-DTSTAMP:20261215T052031Z
+DTSTAMP:20270102T045000Z
+SEQUENCE:1
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:🏈 🏆 NFL Playoffs – Wild Card Monday
 DESCRIPTION:🏆 NFL Playoffs · Wild Card Monday\n🏈 Monday Night playof
- f game\n⏰ Matchups\, kick-off times and TV announced after the previous 
- round\n🇬🇧 UK: every game on DAZN NFL Game Pass
+ f game\n⏰ Matchups and exact times announced after the previous round\n
+ 🇬🇧 Expected UK kick-off: Tue 01:15 (reported slots\, not final)\n
+ 📺 US TV: ABC / ESPN\n🇬🇧 UK: every game on DAZN NFL Game Pass
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT

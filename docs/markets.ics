@@ -271,8 +271,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05c25701-f570-5301-b6d3-ca98e85763c9@claude-sports
-SEQUENCE:3
-DTSTAMP:20270101T060721Z
+SEQUENCE:4
+DTSTAMP:20270102T045000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:🎤 📱 CES 2027 (Las Vegas)
@@ -283,8 +283,9 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS="3150 Paradise Rd, Las Vega
  on Center":geo:36.13102,-115.15018
 DESCRIPTION:Tier 2: often matters\nConsumer Electronics Show 6–9 Jan: AI 
  and chip news can move tech stocks. Nvidia's Jensen Huang is reported to g
- ive a livestreamed talk on Tue 5 Jan\, 3–4pm ET / 20:00–21:00 UK (Game
- sBeat\, 29 Dec\; not on Nvidia's own page yet).\n🔗 ces.tech
+ ive a talk for press and analysts on Tue 5 Jan\, 3–4pm ET / 20:00–21:0
+ 0 UK (Mashable\, GamesBeat\; Nvidia has not announced it\, and reports dif
+ fer on a livestream).\n🔗 ces.tech
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -5633,38 +5634,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315ae138-af25-4a70-ab08-a05e0a487986@claude-sports
-DTSTAMP:20261231T043856Z
-SEQUENCE:3
+DTSTAMP:20270102T045000Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:🧩 🇺🇸 Chip-export bill becomes law (unsigned)
+SUMMARY:🧩 🇺🇸 Chip-export law in force (unsigned)
 DESCRIPTION:Tier 2: often matters\nThe Export Controls Modernization Act (S
- . 6088) becomes law without Trump's signature unless he vetoes it by today
- : tighter limits on AI chips and chipmaking tools for China\, so it can mo
- ve Nvidia\, AMD\, ASML\, Applied Materials and Lam. On 27 Dec he said he w
- ill not sign it but will let it become law (on 24 Dec he had said he would
-  sign). China threatens countermeasures\, including rare-earth curbs.\nPas
- sed the House 331–0 and sent to him on 21 Dec\; 10 days\, not counting S
- undays\, ends 1 Jan (some reports say 2 Jan). US markets are closed that d
- ay.\nNot yet law on 30 Dec\; expected on or around 1 Jan (law firm Troutma
- n Pepper Locke).\nDeadlines it would set\, counted from 1 Jan (reported\, 
- not official): 2 Mar rules on cloud access to chips · 1 Apr chipmaking-eq
- uipment list · 31 May US controls on that equipment (can be delayed up to
-  90 days) · 30 Jul Entity List votes · 28 Sep chip-security rules propos
- ed.\n🔗 govinfo.gov (S. 6088 bill status) · ABC News and Quartz (27–2
- 8 Dec)\nAdded by daily check on 27 Dec 2026
+ . 6088) became law without Trump's signature at midnight New York time at 
+ the end of today: tighter limits on AI chips and chipmaking tools for Chin
+ a\, so it can move Nvidia\, AMD\, ASML\, Applied Materials and Lam. China'
+ s commerce ministry says it will retaliate "at an appropriate time"\; noth
+ ing specific announced by 2 Jan (Reuters reported it is weighing a rare-ea
+ rth ban). First US trading day after it: Mon 4 Jan.\nSources date it 1 or 
+ 2 Jan\, so each deadline below may be a day later.\nDeadlines counted from
+  1 Jan\, in the bill text: 31 May US controls on key chipmaking equipment 
+ (can be delayed up to 90 days) · 30 Jul chip-security report · 28 Sep ch
+ ip-security rules proposed. From law firms only: 2 Mar rules on cloud acce
+ ss to chips · 1 Apr chipmaking-equipment list.\n🔗 govinfo.gov (Congres
+ sional Record\, 19 Dec 2026\, S. 6088) · news.jkn.co.kr (2 Jan)\nAdded by
+  daily check on 27 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Chip-export bill: becomes law unsigned unless vetoed
+DESCRIPTION:Chip-export law in force (unsigned)
 TRIGGER:PT8H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2a1e64ad-02ba-4f0f-bd6f-05c14806a3b3@claude-sports
-DTSTAMP:20270101T044500Z
-SEQUENCE:3
+DTSTAMP:20270102T045000Z
+SEQUENCE:4
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:🇨🇳 🇺🇸 US pauses on China measures end unless extended
@@ -5672,11 +5672,10 @@ DESCRIPTION:Tier 2: often matters\nLast day of the 178 Section 301 tariff e
  xclusions for Chinese goods (until 11:59pm ET). The pause on port fees for
   Chinese ships and the export-control (Affiliates Rule) pause end on Sun 1
  0 Jan.\nThe truce was extended to 10 Jul on 23 Dec\, but no formal US noti
- ce extending these three was found by 1 Jan (Federal Register and USTR sea
- rched). A lapse would raise import costs and tension with China. US market
- s are closed at the weekend\, so any reaction comes on Mon 11 Jan.\n🔗 g
- ovinfo.gov (Federal Register\, 10 Nov 2026: 91 FR 72609–72611)\nAdded by
-  daily check on 29 Dec 2026
+ ce extending these three was found by 2 Jan. A lapse would raise import co
+ sts and tension with China. US markets are closed at the weekend\, so any 
+ reaction comes on Mon 11 Jan.\n🔗 govinfo.gov (Federal Register\, 10 Nov
+  2026: 91 FR 72609–72611)\nAdded by daily check on 29 Dec 2026
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 BEGIN:VALARM

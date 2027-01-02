@@ -57,8 +57,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b5eba551-39bd-59c9-a445-acb8287b7b8a@claude-sports
-SEQUENCE:6
-DTSTAMP:20270101T060721Z
+SEQUENCE:7
+DTSTAMP:20270102T045000Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:💡 🎰 CES 2027 · Las Vegas
@@ -77,9 +77,9 @@ DESCRIPTION:🎰 The world's biggest consumer-tech show · show floor 6–9
  Ian Buck) Wed 23:40 · Lenovo at the Sphere Thu 7 Jan 01:00 · Take-Two (S
  trauss Zelnick) Thu 18:00\n➕ WPP (Cindy Rose) Wed 19:00\n🟩 Jensen Hua
  ng: invitation-only talk at the Fontainebleau\, reported for Tue 5 Jan 20:
- 00–21:00 UK (noon PT) with a livestream (GamesBeat\, 29 Dec) · not on N
- vidia's own CES page yet\n📡 Selected sessions: live.ces.tech\n🔗 ces.
- tech
+ 00–21:00 UK (noon PT) GamesBeat says with a livestream\, aistockwire.com
+  (30 Dec) found none · not announced by Nvidia\n📡 Selected sessions: l
+ ive.ces.tech\n🔗 ces.tech
 X-APPLE-TRAVEL-ADVISORY-BEHAVIOR:DISABLED
 TRANSP:TRANSPARENT
 END:VEVENT
